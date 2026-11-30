@@ -478,6 +478,11 @@ window.loadCommandCenterData = async () => {
             window.ccCachedUsers.push(u);
             if (u.isPaid && u.tier && u.tier !== 'free') paidCount++;
         });
+        window.ccCachedUsers.sort((a, b) => {
+            const ta = Number(a.lastLoginAt || a.updatedAt || a.createdAt || 0);
+            const tb = Number(b.lastLoginAt || b.updatedAt || b.createdAt || 0);
+            return tb - ta;
+        });
         const statUsers = document.getElementById('ccStatUsers');
         const statPaid = document.getElementById('ccStatPaid');
         if (statUsers) statUsers.textContent = window.ccCachedUsers.length;
@@ -2557,6 +2562,12 @@ window.eksekusiMulaiDariLobby = () => {
 };
 
 function startExamSessionUI(restoredState = null) {
+    if (typeof window.recordUserRecentExamAccess === 'function') {
+        const metaTitle = window.currentPackageMeta?.title
+            || (window.currentAppMode === 'multiplayer' ? `CBT Arena #${window.activeRoomCode || 'Room'}` : 'Latihan SKD');
+        const metaTipe = window.currentPackageMeta?.tipe || window.currentAppMode || 'skd';
+        window.recordUserRecentExamAccess(metaTitle, metaTipe);
+    }
     if (restoredState) {
         window.currentIdx = Math.min(restoredState.currentIdx || 0, Math.max(0, window.currentQuestions.length - 1));
         window.userAnswers = { ...(restoredState.userAnswers || {}) };
