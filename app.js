@@ -3233,6 +3233,25 @@ async function selesaikanUjian() {
         `;
     }).join('');
 
+    const mobileCardsHtml = rows.map(r => {
+        const pct = r.max > 0 ? Math.min(100, Math.round((r.nilai / r.max) * 100)) : 0;
+        return `
+            <div class="res-mob-card">
+                <div class="res-mob-top">
+                    <strong class="res-mob-title">${r.label}</strong>
+                    <span class="res-badge ${r.lolos ? 'pass' : 'fail'}">${r.lolos ? 'Lulus PG' : 'Belum Lulus'}</span>
+                </div>
+                <div class="res-bar-track" style="height:8px; margin:8px 0 10px;">
+                    <div class="res-bar-fill ${r.lolos ? 'pass' : 'fail'}" style="width:${pct}%;"></div>
+                </div>
+                <div class="res-mob-stats">
+                    <span>Nilai: <strong>${r.nilai}</strong> <small>/ ${r.max}</small></span>
+                    <span>Passing Grade: <strong>${r.pg}</strong></span>
+                </div>
+            </div>
+        `;
+    }).join('');
+
     const podiumHtml = (window.currentAppMode === 'multiplayer' && typeof buildArenaPodiumHtml === 'function')
         ? buildArenaPodiumHtml()
         : '';
@@ -3279,6 +3298,7 @@ async function selesaikanUjian() {
                                 <tbody>${rowsHtml}</tbody>
                             </table>
                         </div>
+                        <div class="result-mobile-cards">${mobileCardsHtml}</div>
                     </div>
 
                     <!-- PANEL KANAN: TOTAL SKOR -->
