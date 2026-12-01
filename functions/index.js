@@ -21,7 +21,7 @@ function getDb() {
   return _db;
 }
 
-const SUPER_ADMIN_EMAIL = "tamaverseapp@gmail.com";
+const SUPER_ADMIN_EMAIL = "admin.menujuasn@gmail.com";
 const GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash"];
 let _cachedApiKey = "";
 let _cachedApiKeyAt = 0;

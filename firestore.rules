@@ -13,7 +13,7 @@ service cloud.firestore {
     function isCpnsSuperAdmin() {
       return request.auth != null &&
         request.auth.token.email != null &&
-        request.auth.token.email.lower() == "tamaverseapp@gmail.com";
+        request.auth.token.email.lower() == "admin.menujuasn@gmail.com";
     }
 
     // 1C. Cek apakah Partner Operasional, Keuangan, Pengaduan & Promosi MENUJU ASN

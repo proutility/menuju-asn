@@ -488,7 +488,7 @@ window.switchAppView = (viewName) => {
 };
 
 // ==========================================================
-// SUPER ADMIN COMMAND CENTER (tamaverseapp@gmail.com)
+// SUPER ADMIN COMMAND CENTER (admin.menujuasn@gmail.com)
 // ==========================================================
 window.ccCachedUsers = [];
 

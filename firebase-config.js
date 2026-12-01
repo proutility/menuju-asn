@@ -24,7 +24,7 @@ export const firebaseConfig = {
 };
 
 // 👑 ADMIN & EDITOR RESMI MENUJU ASN
-export const ADMIN_EMAILS = ["tamaverseapp@gmail.com"]; 
+export const ADMIN_EMAILS = ["admin.menujuasn@gmail.com"]; 
 export const PARTNER_EMAILS = ["ariaipit17@gmail.com"];
 export const EDITOR_EMAILS = [];
 
