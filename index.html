@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.8.5">
+    <link rel="stylesheet" href="style.css?v=2.8.6">
 </head>
 <body>
 
@@ -1423,6 +1423,9 @@
                     <button class="cc-tab" data-cctab="reports" onclick="window.switchCommandTab('reports')">
                         <i class="fas fa-flag"></i> Laporan Masuk
                     </button>
+                    <button class="cc-tab" data-cctab="finance" onclick="window.switchCommandTab('finance')">
+                        <i class="fas fa-wallet"></i> Keuangan &amp; Promosi
+                    </button>
                     <button class="cc-tab" data-cctab="banksoal" onclick="window.switchCommandTab('banksoal')">
                         <i class="fas fa-book-reader"></i> Review &amp; Edit Soal
                     </button>
@@ -1558,6 +1561,106 @@
                         <button class="btn-dash-gold" onclick="window.adminSimpanPengaturan()">
                             <i class="fas fa-save"></i> Simpan Pengaturan
                         </button>
+                    </div>
+                </div>
+
+                <!-- PANEL CC 4B: KEUANGAN MIDTRANS & PROMOSI SOSMED -->
+                <div id="ccPanel-finance" class="cc-panel">
+                    <div class="dash-kpi-grid" style="margin-bottom:16px;">
+                        <div class="dash-kpi-card">
+                            <div class="kpi-icon green"><i class="fas fa-coins"></i></div>
+                            <div>
+                                <div class="kpi-label">Omzet Lunas Total</div>
+                                <div class="kpi-value" id="ccFinTotalOmzet">Rp 0</div>
+                                <div class="kpi-sub">Semua transaksi paid</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card">
+                            <div class="kpi-icon blue"><i class="fas fa-calendar-check"></i></div>
+                            <div>
+                                <div class="kpi-label">Omzet Bulan Ini</div>
+                                <div class="kpi-value" id="ccFinMonthOmzet">Rp 0</div>
+                                <div class="kpi-sub">Transaksi bulan berjalan</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card">
+                            <div class="kpi-icon gold"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <div class="kpi-label">Transaksi Lunas</div>
+                                <div class="kpi-value" id="ccFinPaidCount">0</div>
+                                <div class="kpi-sub">Sudah aktif otomatis</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card">
+                            <div class="kpi-icon purple"><i class="fas fa-hourglass-half"></i></div>
+                            <div>
+                                <div class="kpi-label">Menunggu Bayar</div>
+                                <div class="kpi-value" id="ccFinPendingCount">0</div>
+                                <div class="kpi-sub">Pending Midtrans</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cc-toolbar" style="margin-bottom:12px;">
+                        <input type="text" id="ccFinanceSearch" placeholder="Cari Order ID, email pembeli, atau nama paket..." oninput="window.renderFinanceTable()" />
+                        <select id="ccFinanceStatusFilter" onchange="window.renderFinanceTable()">
+                            <option value="all">Semua Status</option>
+                            <option value="paid">Lunas (Paid)</option>
+                            <option value="pending">Pending</option>
+                            <option value="failed">Gagal / Expired</option>
+                        </select>
+                        <button type="button" class="cc-btn success" onclick="window.exportKeuanganCsv()" style="padding:9px 14px; white-space:nowrap;">
+                            <i class="fas fa-file-csv"></i> Export CSV
+                        </button>
+                    </div>
+
+                    <div class="cc-table-wrap" style="margin-bottom:20px;">
+                        <table class="cc-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID &amp; Tanggal</th>
+                                    <th>Pembeli</th>
+                                    <th>Paket</th>
+                                    <th>Nominal</th>
+                                    <th>Metode</th>
+                                    <th>Status</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ccFinanceTableBody">
+                                <tr><td colspan="7" class="cc-empty">Memuat riwayat transaksi Midtrans...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="cc-settings-card">
+                        <h3><i class="fas fa-bullhorn"></i> Log Kampanye Promosi &amp; Sosial Media (@menujuasn_id)</h3>
+                        <p>Catat dan kelola jadwal promo IG/TikTok, kode promo, dan target konten agar tim keuangan &amp; promosi tetap sinkron.</p>
+                        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px;">
+                            <div class="cc-form-group">
+                                <label for="ccPromoTitle">Judul Kampanye Promo</label>
+                                <input type="text" id="ccPromoTitle" placeholder="Contoh: Promo Flash Sale Platinum 99rb" />
+                            </div>
+                            <div class="cc-form-group">
+                                <label for="ccPromoChannel">Channel Sosmed</label>
+                                <select id="ccPromoChannel" style="width:100%; padding:10px; border-radius:10px; border:1px solid #cbd5e1;">
+                                    <option value="TikTok @menujuasn_id">TikTok @menujuasn_id</option>
+                                    <option value="Instagram @menujuasn_id">Instagram @menujuasn_id</option>
+                                    <option value="IG + TikTok">IG + TikTok</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            <div class="cc-form-group">
+                                <label for="ccPromoNote">Catatan / Target</label>
+                                <input type="text" id="ccPromoNote" placeholder="Contoh: Reels jam 19.00 WIB" />
+                            </div>
+                        </div>
+                        <button type="button" class="btn-dash-gold" onclick="window.adminTambahPromo()">
+                            <i class="fas fa-plus-circle"></i> Catat Kampanye Promo
+                        </button>
+                        <div id="ccPromoListBox" style="margin-top:14px;">
+                            <div class="cc-empty">Memuat daftar kampanye promo...</div>
+                        </div>
                     </div>
                 </div>
 
@@ -1801,14 +1904,14 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.6.0"></script>
-    <script src="data_toefl.js?v=2.8.5"></script>
-    <script type="module" src="app.js?v=2.8.5"></script>
+    <script src="data_toefl.js?v=2.8.6"></script>
+    <script type="module" src="app.js?v=2.8.6"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.8.5')
+                navigator.serviceWorker.register('./sw.js?v=2.8.6')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });

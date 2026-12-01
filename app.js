@@ -3,7 +3,7 @@
 // PWA & Hybrid Hemat-Database Multiplayer Engine (BKN Standard)
 // ==========================================================
 import { 
-    auth, provider, db, ADMIN_EMAILS, COLLECTIONS,
+    auth, provider, db, ADMIN_EMAILS, PARTNER_EMAILS, COLLECTIONS,
     signInWithPopup, signOut, onAuthStateChanged,
     collection, addDoc, getDocs, deleteDoc, query, where, limit,
     doc, getDoc, setDoc, updateDoc, onSnapshot, arrayUnion
@@ -68,6 +68,7 @@ window.addEventListener('DOMContentLoaded', () => {
 async function loadUserProfile(user) {
     const email = (user.email || '').toLowerCase().trim();
     const isAdminEmail = ADMIN_EMAILS.map(e => e.toLowerCase()).includes(email);
+    const isPartnerEmail = !isAdminEmail && (PARTNER_EMAILS || []).map(e => e.toLowerCase()).includes(email);
     let localBio = {};
     try {
         localBio = JSON.parse(localStorage.getItem(`menuju_asn_user_bio_${user.uid}`) || '{}') || {};
@@ -82,6 +83,7 @@ async function loadUserProfile(user) {
                 tier: isAdminEmail ? 'admin' : (d.tier || 'free'),
                 isPaid: isAdminEmail ? true : (d.isPaid === true),
                 isAdmin: isAdminEmail,
+                isPartner: isPartnerEmail,
                 satuanCredits: Number(d.satuanCredits || 0),
                 paidVia: d.paidVia || '',
                 lastOrderId: d.lastOrderId || '',
@@ -114,6 +116,7 @@ async function loadUserProfile(user) {
                 tier: isAdminEmail ? 'admin' : 'free',
                 isPaid: isAdminEmail,
                 isAdmin: isAdminEmail,
+                isPartner: isPartnerEmail,
                 nama: localBio.nama || user.displayName || 'Pejuang ASN',
                 tanggalLahir: localBio.tanggalLahir || '',
                 tujuanInstansi: localBio.tujuanInstansi || '',
@@ -126,6 +129,7 @@ async function loadUserProfile(user) {
             tier: isAdminEmail ? 'admin' : 'free',
             isPaid: isAdminEmail,
             isAdmin: isAdminEmail,
+                isPartner: isPartnerEmail,
             nama: localBio.nama || user.displayName || 'Pejuang ASN',
             tanggalLahir: localBio.tanggalLahir || '',
             tujuanInstansi: localBio.tujuanInstansi || '',
@@ -216,10 +220,19 @@ function updateAuthUI(user) {
         if (sidebarTierLabel) sidebarTierLabel.textContent = prof.isPaid || prof.isAdmin ? `PAKET ${tierText}` : 'AKUN FREE';
         if (kpiTierValue) kpiTierValue.textContent = tierText;
 
+        const canOpenCmd = Boolean(prof.isAdmin || prof.isPartner);
         const navCmdBtn = document.getElementById('navCommandCenterBtn');
-        if (navCmdBtn) navCmdBtn.style.display = prof.isAdmin ? 'flex' : 'none';
+        if (navCmdBtn) {
+            navCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
+            const badgeEl = navCmdBtn.querySelector('.sidebar-badge.admin');
+            if (badgeEl) badgeEl.textContent = prof.isAdmin ? 'ADMIN' : 'PARTNER';
+            const labelEl = navCmdBtn.querySelector('span');
+            if (labelEl && !labelEl.classList.contains('sidebar-badge')) {
+                labelEl.textContent = prof.isAdmin ? 'Command Center' : 'Partner Ops';
+            }
+        }
         const mobCmdBtn = document.getElementById('mobCommandCenterBtn');
-        if (mobCmdBtn) mobCmdBtn.style.display = prof.isAdmin ? 'flex' : 'none';
+        if (mobCmdBtn) mobCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
 
         if (preLoginEl) preLoginEl.style.display = 'none';
         if (lobbyEl && window.currentAppMode === 'lobby') {
@@ -397,7 +410,7 @@ window.bukaModalProfilPeserta = async () => {
 };
 
 window.switchAppView = (viewName) => {
-    if (viewName === 'command' && !window.currentUserProfile?.isAdmin) {
+    if (viewName === 'command' && !window.currentUserProfile?.isAdmin && !window.currentUserProfile?.isPartner) {
         return Swal.fire('Akses Ditolak', 'Halaman ini khusus Super Admin.', 'error');
     }
 
@@ -472,9 +485,66 @@ window.switchCommandTab = (tabName) => {
 };
 
 window.loadCommandCenterData = async () => {
-    if (!window.currentUserProfile?.isAdmin) return;
+    const isAdmin = Boolean(window.currentUserProfile?.isAdmin);
+    const isPartner = Boolean(window.currentUserProfile?.isPartner);
+    if (!isAdmin && !isPartner) return;
+
+    // Atur visibilitas tab Command Center sesuai role (Partner fokus Keuangan, Pengaduan, Promosi & Berita)
+    const adminOnlyTabs = ['users', 'rooms', 'banksoal', 'settings'];
+    adminOnlyTabs.forEach(t => {
+        const btn = document.querySelector(`.cc-tab[data-cctab="${t}"]`);
+        if (btn) btn.style.display = isAdmin ? '' : 'none';
+    });
+    const midtransKeyCard = document.getElementById('ccMidtransEnv')?.closest('.cc-settings-card');
+    if (midtransKeyCard) midtransKeyCard.style.display = isAdmin ? '' : 'none';
+    if (!isAdmin && isPartner) {
+        const activeTab = document.querySelector('.cc-tab.active')?.getAttribute('data-cctab');
+        if (!activeTab || adminOnlyTabs.includes(activeTab)) {
+            window.switchCommandTab('finance');
+        }
+    }
+
+    if (typeof window.loadFinanceAndPromoData === 'function') {
+        window.loadFinanceAndPromoData();
+    }
 
     try {
+        if (!isAdmin) {
+            // Partner tidak membaca daftar seluruh cpns_users; langsung muat Laporan Masuk & Berita
+            const repSnap = await getDocs(query(collection(db, 'laporan_soal'), limit(80)));
+            const repBox = document.getElementById('ccReportsList');
+            const statRep = document.getElementById('ccStatReports');
+            if (statRep) statRep.textContent = repSnap.size;
+            if (repBox) {
+                if (repSnap.empty) {
+                    repBox.innerHTML = '<div class="cc-empty">Belum ada pengaduan atau laporan soal masuk.</div>';
+                } else {
+                    const reps = [];
+                    repSnap.forEach(d => reps.push({ id: d.id, ...d.data() }));
+                    reps.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+                    repBox.innerHTML = reps.map(rep => {
+                        const status = rep.status || 'pending';
+                        return `
+                            <div class="cc-report-card">
+                                <div>
+                                    <div class="cc-report-head">
+                                        <span class="cc-status-pill ${status === 'selesai' ? 'selesai' : 'pending'}">${status.toUpperCase()}</span>
+                                        <strong>${rep.kategori || 'Laporan Umum'}</strong>
+                                        <small>• ${rep.emailPelapor || rep.namaPelapor || 'Peserta'}</small>
+                                    </div>
+                                    <p>${rep.pesan || '-'}</p>
+                                </div>
+                                <div class="cc-actions-cell">
+                                    ${status !== 'selesai' ? `<button class="cc-btn success" onclick="window.adminSelesaiLaporan('${rep.id}')">Tandai Selesai</button>` : ''}
+                                    <button class="cc-btn danger" onclick="window.adminHapusLaporan('${rep.id}')">Hapus</button>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+                }
+            }
+            return;
+        }
         // 1. Load Users (Radar Peserta & Langganan) + Fallback Brankas
         const usersSnap = await getDocs(query(collection(db, COLLECTIONS.USERS), limit(100)));
         window.ccCachedUsers = [];
@@ -10168,7 +10238,13 @@ window.renderKeranjangRiwayatPayment = async () => {
                                 <i class="fas fa-wallet"></i> Lanjut Bayar
                             </button>
                         </div>
-                    ` : ''}
+                    ` : (st === 'paid' ? `
+                        <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
+                            <button onclick="window.downloadBuktiPembayaranPdf('${o.orderId || o.id}')" style="background:#059669; color:#ffffff; border:none; border-radius:8px; padding:6px 12px; font-size:0.74rem; font-weight:700; cursor:pointer;">
+                                <i class="fas fa-file-invoice"></i> Download Bukti Bayar (PDF)
+                            </button>
+                        </div>
+                    ` : '')}
                 </div>
             `;
         }).join('');
@@ -10452,7 +10528,7 @@ window.startOnboardingTour = (force = false) => {
 
 window.maybeStartFirstLoginTour = (user) => {
     if (!user || window._onboardingTourScheduled || window._onboardingTourActive) return;
-    if (window.currentUserProfile?.isAdmin) return;
+    if (window.currentUserProfile?.isAdmin || window.currentUserProfile?.isPartner) return;
     let localDone = false;
     try { localDone = localStorage.getItem('menuju_asn_onboarding_v3_' + user.uid) === '1'; } catch (_) {}
     if (localDone || window.currentUserProfile?.onboardingV3Done) return;
@@ -10471,4 +10547,290 @@ window.maybeStartFirstLoginTour = (user) => {
         window.startOnboardingTour(false);
     };
     setTimeout(() => waitAndStart(0), 1700);
+};
+
+
+// ==========================================================
+// KEUANGAN MIDTRANS, PROMOSI SOSMED & BUKTI BAYAR PDF
+// ==========================================================
+window._cachedFinanceOrders = [];
+
+window.downloadBuktiPembayaranPdf = (orderId) => {
+    const allOrders = [...(window._cachedFinanceOrders || []), ...(window._cachedUserOrders || [])];
+    const order = allOrders.find(o => (o.orderId || o.id) === orderId);
+    if (!order) {
+        return Swal.fire('Data Tidak Ditemukan', 'Detail transaksi belum termuat. Klik Refresh terlebih dahulu.', 'warning');
+    }
+
+    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const st = String(order.status || 'pending').toUpperCase();
+    const isPaid = st === 'PAID';
+    const amountText = 'Rp ' + Number(order.amount || 0).toLocaleString('id-ID');
+    const paidAt = order.paidAtMs || order.createdAtMs || Date.now();
+    const dtText = new Date(paidAt).toLocaleString('id-ID', {
+        day: '2-digit', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit'
+    }) + ' WIB';
+    const buyerEmail = order.email || window.currentUser?.email || '-';
+    const buyerName = order.nama || window.currentUserProfile?.nama || buyerEmail.split('@')[0] || 'Peserta MENUJU ASN';
+    const payMethod = (order.paymentType || 'Midtrans Payment Gateway').toUpperCase();
+    const logoAbs = new URL('logo%20menuju%20asn.png', window.location.href).href;
+
+    const w = window.open('', '_blank', 'width=860,height=720');
+    if (!w) {
+        return Swal.fire('Pop-up Diblokir', 'Izinkan pop-up di browser untuk mengunduh/mencetak Bukti Pembayaran PDF.', 'warning');
+    }
+    w.document.write(`<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Bukti Pembayaran - ${esc(order.orderId || order.id)}</title>
+<style>
+  @page { size: A4; margin: 16mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #0f172a; margin: 0; padding: 24px; background: #f8fafc; }
+  .receipt-box { max-width: 720px; margin: 0 auto; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 16px; padding: 30px 34px; position: relative; overflow: hidden; }
+  .wm { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0.05; pointer-events: none; transform: rotate(-22deg); font-size: 56px; font-weight: 900; color: #1e3a8a; letter-spacing: 6px; }
+  .head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e2e8f0; padding-bottom: 18px; margin-bottom: 20px; gap: 14px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 48px; height: 48px; object-fit: contain; }
+  .brand h1 { margin: 0; font-size: 20px; font-weight: 900; color: #1e3a8a; }
+  .brand span { font-size: 11px; color: #64748b; font-weight: 700; letter-spacing: 0.6px; }
+  .status-stamp { padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 900; border: 2px solid ${isPaid ? '#059669' : '#d97706'}; color: ${isPaid ? '#059669' : '#b45309'}; background: ${isPaid ? '#ecfdf5' : '#fffbeb'}; }
+  .title-row { margin-bottom: 18px; }
+  .title-row h2 { margin: 0 0 4px; font-size: 18px; }
+  .title-row p { margin: 0; font-size: 12px; color: #64748b; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0 22px; }
+  th, td { padding: 11px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 13.5px; }
+  th { width: 36%; color: #475569; font-weight: 700; background: #f8fafc; }
+  td strong { color: #0f172a; }
+  .total-row th, .total-row td { background: #eff6ff; font-size: 15px; font-weight: 900; color: #1e3a8a; border-top: 2px solid #93c5fd; border-bottom: 2px solid #93c5fd; }
+  .foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; margin-top: 24px; font-size: 11.5px; color: #64748b; }
+  .no-print { text-align: center; margin-top: 18px; }
+  .btn-print { background: #1e3a8a; color: #fff; border: none; padding: 10px 20px; border-radius: 10px; font-weight: 800; cursor: pointer; font-size: 13px; }
+  @media print { body { background: #fff; padding: 0; } .no-print { display: none; } .receipt-box { border: 1px solid #cbd5e1; } }
+</style>
+</head>
+<body>
+  <div class="receipt-box">
+    <div class="wm">MENUJU ASN</div>
+    <div class="head">
+      <div class="brand">
+        <img src="${logoAbs}" alt="Logo" />
+        <div>
+          <h1>MENUJU ASN</h1>
+          <span>PLATFORM CAT &amp; CBT SKD CPNS TERINTEGRASI</span>
+        </div>
+      </div>
+      <div class="status-stamp">${isPaid ? 'LUNAS • VERIFIED MIDTRANS' : st}</div>
+    </div>
+    <div class="title-row">
+      <h2>Bukti Pembayaran Resmi (E-Receipt)</h2>
+      <p>Diterbitkan otomatis oleh sistem MENUJU ASN • menuju-asn.web.app</p>
+    </div>
+    <table>
+      <tr><th>No. Invoice / Order ID</th><td><strong>${esc(order.orderId || order.id)}</strong></td></tr>
+      <tr><th>Nama Pembeli</th><td>${esc(buyerName)}</td></tr>
+      <tr><th>Email Akun</th><td>${esc(buyerEmail)}</td></tr>
+      <tr><th>Produk / Paket</th><td><strong>${esc(order.packageName || order.packageId || '-')}</strong></td></tr>
+      <tr><th>Metode Pembayaran</th><td>${esc(payMethod)}</td></tr>
+      <tr><th>Tanggal &amp; Waktu</th><td>${esc(dtText)}</td></tr>
+      <tr class="total-row"><th>Total Dibayar</th><td>${esc(amountText)}</td></tr>
+    </table>
+    <div class="foot">
+      <div>
+        Simpan bukti pembayaran ini sebagai referensi resmi transaksi akun Anda.<br>
+        Layanan Bantuan: admin.menujuasn@gmail.com • IG/TikTok: @menujuasn_id
+      </div>
+      <div style="text-align:right;">
+        <strong style="color:#0f172a;">MENUJU ASN Finance</strong><br>
+        Terverifikasi Otomatis
+      </div>
+    </div>
+  </div>
+  <div class="no-print">
+    <button class="btn-print" onclick="window.print()">Simpan / Cetak PDF</button>
+  </div>
+  <script>setTimeout(() => { try { window.print(); } catch(_) {} }, 450);</script>
+</body>
+</html>`);
+    w.document.close();
+};
+
+window.loadFinanceAndPromoData = async () => {
+    const isAdmin = Boolean(window.currentUserProfile?.isAdmin);
+    const isPartner = Boolean(window.currentUserProfile?.isPartner);
+    if (!isAdmin && !isPartner) return;
+
+    try {
+        const ordersSnap = await getDocs(query(collection(db, 'cpns_orders'), limit(200)));
+        const orders = [];
+        ordersSnap.forEach(d => orders.push({ id: d.id, ...d.data() }));
+        orders.sort((a, b) => Number(b.createdAtMs || 0) - Number(a.createdAtMs || 0));
+        window._cachedFinanceOrders = orders;
+
+        const now = new Date();
+        const curMonth = now.getMonth();
+        const curYear = now.getFullYear();
+        let totalOmzet = 0;
+        let monthOmzet = 0;
+        let paidCount = 0;
+        let pendingCount = 0;
+
+        orders.forEach(o => {
+            const st = String(o.status || 'pending').toLowerCase();
+            const amt = Number(o.amount || 0);
+            if (st === 'paid') {
+                paidCount++;
+                totalOmzet += amt;
+                const d = new Date(Number(o.paidAtMs || o.createdAtMs || 0));
+                if (d.getMonth() === curMonth && d.getFullYear() === curYear) {
+                    monthOmzet += amt;
+                }
+            } else if (st === 'pending') {
+                pendingCount++;
+            }
+        });
+
+        const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+        setTxt('ccFinTotalOmzet', 'Rp ' + totalOmzet.toLocaleString('id-ID'));
+        setTxt('ccFinMonthOmzet', 'Rp ' + monthOmzet.toLocaleString('id-ID'));
+        setTxt('ccFinPaidCount', String(paidCount));
+        setTxt('ccFinPendingCount', String(pendingCount));
+
+        window.renderFinanceTable();
+    } catch (err) {
+        const tbody = document.getElementById('ccFinanceTableBody');
+        if (tbody) tbody.innerHTML = `<tr><td colspan="7" class="cc-empty" style="color:#dc2626;">Gagal memuat transaksi: ${err.message}</td></tr>`;
+    }
+
+    // Load Kampanye Promo (cpns_promos)
+    try {
+        const promoSnap = await getDocs(query(collection(db, 'cpns_promos'), limit(40)));
+        const promos = [];
+        promoSnap.forEach(d => promos.push({ id: d.id, ...d.data() }));
+        promos.sort((a, b) => Number(b.createdAtMs || 0) - Number(a.createdAtMs || 0));
+        const box = document.getElementById('ccPromoListBox');
+        if (box) {
+            if (promos.length === 0) {
+                box.innerHTML = '<div class="cc-empty">Belum ada catatan kampanye promo sosmed.</div>';
+            } else {
+                const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                box.innerHTML = promos.map(p => `
+                    <div style="border:1px solid #e2e8f0; border-radius:11px; padding:10px 12px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; background:#f8fafc;">
+                        <div>
+                            <strong style="font-size:0.86rem; color:#0f172a;">${esc(p.title)}</strong>
+                            <span style="margin-left:6px; background:#e0e7ff; color:#312e81; font-size:0.68rem; font-weight:800; padding:2px 8px; border-radius:999px;">${esc(p.channel || 'Sosmed')}</span>
+                            <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">${esc(p.note || '-')} • ${p.createdBy || ''}</div>
+                        </div>
+                        <button type="button" class="cc-btn danger" onclick="window.adminHapusPromo('${p.id}')">Hapus</button>
+                    </div>
+                `).join('');
+            }
+        }
+    } catch (_) {}
+};
+
+window.renderFinanceTable = () => {
+    const tbody = document.getElementById('ccFinanceTableBody');
+    if (!tbody) return;
+    const q = (document.getElementById('ccFinanceSearch')?.value || '').toLowerCase().trim();
+    const stFilter = (document.getElementById('ccFinanceStatusFilter')?.value || 'all').toLowerCase();
+    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    const rows = (window._cachedFinanceOrders || []).filter(o => {
+        const st = String(o.status || 'pending').toLowerCase();
+        const matchSt = stFilter === 'all' || (stFilter === 'failed' ? !['paid', 'pending'].includes(st) : st === stFilter);
+        const hay = `${o.orderId || o.id} ${o.email || ''} ${o.packageName || ''} ${o.packageId || ''}`.toLowerCase();
+        const matchQ = !q || hay.includes(q);
+        return matchSt && matchQ;
+    });
+
+    if (rows.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" class="cc-empty">Tidak ada transaksi yang cocok.</td></tr>';
+        return;
+    }
+
+    tbody.innerHTML = rows.map(o => {
+        const st = String(o.status || 'pending').toLowerCase();
+        const oid = o.orderId || o.id;
+        const dt = o.paidAtMs || o.createdAtMs ? new Date(o.paidAtMs || o.createdAtMs).toLocaleString('id-ID', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-';
+        const pillCls = st === 'paid' ? 'active' : (st === 'pending' ? 'pending' : 'blocked');
+        return `
+            <tr>
+                <td><code style="font-size:0.74rem;">${esc(oid)}</code><br><small style="color:#64748b;">${dt}</small></td>
+                <td><small style="font-weight:700; color:#0f172a;">${esc(o.email || '-')}</small></td>
+                <td>${esc(o.packageName || o.packageId || '-')}</td>
+                <td><strong>Rp ${Number(o.amount || 0).toLocaleString('id-ID')}</strong></td>
+                <td><small>${esc((o.paymentType || '-').toUpperCase())}</small></td>
+                <td><span class="cc-status-pill ${pillCls}">${st.toUpperCase()}</span></td>
+                <td class="cc-actions-cell">
+                    ${st === 'paid'
+                        ? `<button class="cc-btn success" onclick="window.downloadBuktiPembayaranPdf('${esc(oid)}')"><i class="fas fa-file-invoice"></i> Bukti PDF</button>`
+                        : (st === 'pending' ? `<button class="cc-btn primary" onclick="window.cekStatusOrderMidtrans('${esc(oid)}')"><i class="fas fa-sync-alt"></i> Cek</button>` : '<small style="color:#94a3b8;">-</small>')
+                    }
+                </td>
+            </tr>
+        `;
+    }).join('');
+};
+
+window.exportKeuanganCsv = () => {
+    const orders = window._cachedFinanceOrders || [];
+    if (orders.length === 0) {
+        return Swal.fire('Kosong', 'Belum ada data transaksi untuk diexport.', 'info');
+    }
+    const headers = ['Order ID', 'Tanggal', 'Email Pembeli', 'Paket', 'Nominal', 'Metode', 'Status'];
+    const csvRows = [headers.join(',')];
+    orders.forEach(o => {
+        const dt = o.paidAtMs || o.createdAtMs ? new Date(o.paidAtMs || o.createdAtMs).toISOString() : '';
+        const vals = [
+            o.orderId || o.id || '',
+            dt,
+            o.email || '',
+            o.packageName || o.packageId || '',
+            Number(o.amount || 0),
+            o.paymentType || '',
+            o.status || 'pending'
+        ].map(v => '"' + String(v).replace(/"/g, '""') + '"');
+        csvRows.push(vals.join(','));
+    });
+    const blob = new Blob([csvRows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'laporan-keuangan-menuju-asn-' + new Date().toISOString().slice(0, 10) + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+};
+
+window.adminTambahPromo = async () => {
+    const title = (document.getElementById('ccPromoTitle')?.value || '').trim();
+    const channel = (document.getElementById('ccPromoChannel')?.value || 'Sosmed').trim();
+    const note = (document.getElementById('ccPromoNote')?.value || '').trim();
+    if (!title) return Swal.fire('Judul Wajib Diisi', 'Masukkan judul kampanye promo.', 'warning');
+    try {
+        await addDoc(collection(db, 'cpns_promos'), {
+            title,
+            channel,
+            note,
+            createdAtMs: Date.now(),
+            createdBy: window.currentUser?.email || ''
+        });
+        document.getElementById('ccPromoTitle').value = '';
+        document.getElementById('ccPromoNote').value = '';
+        Swal.fire({ icon: 'success', title: 'Kampanye Promo Dicatat!', timer: 1300, showConfirmButton: false });
+        window.loadFinanceAndPromoData();
+    } catch (err) {
+        Swal.fire('Gagal Menyimpan', err.message, 'error');
+    }
+};
+
+window.adminHapusPromo = async (promoId) => {
+    try {
+        await deleteDoc(doc(db, 'cpns_promos', promoId));
+        window.loadFinanceAndPromoData();
+    } catch (err) {
+        Swal.fire('Gagal Menghapus', err.message, 'error');
+    }
 };

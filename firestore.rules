@@ -16,6 +16,13 @@ service cloud.firestore {
         request.auth.token.email.lower() == "tamaverseapp@gmail.com";
     }
 
+    // 1C. Cek apakah Partner Operasional, Keuangan, Pengaduan & Promosi MENUJU ASN
+    function isCpnsPartner() {
+      return request.auth != null &&
+        request.auth.token.email != null &&
+        request.auth.token.email.lower() in ["ariaipit17@gmail.com"];
+    }
+
     // 2. Cek apakah Asisten Admin / Editor (Bisa Kelola Soal & Laporan)
     function isEditor() {
       return request.auth != null && request.auth.token.email in [
@@ -126,7 +133,7 @@ service cloud.firestore {
 
     // --- 8. LAPORAN SOAL & PENGADUAN PESERTA ---
     match /laporan_soal/{docId} {
-      allow read, update, delete: if isAnyAdmin() || isCpnsSuperAdmin();
+      allow read, update, delete: if isAnyAdmin() || isCpnsSuperAdmin() || isCpnsPartner();
       allow create: if request.auth != null 
                     && request.resource.data.uid_pelapor == request.auth.uid;
     }
@@ -301,12 +308,16 @@ service cloud.firestore {
       allow write: if isCpnsSuperAdmin();
     }
     match /cpns_orders/{orderId} {
-      allow read: if isCpnsSuperAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow read: if isCpnsSuperAdmin() || isCpnsPartner() || (request.auth != null && resource.data.uid == request.auth.uid);
       allow write: if false;
     }
     match /cpns_news/{newsId} {
       allow read: if true;
-      allow write: if isCpnsSuperAdmin();
+      allow write: if isCpnsSuperAdmin() || isCpnsPartner();
+    }
+    match /cpns_promos/{promoId} {
+      allow read: if true;
+      allow write: if isCpnsSuperAdmin() || isCpnsPartner();
     }
     match /cpns_ai_cache/{docId} {
       allow read, write: if false;
