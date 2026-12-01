@@ -3771,6 +3771,7 @@ window.mulaiRemedialBrankas = (attemptId) => {
         kategori: it.kategori,
         subKategori: it.subKategori,
         soal: it.soal,
+        gambar: it.gambar || '',
         opsi: it.opsi,
         pembahasan: it.pembahasan
     }));
@@ -3783,7 +3784,14 @@ window.mulaiRemedialBrankas = (attemptId) => {
         title: `Remedial: ${attempt.title}`,
         totalDurationSeconds: window.examTimeRemaining
     };
+    const examStageEl = document.getElementById('examStage');
+    const lobbyEl = document.getElementById('lobbySection');
+    if (examStageEl) examStageEl.style.display = 'none';
+    if (lobbyEl) lobbyEl.style.display = 'flex';
+    document.body.classList.remove('in-exam');
+    window.persiapanOriginView = 'brankas';
     window.bukaLobbyPersiapanPaket();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
 };
 
 window.renderBrankasPembahasan = () => {
