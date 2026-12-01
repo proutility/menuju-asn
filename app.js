@@ -252,7 +252,18 @@ function updateAuthUI(user) {
             }
         }
         const mobCmdBtn = document.getElementById('mobCommandCenterBtn');
-        if (mobCmdBtn) mobCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
+        if (mobCmdBtn) {
+            mobCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
+            const mobBadge = mobCmdBtn.querySelector('small.admin');
+            if (mobBadge) mobBadge.textContent = prof.isAdmin ? 'ADMIN' : 'CO-ADMIN';
+            const mobLbl = mobCmdBtn.querySelector('span:not(.cc-notif-badge)');
+            if (mobLbl) mobLbl.textContent = prof.isAdmin ? 'Command Center' : 'Panel Co-Admin';
+        }
+        if (canOpenCmd && typeof window.startAdminNotifListeners === 'function') {
+            window.startAdminNotifListeners();
+        } else if (typeof window.stopAdminNotifListeners === 'function') {
+            window.stopAdminNotifListeners();
+        }
 
         if (preLoginEl) preLoginEl.style.display = 'none';
         if (lobbyEl && window.currentAppMode === 'lobby') {
@@ -501,6 +512,12 @@ window.switchCommandTab = (tabName) => {
     });
     if (tabName === 'banksoal' && typeof window.initAdminBankSoal === 'function') {
         window.initAdminBankSoal();
+    }
+    if (tabName === 'finance' && window.currentUser) {
+        try {
+            localStorage.setItem('menuju_asn_last_seen_finance_' + window.currentUser.uid, String(Date.now()));
+        } catch (_) {}
+        if (typeof window.refreshAdminNotifBadges === 'function') window.refreshAdminNotifBadges();
     }
 };
 

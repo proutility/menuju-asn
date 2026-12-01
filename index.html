@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.8.9">
+    <link rel="stylesheet" href="style.css?v=2.9.0">
 </head>
 <body>
 
@@ -522,6 +522,7 @@
                 </button>
                 <button class="sidebar-item admin-nav-item" id="navCommandCenterBtn" data-view="command" style="display:none;" onclick="window.switchAppView('command')">
                     <i class="fas fa-user-shield"></i><span>Command Center</span>
+                    <span id="cmdCenterNotifBadge" class="cc-notif-badge" style="display:none;">0</span>
                     <span class="sidebar-badge admin">ADMIN</span>
                 </button>
             </nav>
@@ -1421,10 +1422,10 @@
                         <i class="fas fa-door-open"></i> Monitor Room Mabar
                     </button>
                     <button class="cc-tab" data-cctab="reports" onclick="window.switchCommandTab('reports')">
-                        <i class="fas fa-flag"></i> Laporan Masuk
+                        <i class="fas fa-flag"></i> Laporan Masuk <span id="ccTabReportsBadge" class="cc-notif-badge" style="display:none;">0</span>
                     </button>
                     <button class="cc-tab" data-cctab="finance" onclick="window.switchCommandTab('finance')">
-                        <i class="fas fa-wallet"></i> Keuangan &amp; Promosi
+                        <i class="fas fa-wallet"></i> Keuangan &amp; Promosi <span id="ccTabFinanceBadge" class="cc-notif-badge" style="display:none;">0</span>
                     </button>
                     <button class="cc-tab" data-cctab="banksoal" onclick="window.switchCommandTab('banksoal')">
                         <i class="fas fa-book-reader"></i> Review &amp; Edit Soal
@@ -1783,7 +1784,7 @@
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('diskusi'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-headset"></i><span>Pengaduan</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('keranjang'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-shopping-cart"></i><span>Keranjang</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('upgrade'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-crown"></i><span>Upgrade Paket</span></button>
-                <button type="button" id="mobCommandCenterBtn" class="mob-drawer-item" style="display:none;" onclick="window.switchAppView('command'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-user-shield"></i><span>Command Center</span><small class="admin">ADMIN</small></button>
+                <button type="button" id="mobCommandCenterBtn" class="mob-drawer-item" style="display:none;" onclick="window.switchAppView('command'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-user-shield"></i><span>Command Center</span><span id="mobCmdNotifBadge" class="cc-notif-badge" style="display:none;">0</span><small class="admin">ADMIN</small></button>
             </div>
         </div>
     </div>
@@ -1904,14 +1905,14 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.6.0"></script>
-    <script src="data_toefl.js?v=2.8.9"></script>
-    <script type="module" src="app.js?v=2.8.9"></script>
+    <script src="data_toefl.js?v=2.9.0"></script>
+    <script type="module" src="app.js?v=2.9.0"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.8.9')
+                navigator.serviceWorker.register('./sw.js?v=2.9.0')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });

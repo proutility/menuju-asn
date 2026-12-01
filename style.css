@@ -6590,3 +6590,32 @@ body.cart-fullscreen-mode .app-main {
     color: #64748b;
     line-height: 1.45;
 }
+
+
+/* ADMIN NOTIFICATION COUNTER BADGE */
+@keyframes notifPop {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+}
+
+.cc-notif-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: #ffffff;
+    font-size: 0.68rem;
+    font-weight: 900;
+    line-height: 1;
+    box-shadow: 0 2px 6px rgba(220, 38, 38, 0.45);
+    margin-left: auto;
+    animation: notifPop 2.2s ease-in-out infinite;
+}
+
+.cc-tab .cc-notif-badge {
+    margin-left: 5px;
+}
