@@ -139,17 +139,17 @@ service cloud.firestore {
     }
 
     match /pengaduan_user/{docId} {
-      allow read: if isSuperAdmin() || (request.auth != null && (
+      allow read: if isSuperAdmin() || isCpnsSuperAdmin() || isCpnsPartner() || (request.auth != null && (
         resource == null || 
         resource.data.uid == request.auth.uid || 
         resource.data.uid_pelapor == request.auth.uid ||
         resource.data.userEmail == request.auth.token.email.lower()
       ));
-      allow update: if isSuperAdmin() || (request.auth != null && (
+      allow update: if isSuperAdmin() || isCpnsSuperAdmin() || isCpnsPartner() || (request.auth != null && (
         resource.data.uid == request.auth.uid || 
         resource.data.userEmail == request.auth.token.email.lower()
       ));
-      allow delete: if isSuperAdmin();
+      allow delete: if isSuperAdmin() || isCpnsSuperAdmin() || isCpnsPartner();
       allow create: if request.auth != null;
     }
 

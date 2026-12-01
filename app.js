@@ -40,21 +40,35 @@ const TIER_CAPACITY = {
 window.addEventListener('DOMContentLoaded', () => {
     console.log("🚀 [MENUJU ASN] Inisialisasi Aplikasi CBT SKD CPNS 2026...");
     
+    // Failsafe: jangan sampai overlay loading terkunci selamanya jika network lambat
+    setTimeout(() => {
+        const b = document.getElementById('authBootOverlay');
+        if (b && b.style.display !== 'none') b.style.display = 'none';
+    }, 6000);
+
     onAuthStateChanged(auth, async (user) => {
-        window.currentUser = user;
-        document.body.classList.toggle('has-logged-in', Boolean(user));
         try {
-            if (user) localStorage.setItem('menuju_asn_auth_hint', '1');
-            else localStorage.removeItem('menuju_asn_auth_hint');
-        } catch (_) {}
-        if (user) {
-            await loadUserProfile(user);
-        } else {
-            window.currentUserProfile = { tier: 'free', isPaid: false };
+            window.currentUser = user;
+            document.body.classList.toggle('has-logged-in', Boolean(user));
+            try {
+                if (user) localStorage.setItem('menuju_asn_auth_hint', '1');
+                else localStorage.removeItem('menuju_asn_auth_hint');
+            } catch (_) {}
+            if (user) {
+                await Promise.race([
+                    loadUserProfile(user),
+                    new Promise(resolve => setTimeout(resolve, 4500))
+                ]);
+            } else {
+                window.currentUserProfile = { tier: 'free', isPaid: false };
+            }
+            updateAuthUI(user);
+        } catch (authErr) {
+            console.error('Auth state update error:', authErr);
+        } finally {
+            const bootOverlay = document.getElementById('authBootOverlay');
+            if (bootOverlay) bootOverlay.style.display = 'none';
         }
-        updateAuthUI(user);
-        const bootOverlay = document.getElementById('authBootOverlay');
-        if (bootOverlay) bootOverlay.style.display = 'none';
     });
 
     // Check Auto-Join URL Parameter (?room=XXXXX)
@@ -151,12 +165,13 @@ function updateAuthUI(user) {
         const prof = window.currentUserProfile || { tier: 'free', isPaid: false, isAdmin: false };
         const customName = (prof.nama || user.displayName || 'Pejuang ASN').trim();
         const firstName = customName.split(' ')[0] || 'Pejuang ASN';
-        const tierText = prof.isAdmin ? 'ADMIN' : String(prof.tier || 'free').toUpperCase();
+        const tierText = prof.isAdmin ? 'ADMIN' : (prof.isPartner ? 'CO-ADMIN' : String(prof.tier || 'free').toUpperCase());
 
         if (btnAuth) btnAuth.style.display = 'none';
         if (userProfileEl) {
             const tierStyleMap = {
                 ADMIN: 'background:linear-gradient(135deg,#fde047 0%,#f59e0b 100%); color:#0f172a; border:1px solid #fbbf24;',
+                'CO-ADMIN': 'background:linear-gradient(135deg,#0ea5e9 0%,#0369a1 100%); color:#ffffff; border:1px solid #38bdf8;',
                 PLATINUM: 'background:linear-gradient(135deg,#4f46e5 0%,#312e81 100%); color:#ffffff; border:1px solid #a5b4fc;',
                 GOLD: 'background:linear-gradient(135deg,#fef08a 0%,#eab308 100%); color:#713f12; border:1px solid #facc15;',
                 SILVER: 'background:linear-gradient(135deg,#f1f5f9 0%,#cbd5e1 100%); color:#0f172a; border:1px solid #e2e8f0;',
@@ -192,6 +207,7 @@ function updateAuthUI(user) {
         if (mobDrawerProf) {
             const tierStyleMap = {
                 ADMIN: 'background:linear-gradient(135deg,#fde047 0%,#f59e0b 100%); color:#0f172a; border:1px solid #fbbf24;',
+                'CO-ADMIN': 'background:linear-gradient(135deg,#0ea5e9 0%,#0369a1 100%); color:#ffffff; border:1px solid #38bdf8;',
                 PLATINUM: 'background:linear-gradient(135deg,#4f46e5 0%,#312e81 100%); color:#ffffff; border:1px solid #a5b4fc;',
                 GOLD: 'background:linear-gradient(135deg,#fef08a 0%,#eab308 100%); color:#713f12; border:1px solid #facc15;',
                 SILVER: 'background:linear-gradient(135deg,#f1f5f9 0%,#cbd5e1 100%); color:#0f172a; border:1px solid #e2e8f0;',
@@ -217,7 +233,11 @@ function updateAuthUI(user) {
         const footerTopInfo = document.getElementById('asnFooterTopInfo');
         if (footerTopInfo) footerTopInfo.style.display = 'none';
         if (dashUserName) dashUserName.textContent = customName;
-        if (sidebarTierLabel) sidebarTierLabel.textContent = prof.isPaid || prof.isAdmin ? `PAKET ${tierText}` : 'AKUN FREE';
+        if (sidebarTierLabel) {
+            sidebarTierLabel.textContent = prof.isAdmin
+                ? 'PAKET ADMIN'
+                : (prof.isPartner ? 'CO-ADMIN' : (prof.isPaid ? `PAKET ${tierText}` : 'AKUN FREE'));
+        }
         if (kpiTierValue) kpiTierValue.textContent = tierText;
 
         const canOpenCmd = Boolean(prof.isAdmin || prof.isPartner);
@@ -225,10 +245,10 @@ function updateAuthUI(user) {
         if (navCmdBtn) {
             navCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
             const badgeEl = navCmdBtn.querySelector('.sidebar-badge.admin');
-            if (badgeEl) badgeEl.textContent = prof.isAdmin ? 'ADMIN' : 'PARTNER';
+            if (badgeEl) badgeEl.textContent = prof.isAdmin ? 'ADMIN' : 'CO-ADMIN';
             const labelEl = navCmdBtn.querySelector('span');
             if (labelEl && !labelEl.classList.contains('sidebar-badge')) {
-                labelEl.textContent = prof.isAdmin ? 'Command Center' : 'Partner Ops';
+                labelEl.textContent = prof.isAdmin ? 'Command Center' : 'Panel Co-Admin';
             }
         }
         const mobCmdBtn = document.getElementById('mobCommandCenterBtn');
@@ -10042,12 +10062,13 @@ window.renderKeranjangPaketAktif = () => {
     const box = document.getElementById('keranjangPaketAktifBox');
     if (!box) return;
     const prof = window.currentUserProfile || {};
-    const tier = String(prof.isAdmin ? 'admin' : (prof.tier || (prof.isPaid ? 'bronze' : 'free'))).toLowerCase();
-    const tierUpper = tier.toUpperCase();
+    const tier = String(prof.isAdmin ? 'admin' : (prof.isPartner ? 'coadmin' : (prof.tier || (prof.isPaid ? 'bronze' : 'free')))).toLowerCase();
+    const tierUpper = tier === 'coadmin' ? 'CO-ADMIN' : tier.toUpperCase();
     const credits = Number(prof.satuanCredits || 0);
 
     const tierMetaMap = {
         admin: { label: 'SUPER ADMIN', bg: 'linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%)', desc: 'Akses penuh seluruh fitur & Command Center.' },
+        coadmin: { label: 'CO-ADMIN OPERASIONAL', bg: 'linear-gradient(135deg,#0369a1 0%,#0ea5e9 100%)', desc: 'Akses Panel Co-Admin: Keuangan Midtrans, Pengaduan, Laporan & Promosi Sosmed.' },
         platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 5 TO Akbar, Pusat Studi, AI Mentor, TOEFL & PDF.' },
         gold: { label: 'PAKET GOLD', bg: 'linear-gradient(135deg,#713f12 0%,#ca8a04 100%)', desc: '90 Paket per Subtes, 5 TO Akbar, Pusat Studi, AI Mentor & CBT Arena.' },
         silver: { label: 'PAKET SILVER', bg: 'linear-gradient(135deg,#334155 0%,#475569 100%)', desc: '50 Paket per Subtes & 3 Tryout Akbar.' },
@@ -10059,6 +10080,7 @@ window.renderKeranjangPaketAktif = () => {
 
     const PAKET_QUOTA_MAP = {
         admin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
+        coadmin: { subtesText: 'Panel Keuangan & Pengaduan', tryoutText: 'Monitoring Transaksi' },
         platinum: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
         gold: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
         silver: { subtesText: '45 Paket/Subtes', tryoutText: '3 Paket TO Akbar' },
