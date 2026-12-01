@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.8.4">
+    <link rel="stylesheet" href="style.css?v=2.8.5">
 </head>
 <body>
 
@@ -1737,9 +1737,17 @@
                 </div>
                 <div class="asn-footer-social-wrap">
                     <span>Temukan Kami</span>
+                    <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:inherit; margin:6px 0 8px;">
+                        <a href="https://www.instagram.com/menujuasn_id/" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; border-radius:999px; background:linear-gradient(135deg,#f58529 0%,#dd2a7b 55%,#8134af 100%); color:#ffffff; font-size:0.78rem; font-weight:800; text-decoration:none; box-shadow:0 3px 10px rgba(221,42,123,0.28);">
+                            <i class="fab fa-instagram"></i> @menujuasn_id
+                        </a>
+                        <a href="https://www.tiktok.com/@menujuasn_id" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; border-radius:999px; background:#0f172a; border:1px solid rgba(255,255,255,0.28); color:#ffffff; font-size:0.78rem; font-weight:800; text-decoration:none; box-shadow:0 3px 10px rgba(0,0,0,0.3);">
+                            <i class="fab fa-tiktok"></i> @menujuasn_id
+                        </a>
+                    </div>
                     <div class="asn-footer-socials">
-                        <span class="social-deco" title="Instagram"><i class="fab fa-instagram"></i></span>
-                        <span class="social-deco" title="TikTok"><i class="fab fa-tiktok"></i></span>
+                        <a href="https://www.instagram.com/menujuasn_id/" target="_blank" rel="noopener noreferrer" class="social-deco" title="Instagram @menujuasn_id" style="text-decoration:none; color:inherit;"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@menujuasn_id" target="_blank" rel="noopener noreferrer" class="social-deco" title="TikTok @menujuasn_id" style="text-decoration:none; color:inherit;"><i class="fab fa-tiktok"></i></a>
                         <span class="social-deco" title="Threads"><i class="fas fa-at"></i></span>
                         <span class="social-deco" title="X / Twitter" style="font-weight:900; font-family:sans-serif;">𝕏</span>
                         <span class="social-deco" title="YouTube"><i class="fab fa-youtube"></i></span>
@@ -1793,14 +1801,14 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.6.0"></script>
-    <script src="data_toefl.js?v=2.8.4"></script>
-    <script type="module" src="app.js?v=2.8.4"></script>
+    <script src="data_toefl.js?v=2.8.5"></script>
+    <script type="module" src="app.js?v=2.8.5"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.8.4')
+                navigator.serviceWorker.register('./sw.js?v=2.8.5')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
