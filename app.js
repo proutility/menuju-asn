@@ -159,6 +159,10 @@ function updateAuthUI(user) {
 
             userProfileEl.style.display = 'flex';
             userProfileEl.innerHTML = `
+                <button type="button" class="nav-cart-btn" id="navCartIconBtn" onclick="window.switchAppView('keranjang')" title="Keranjang &amp; Riwayat Payment">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="navCartCountBadge" class="nav-cart-badge" style="display:none;">0</span>
+                </button>
                 <button type="button" class="nav-profile-chip" onclick="window.bukaModalProfilPeserta()" title="Profil Akun">
                     <img class="nav-profile-avatar" src="${user.photoURL || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(customName)}" alt="Avatar" />
                     <div class="nav-profile-info">
@@ -381,6 +385,13 @@ window.switchAppView = (viewName) => {
     if (viewName === 'command' && !window.currentUserProfile?.isAdmin) {
         return Swal.fire('Akses Ditolak', 'Halaman ini khusus Super Admin.', 'error');
     }
+
+    if (viewName !== 'keranjang' && viewName !== 'persiapan') {
+        window._prevNonCartView = viewName;
+    }
+    document.body.classList.toggle('cart-fullscreen-mode', viewName === 'keranjang');
+    const navCartBtn = document.getElementById('navCartIconBtn');
+    if (navCartBtn) navCartBtn.classList.toggle('active', viewName === 'keranjang');
 
     document.querySelectorAll('.app-view').forEach(v => v.classList.remove('active'));
     const targetView = document.getElementById(`view-${viewName}`);
@@ -9828,6 +9839,7 @@ window.addToKeranjang = (pkgId) => {
         saveKeranjangItems(items);
     }
     window.renderKeranjangCheckoutBox();
+    if (typeof window.updateNavCartBadge === 'function') window.updateNavCartBadge();
     Swal.fire({
         toast: true,
         position: 'top-end',
@@ -9842,11 +9854,13 @@ window.removeFromKeranjang = (pkgId) => {
     const items = getKeranjangItems().filter(id => id !== pkgId);
     saveKeranjangItems(items);
     window.renderKeranjangCheckoutBox();
+    if (typeof window.updateNavCartBadge === 'function') window.updateNavCartBadge();
 };
 
 window.clearKeranjang = () => {
     saveKeranjangItems([]);
     window.renderKeranjangCheckoutBox();
+    if (typeof window.updateNavCartBadge === 'function') window.updateNavCartBadge();
 };
 
 window.checkoutKeranjangItem = async (pkgId) => {
@@ -9930,13 +9944,22 @@ window.renderKeranjangPaketAktif = () => {
     };
     const meta = tierMetaMap[tier] || tierMetaMap.free;
 
-    const cap = TIER_CAPACITY[tier] || TIER_CAPACITY.free;
+    const PAKET_QUOTA_MAP = {
+        admin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
+        platinum: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
+        gold: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
+        silver: { subtesText: '45 Paket/Subtes', tryoutText: '3 Paket TO Akbar' },
+        bronze: { subtesText: '17 Paket/Subtes', tryoutText: '1 Paket TO Akbar' },
+        satuan: { subtesText: 'Sesuai Kredit Satuan', tryoutText: 'Sesuai Kredit Satuan' },
+        free: { subtesText: '3 Paket Gratis/Subtes', tryoutText: 'TO Gratis Tersedia' }
+    };
+    const quota = PAKET_QUOTA_MAP[tier] || PAKET_QUOTA_MAP.free;
     const isPlatOrAdmin = tier === 'platinum' || tier === 'admin';
     const isGoldUp = isPlatOrAdmin || tier === 'gold';
 
     const badges = [
-        '<span style="background:rgba(255,255,255,0.14); padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700;">Latihan SKD: ' + (cap.subtes >= 90 ? 'Full 90 Paket' : cap.subtes + ' Paket/Subtes') + '</span>',
-        '<span style="background:rgba(255,255,255,0.14); padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700;">TO Akbar: ' + cap.tryout + ' Paket</span>',
+        '<span style="background:rgba(255,255,255,0.14); padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700;">Latihan SKD: ' + quota.subtesText + '</span>',
+        '<span style="background:rgba(255,255,255,0.14); padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700;">TO Akbar: ' + quota.tryoutText + '</span>',
         credits > 0 ? '<span style="background:rgba(253,224,71,0.22); color:#fde047; padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:800;">Kredit Satuan: ' + credits + '</span>' : '',
         isGoldUp ? '<span style="background:rgba(34,197,94,0.22); color:#86efac; padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700;"><i class="fas fa-check"></i> Pusat Studi &amp; AI Mentor</span>' : '',
         isPlatOrAdmin ? '<span style="background:rgba(165,180,252,0.25); color:#e0e7ff; padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:800;"><i class="fas fa-crown"></i> TOEFL &amp; PDF Unlocked</span>' : ''
@@ -10120,10 +10143,24 @@ window.renderKeranjangRiwayatPayment = async () => {
     }
 };
 
+
+window.updateNavCartBadge = () => {
+    const badge = document.getElementById('navCartCountBadge');
+    if (!badge) return;
+    const count = getKeranjangItems().length;
+    if (count > 0) {
+        badge.textContent = count > 9 ? '9+' : String(count);
+        badge.style.display = 'inline-flex';
+    } else {
+        badge.style.display = 'none';
+    }
+};
+
 window.renderKeranjangView = () => {
     window.renderKeranjangPaketAktif();
     window.renderKeranjangCheckoutBox();
     window.renderKeranjangRiwayatPayment();
+    window.updateNavCartBadge();
 };
 
 window.recordUserRecentExamAccess = (examTitle, tipe) => {
