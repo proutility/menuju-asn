@@ -83,6 +83,7 @@ async function loadUserProfile(user) {
     const email = (user.email || '').toLowerCase().trim();
     const isAdminEmail = ADMIN_EMAILS.map(e => e.toLowerCase()).includes(email);
     const isPartnerEmail = !isAdminEmail && (PARTNER_EMAILS || []).map(e => e.toLowerCase()).includes(email);
+    const hasAdminAccess = isAdminEmail || isPartnerEmail;
     let localBio = {};
     try {
         localBio = JSON.parse(localStorage.getItem(`menuju_asn_user_bio_${user.uid}`) || '{}') || {};
@@ -94,9 +95,9 @@ async function loadUserProfile(user) {
         if (uSnap.exists()) {
             const d = uSnap.data();
             window.currentUserProfile = {
-                tier: isAdminEmail ? 'admin' : (d.tier || 'free'),
-                isPaid: isAdminEmail ? true : (d.isPaid === true),
-                isAdmin: isAdminEmail,
+                tier: hasAdminAccess ? 'admin' : (d.tier || 'free'),
+                isPaid: hasAdminAccess ? true : (d.isPaid === true),
+                isAdmin: hasAdminAccess,
                 isPartner: isPartnerEmail,
                 satuanCredits: Number(d.satuanCredits || 0),
                 paidVia: d.paidVia || '',
@@ -115,7 +116,7 @@ async function loadUserProfile(user) {
                 email: email
             }, { merge: true }).catch(() => {});
         } else {
-            if (!isAdminEmail) {
+            if (!hasAdminAccess) {
                 await setDoc(doc(db, COLLECTIONS.USERS, user.uid), {
                     uid: user.uid,
                     email: email,
@@ -127,9 +128,9 @@ async function loadUserProfile(user) {
                 }, { merge: true }).catch(() => {});
             }
             window.currentUserProfile = {
-                tier: isAdminEmail ? 'admin' : 'free',
-                isPaid: isAdminEmail,
-                isAdmin: isAdminEmail,
+                tier: hasAdminAccess ? 'admin' : 'free',
+                isPaid: hasAdminAccess,
+                isAdmin: hasAdminAccess,
                 isPartner: isPartnerEmail,
                 nama: localBio.nama || user.displayName || 'Pejuang ASN',
                 tanggalLahir: localBio.tanggalLahir || '',
@@ -140,9 +141,9 @@ async function loadUserProfile(user) {
     } catch (e) {
         console.warn("Gagal load profil user:", e);
         window.currentUserProfile = {
-            tier: isAdminEmail ? 'admin' : 'free',
-            isPaid: isAdminEmail,
-            isAdmin: isAdminEmail,
+            tier: hasAdminAccess ? 'admin' : 'free',
+            isPaid: hasAdminAccess,
+            isAdmin: hasAdminAccess,
                 isPartner: isPartnerEmail,
             nama: localBio.nama || user.displayName || 'Pejuang ASN',
             tanggalLahir: localBio.tanggalLahir || '',
@@ -165,7 +166,7 @@ function updateAuthUI(user) {
         const prof = window.currentUserProfile || { tier: 'free', isPaid: false, isAdmin: false };
         const customName = (prof.nama || user.displayName || 'Pejuang ASN').trim();
         const firstName = customName.split(' ')[0] || 'Pejuang ASN';
-        const tierText = prof.isAdmin ? 'ADMIN' : (prof.isPartner ? 'CO-ADMIN' : String(prof.tier || 'free').toUpperCase());
+        const tierText = prof.isPartner ? 'CO-ADMIN' : (prof.isAdmin ? 'ADMIN' : String(prof.tier || 'free').toUpperCase());
 
         if (btnAuth) btnAuth.style.display = 'none';
         if (userProfileEl) {
@@ -234,9 +235,9 @@ function updateAuthUI(user) {
         if (footerTopInfo) footerTopInfo.style.display = 'none';
         if (dashUserName) dashUserName.textContent = customName;
         if (sidebarTierLabel) {
-            sidebarTierLabel.textContent = prof.isAdmin
-                ? 'PAKET ADMIN'
-                : (prof.isPartner ? 'CO-ADMIN' : (prof.isPaid ? `PAKET ${tierText}` : 'AKUN FREE'));
+            sidebarTierLabel.textContent = prof.isPartner
+                ? 'PAKET CO-ADMIN'
+                : (prof.isAdmin ? 'PAKET ADMIN' : (prof.isPaid ? `PAKET ${tierText}` : 'AKUN FREE'));
         }
         if (kpiTierValue) kpiTierValue.textContent = tierText;
 
@@ -245,19 +246,19 @@ function updateAuthUI(user) {
         if (navCmdBtn) {
             navCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
             const badgeEl = navCmdBtn.querySelector('.sidebar-badge.admin');
-            if (badgeEl) badgeEl.textContent = prof.isAdmin ? 'ADMIN' : 'CO-ADMIN';
+            if (badgeEl) badgeEl.textContent = prof.isPartner ? 'CO-ADMIN' : 'ADMIN';
             const labelEl = navCmdBtn.querySelector('span');
             if (labelEl && !labelEl.classList.contains('sidebar-badge')) {
-                labelEl.textContent = prof.isAdmin ? 'Command Center' : 'Panel Co-Admin';
+                labelEl.textContent = 'Command Center';
             }
         }
         const mobCmdBtn = document.getElementById('mobCommandCenterBtn');
         if (mobCmdBtn) {
             mobCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
             const mobBadge = mobCmdBtn.querySelector('small.admin');
-            if (mobBadge) mobBadge.textContent = prof.isAdmin ? 'ADMIN' : 'CO-ADMIN';
+            if (mobBadge) mobBadge.textContent = prof.isPartner ? 'CO-ADMIN' : 'ADMIN';
             const mobLbl = mobCmdBtn.querySelector('span:not(.cc-notif-badge)');
-            if (mobLbl) mobLbl.textContent = prof.isAdmin ? 'Command Center' : 'Panel Co-Admin';
+            if (mobLbl) mobLbl.textContent = 'Command Center';
         }
         if (canOpenCmd && typeof window.startAdminNotifListeners === 'function') {
             window.startAdminNotifListeners();
@@ -10079,13 +10080,13 @@ window.renderKeranjangPaketAktif = () => {
     const box = document.getElementById('keranjangPaketAktifBox');
     if (!box) return;
     const prof = window.currentUserProfile || {};
-    const tier = String(prof.isAdmin ? 'admin' : (prof.isPartner ? 'coadmin' : (prof.tier || (prof.isPaid ? 'bronze' : 'free')))).toLowerCase();
+    const tier = String(prof.isPartner ? 'coadmin' : (prof.isAdmin ? 'admin' : (prof.tier || (prof.isPaid ? 'bronze' : 'free')))).toLowerCase();
     const tierUpper = tier === 'coadmin' ? 'CO-ADMIN' : tier.toUpperCase();
     const credits = Number(prof.satuanCredits || 0);
 
     const tierMetaMap = {
         admin: { label: 'SUPER ADMIN', bg: 'linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%)', desc: 'Akses penuh seluruh fitur & Command Center.' },
-        coadmin: { label: 'CO-ADMIN OPERASIONAL', bg: 'linear-gradient(135deg,#0369a1 0%,#0ea5e9 100%)', desc: 'Akses Panel Co-Admin: Keuangan Midtrans, Pengaduan, Laporan & Promosi Sosmed.' },
+        coadmin: { label: 'CO-ADMIN', bg: 'linear-gradient(135deg,#0369a1 0%,#0ea5e9 100%)', desc: 'Akses penuh seluruh fitur & Command Center (Setara Admin).' },
         platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 5 TO Akbar, Pusat Studi, AI Mentor, TOEFL & PDF.' },
         gold: { label: 'PAKET GOLD', bg: 'linear-gradient(135deg,#713f12 0%,#ca8a04 100%)', desc: '90 Paket per Subtes, 5 TO Akbar, Pusat Studi, AI Mentor & CBT Arena.' },
         silver: { label: 'PAKET SILVER', bg: 'linear-gradient(135deg,#334155 0%,#475569 100%)', desc: '50 Paket per Subtes & 3 Tryout Akbar.' },
@@ -10097,7 +10098,7 @@ window.renderKeranjangPaketAktif = () => {
 
     const PAKET_QUOTA_MAP = {
         admin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
-        coadmin: { subtesText: 'Panel Keuangan & Pengaduan', tryoutText: 'Monitoring Transaksi' },
+        coadmin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
         platinum: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
         gold: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
         silver: { subtesText: '45 Paket/Subtes', tryoutText: '3 Paket TO Akbar' },
@@ -10106,7 +10107,7 @@ window.renderKeranjangPaketAktif = () => {
         free: { subtesText: '3 Paket Gratis/Subtes', tryoutText: 'TO Gratis Tersedia' }
     };
     const quota = PAKET_QUOTA_MAP[tier] || PAKET_QUOTA_MAP.free;
-    const isPlatOrAdmin = tier === 'platinum' || tier === 'admin';
+    const isPlatOrAdmin = tier === 'platinum' || tier === 'admin' || tier === 'coadmin';
     const isGoldUp = isPlatOrAdmin || tier === 'gold';
 
     const badges = [

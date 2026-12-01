@@ -22,6 +22,7 @@ function getDb() {
 }
 
 const SUPER_ADMIN_EMAIL = "admin.menujuasn@gmail.com";
+const SUPER_ADMIN_EMAILS = ["admin.menujuasn@gmail.com", "ariaipit17@gmail.com"];
 const GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash"];
 let _cachedApiKey = "";
 let _cachedApiKeyAt = 0;
@@ -144,7 +145,7 @@ async function callGemini({ apiKey, systemInstruction, prompt, useGoogleSearch =
 }
 
 async function getUserTierAndQuota(uid, email) {
-  const isAdmin = String(email || "").toLowerCase() === SUPER_ADMIN_EMAIL;
+  const isAdmin = SUPER_ADMIN_EMAILS.includes(String(email || "").toLowerCase().trim());
   const userRef = getDb().collection("cpns_users").doc(uid);
   const snap = await userRef.get();
   const data = snap.exists ? snap.data() : {};
