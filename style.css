@@ -6537,3 +6537,56 @@ body.cart-fullscreen-mode .app-main {
         font-size: 0.9rem;
     }
 }
+
+
+/* AUTH BOOT SPINNER OVERLAY */
+@keyframes authSpin {
+    to { transform: rotate(360deg); }
+}
+
+.auth-boot-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(15, 23, 42, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.auth-boot-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 26px 28px;
+    width: min(330px, 92vw);
+    text-align: center;
+    box-shadow: 0 24px 54px rgba(15, 23, 42, 0.35);
+    border: 1px solid #e2e8f0;
+}
+
+.auth-boot-spinner {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    border: 4px solid #e2e8f0;
+    border-top-color: #1e3a8a;
+    border-right-color: #f59e0b;
+    animation: authSpin 0.8s linear infinite;
+}
+
+.auth-boot-title {
+    font-size: 1rem;
+    font-weight: 900;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+.auth-boot-sub {
+    font-size: 0.8rem;
+    color: #64748b;
+    line-height: 1.45;
+}

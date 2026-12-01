@@ -43,12 +43,18 @@ window.addEventListener('DOMContentLoaded', () => {
     onAuthStateChanged(auth, async (user) => {
         window.currentUser = user;
         document.body.classList.toggle('has-logged-in', Boolean(user));
-    if (user) {
+        try {
+            if (user) localStorage.setItem('menuju_asn_auth_hint', '1');
+            else localStorage.removeItem('menuju_asn_auth_hint');
+        } catch (_) {}
+        if (user) {
             await loadUserProfile(user);
         } else {
             window.currentUserProfile = { tier: 'free', isPaid: false };
         }
         updateAuthUI(user);
+        const bootOverlay = document.getElementById('authBootOverlay');
+        if (bootOverlay) bootOverlay.style.display = 'none';
     });
 
     // Check Auto-Join URL Parameter (?room=XXXXX)
@@ -280,18 +286,26 @@ function updateAuthUI(user) {
 }
 
 window.eksekusiLoginGoogle = async () => {
+    const bootOverlay = document.getElementById('authBootOverlay');
+    const bootTitle = document.getElementById('authBootTitle');
+    if (bootTitle) bootTitle.textContent = 'Sedang Masuk dengan Google...';
+    if (bootOverlay) bootOverlay.style.display = 'flex';
     try {
         await signInWithPopup(auth, provider);
+        try { localStorage.setItem('menuju_asn_auth_hint', '1'); } catch (_) {}
         Swal.fire({
             icon: 'success',
             title: 'Berhasil Masuk',
             text: 'Selamat datang di Menuju ASN!',
-            timer: 1500,
+            timer: 1400,
             showConfirmButton: false
         });
     } catch (err) {
+        if (bootOverlay) bootOverlay.style.display = 'none';
         console.error("Login gagal:", err);
-        Swal.fire('Gagal Masuk', err.message, 'error');
+        if (err?.code !== 'auth/popup-closed-by-user' && err?.code !== 'auth/cancelled-popup-request') {
+            Swal.fire('Gagal Masuk', err.message, 'error');
+        }
     }
 };
 
@@ -306,6 +320,7 @@ window.eksekusiLogout = async () => {
         confirmButtonColor: '#dc2626'
     });
     if (res.isConfirmed) {
+        try { localStorage.removeItem('menuju_asn_auth_hint'); } catch (_) {}
         await signOut(auth);
         window.location.reload();
     }

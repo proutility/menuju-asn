@@ -19,9 +19,25 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.8.3">
+    <link rel="stylesheet" href="style.css?v=2.8.4">
 </head>
 <body>
+
+    <!-- AUTH LOADING SPINNER OVERLAY -->
+    <div id="authBootOverlay" class="auth-boot-overlay" style="display:none;">
+        <div class="auth-boot-card">
+            <div class="auth-boot-spinner"></div>
+            <div id="authBootTitle" class="auth-boot-title">Menyiapkan Akun...</div>
+            <div class="auth-boot-sub">Mohon tunggu sebentar, sedang memuat dashboard MENUJU ASN.</div>
+        </div>
+    </div>
+    <script>
+        try {
+            if (localStorage.getItem('menuju_asn_auth_hint') === '1') {
+                document.getElementById('authBootOverlay').style.display = 'flex';
+            }
+        } catch (_) {}
+    </script>
 
     <!-- NAVBAR HEADER -->
     <header class="navbar-asn">
@@ -1777,22 +1793,14 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.6.0"></script>
-    <script src="data_toefl.js?v=2.8.3"></script>
-    <script type="module" src="app.js?v=2.8.3"></script>
+    <script src="data_toefl.js?v=2.8.4"></script>
+    <script type="module" src="app.js?v=2.8.4"></script>
     
     <script>
-        // PWA Service Worker Registration (auto-reload once on SW update)
+        // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
-            const hadController = Boolean(navigator.serviceWorker.controller);
-            let swRefreshing = false;
-            navigator.serviceWorker.addEventListener('controllerchange', () => {
-                if (hadController && !swRefreshing) {
-                    swRefreshing = true;
-                    window.location.reload();
-                }
-            });
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.8.3')
+                navigator.serviceWorker.register('./sw.js?v=2.8.4')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
