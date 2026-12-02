@@ -6634,8 +6634,16 @@ body.cart-fullscreen-mode .app-main {
 }
 
 body.sidebar-collapsed .sidebar-sub-label,
+.app-shell.sidebar-collapsed .sidebar-sub-label,
 .app-sidebar.collapsed .sidebar-sub-label {
-    display: none;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    color: transparent !important;
+    padding: 0 !important;
+    margin: 8px 10px !important;
+    height: 1px !important;
+    border-top: 1px solid #e2e8f0 !important;
+    overflow: hidden;
 }
 
 .beranda-quickstart-card {
