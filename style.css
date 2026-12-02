@@ -6619,3 +6619,114 @@ body.cart-fullscreen-mode .app-main {
 .cc-tab .cc-notif-badge {
     margin-left: 5px;
 }
+
+
+/* SIDEBAR SUB-GROUPS & BERANDA QUICKSTART */
+.sidebar-sub-label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    color: #94a3b8;
+    padding: 12px 12px 4px;
+    margin-top: 4px;
+    border-top: 1px dashed #e2e8f0;
+    text-transform: uppercase;
+}
+
+body.sidebar-collapsed .sidebar-sub-label,
+.app-sidebar.collapsed .sidebar-sub-label {
+    display: none;
+}
+
+.beranda-quickstart-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    border: 1.5px solid #bfdbfe;
+    border-radius: 18px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 22px rgba(30, 58, 138, 0.06);
+}
+
+.bqs-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #dbeafe;
+    color: #1e3a8a;
+    font-size: 0.68rem;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.4px;
+    margin-bottom: 6px;
+}
+
+.beranda-quickstart-card h3 {
+    margin: 0 0 4px;
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.beranda-quickstart-card p {
+    margin: 0 0 14px;
+    font-size: 0.83rem;
+    color: #475569;
+    line-height: 1.45;
+}
+
+.bqs-btn-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.bqs-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-family: var(--font-main);
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.14s ease;
+}
+
+.bqs-btn.twk {
+    background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
+    box-shadow: 0 4px 0 #172554, 0 6px 14px rgba(30, 58, 138, 0.2);
+}
+
+.bqs-btn.tiu {
+    background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    box-shadow: 0 4px 0 #0c4a6e, 0 6px 14px rgba(2, 132, 199, 0.2);
+}
+
+.bqs-btn.tkp {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    box-shadow: 0 4px 0 #064e3b, 0 6px 14px rgba(5, 150, 105, 0.2);
+}
+
+.bqs-btn:hover {
+    transform: translateY(-1.5px);
+    filter: brightness(1.06);
+}
+
+.bqs-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.5);
+}
+
+@media (max-width: 760px) {
+    .bqs-btn-row {
+        grid-template-columns: 1fr;
+    }
+    .beranda-quickstart-card {
+        padding: 15px 14px;
+    }
+}

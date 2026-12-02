@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.1">
+    <link rel="stylesheet" href="style.css?v=2.9.2">
 </head>
 <body>
 
@@ -463,7 +463,7 @@
                     <p class="pricing-desc">Semua benefit Gold + Latihan Mandiri TOEFL &amp; FREE Download PDF Materi &amp; Soal.</p>
                     <ul class="pricing-list">
                         <li><i class="fas fa-check-circle"></i><span><strong>Semua Akses Paket Gold</strong> (270 Paket • 10.780 Soal + 5× TO Akbar + Pusat Studi + AI Mentor + CBT Arena 4 Peserta)</span></li>
-                        <li><i class="fas fa-check-circle"></i><span><strong>BONUS Latihan Mandiri TOEFL</strong> (Structure, Reading &amp; Listening)</span></li>
+                        <li><i class="fas fa-check-circle"></i><span><strong>BONUS Latihan Mandiri TOEFL</strong> (Untuk syarat instansi spt Kemenkeu/Kemenlu)</span></li>
                         <li><i class="fas fa-check-circle"></i><span><strong>FREE Download PDF Kumpulan Soal &amp; Materi</strong> per Subtes (TWK, TIU, TKP, TOEFL)</span></li>
                         <li><i class="fas fa-check-circle"></i><span><strong>Cetak A4 Rapi + Soal &amp; Pembahasan</strong> siap belajar offline</span></li>
                     </ul>
@@ -498,6 +498,7 @@
                 <button class="sidebar-item" data-view="cbt" onclick="window.switchAppView('cbt')">
                     <i class="fas fa-users"></i><span>CBT Arena</span>
                 </button>
+                <div class="sidebar-sub-label">BELAJAR &amp; MATERI</div>
                 <button class="sidebar-item" data-view="brankas" onclick="window.switchAppView('brankas')">
                     <i class="fas fa-vault"></i><span>Brankas Pembahasan</span>
                 </button>
@@ -513,6 +514,7 @@
                     <i class="fas fa-file-pdf"></i><span>Download PDF Materi &amp; Soal</span>
                     <span class="sidebar-badge platinum">PLATINUM</span>
                 </button>
+                <div class="sidebar-sub-label">BANTUAN &amp; AI</div>
                 <button class="sidebar-item" data-view="diskusi" onclick="window.switchAppView('diskusi')">
                     <i class="fas fa-headset"></i><span>Informasi &amp; Pengaduan</span>
                 </button>
@@ -603,6 +605,28 @@
                             <div class="kpi-value" id="kpiTierValue">FREE</div>
                             <div class="kpi-sub">Klik untuk Upgrade</div>
                         </div>
+                    </div>
+                </div>
+
+                <!-- LANGKAH PERTAMA PENGGUNA BARU (1-KLIK COBA GRATIS) -->
+                <div class="beranda-quickstart-card" id="berandaFirstTimeGuide">
+                    <div class="bqs-head">
+                        <div>
+                            <span class="bqs-pill"><i class="fas fa-bolt"></i> MULAI CEPAT • GRATIS TANPA SYARAT</span>
+                            <h3>Baru Pertama Kali? Langsung Jajal 1 Paket Gratis di Sini!</h3>
+                            <p><strong>Simulasi CAT</strong> untuk latihan fokus per subtes, <strong>Tryout SKD</strong> untuk ujian gabungan 110 soal, dan <strong>CBT Arena</strong> untuk duel bareng teman.</p>
+                        </div>
+                    </div>
+                    <div class="bqs-btn-row">
+                        <button type="button" class="bqs-btn twk" onclick="window.mulaiSingleplayer('twk_gratis', 1)">
+                            <i class="fas fa-landmark"></i> Coba TWK Gratis #1 (30 Soal)
+                        </button>
+                        <button type="button" class="bqs-btn tiu" onclick="window.mulaiSingleplayer('tiu_gratis', 1)">
+                            <i class="fas fa-brain"></i> Coba TIU Gratis #1 (35 Soal)
+                        </button>
+                        <button type="button" class="bqs-btn tkp" onclick="window.mulaiSingleplayer('tkp_gratis', 1)">
+                            <i class="fas fa-user-check"></i> Coba TKP Gratis #1 (45 Soal)
+                        </button>
                     </div>
                 </div>
 
@@ -1905,14 +1929,14 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.6.0"></script>
-    <script src="data_toefl.js?v=2.9.1"></script>
-    <script type="module" src="app.js?v=2.9.1"></script>
+    <script src="data_toefl.js?v=2.9.2"></script>
+    <script type="module" src="app.js?v=2.9.2"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.1')
+                navigator.serviceWorker.register('./sw.js?v=2.9.2')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
