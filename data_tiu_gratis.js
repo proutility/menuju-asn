@@ -1,148 +1,168 @@
 // BANK SOAL TIU GRATIS (3 PAKET x 35 SOAL = 105 SOAL)
 window.DATA_TIU_GRATIS = [
   {
-    "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **PROMINEN** adalah...",
-    "opsi": [
-      {
-        "label": "A",
-        "teks": "Terpencil",
-        "benar": false
-      },
-      {
-        "label": "B",
-        "teks": "Terkemuka",
-        "benar": true
-      },
-      {
-        "label": "C",
-        "teks": "Terbatas",
-        "benar": false
-      },
-      {
-        "label": "D",
-        "teks": "Terselubung",
-        "benar": false
-      },
-      {
-        "label": "E",
-        "teks": "Terstruktur",
-        "benar": false
-      }
-    ],
-    "kunci": "B",
-    "pembahasan": "Menurut KBBI, 'prominen' berarti terkemuka, menonjol, atau penting.",
     "id": "tiu_gratis_001",
-    "mode": "lama"
-  },
-  {
     "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **RESTRIKSI** adalah...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan modul pelatihan di tiga loket berbeda:\n• Loket 1: memproses 5 modul pelatihan membutuhkan 20 menit.\n• Loket 2: memproses 14 modul pelatihan membutuhkan 47 menit.\n• Loket 3: memproses 19 modul pelatihan membutuhkan 62 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 26 modul pelatihan?",
     "opsi": [
       {
         "label": "A",
-        "teks": "Perluasan",
-        "benar": false
+        "teks": "88 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Pengawasan",
-        "benar": false
+        "teks": "80 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Pengembalian",
-        "benar": false
+        "teks": "86 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Pemulihan",
-        "benar": false
+        "teks": "78 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Pembatasan",
-        "benar": true
+        "teks": "83 menit",
+        "benar": true,
+        "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Menurut KBBI, 'restriksi' berarti pembatasan atau pengekangan.",
-    "id": "tiu_gratis_002",
-    "mode": "lama"
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah modul pelatihan antara Loket 1→2 adalah (47 − 20) ÷ (14 − 5) = 3 menit per modul pelatihan.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 20 − (3 × 5) = +5 menit persiapan. Jadi aturan umum: (3 × jumlah) + 5.\nUji & Prediksi:: Loket 3: (3 × 19) + 5 = 62 menit (cocok). Untuk 26: (3 × 26) + 5 = 83 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi E (83 menit)."
   },
   {
+    "id": "tiu_gratis_002",
     "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "CEROBOH : CELAKA = ...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"LOBU\" dikodekan menjadi \"OREX\"\n• \"FICE\" dikodekan menjadi \"ILFH\"\n• \"DATE\" dikodekan menjadi \"GDWH\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"LEBU\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Rajin : Pintar",
-        "benar": false
+        "teks": "PIFY",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Cepat : Lambat",
-        "benar": false
+        "teks": "NGDW",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Malas : Gagal",
-        "benar": true
+        "teks": "OIFY",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Hati-hati : Rugi",
-        "benar": false
+        "teks": "XEHO",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Lelah : Istirahat",
-        "benar": false
+        "teks": "OHEX",
+        "benar": true,
+        "poin": 5
+      }
+    ],
+    "kunci": "E",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (L→O, F→I, D→G).\nTarik Pola Induktif:: Setiap huruf digeser maju +3 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"LEBU\" digeser +3 menjadi \"OHEX\".\nKesimpulan:: Jawaban yang tepat adalah opsi E (OHEX)."
+  },
+  {
+    "id": "tiu_gratis_003",
+    "kategori": "TIU",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan layanan perizinan berbasis aplikasi daring, waktu tunggu rata-rata warga di Kabupaten Klaten tercatat menurun 32%.\n(2) Di Kota Bengkulu, kebijakan layanan perizinan berbasis aplikasi daring membuat waktu tunggu rata-rata warga menurun 38%.\n(3) Pemantauan di Kota Banjarmasin juga mencatat waktu tunggu rata-rata warga menurun 43% pasca pelaksanaan layanan perizinan berbasis aplikasi daring.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian waktu tunggu rata-rata warga.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Klaten secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Penerapan pelayanan publik berbasis digital cenderung efektif untuk memangkas waktu antrean masyarakat secara nyata di wilayah pengamatan.",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Jika tidak menerapkan layanan perizinan berbasis aplikasi daring, waktu tunggu rata-rata warga di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kota Bengkulu.",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Relasi sebab-akibat negatif: sikap 'ceroboh' berakibat 'celaka', sebagaimana sikap 'malas' berakibat 'gagal'.",
-    "id": "tiu_gratis_003",
-    "mode": "lama"
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Klaten, Kota Bengkulu, Kota Banjarmasin) sama-sama menunjukkan dampak positif setelah menerapkan layanan perizinan berbasis aplikasi daring.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi C."
   },
   {
+    "id": "tiu_gratis_004",
     "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "ARSIP : LEMARI = BUKU : ...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program pendampingan kemasan dan pemasaran digital UMKM, omzet bulanan perajin lokal di Kota Ternate tercatat meningkat 25%.\n(2) Di Kabupaten Sukabumi, kebijakan program pendampingan kemasan dan pemasaran digital UMKM membuat omzet bulanan perajin lokal meningkat 40%.\n(3) Pemantauan di Kabupaten Purworejo juga mencatat omzet bulanan perajin lokal meningkat 36% pasca pelaksanaan program pendampingan kemasan dan pemasaran digital UMKM.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Perpustakaan",
-        "benar": true
+        "teks": "Jika tidak menerapkan program pendampingan kemasan dan pemasaran digital UMKM, omzet bulanan perajin lokal di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Penerbit",
-        "benar": false
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Ternate secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Kertas",
-        "benar": false
+        "teks": "Hanya Kota Ternate, Kabupaten Sukabumi, dan Kabupaten Purworejo yang mampu menjalankan pendampingan terpadu usaha mikro secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Pembaca",
-        "benar": false
+        "teks": "Berdasarkan fakta pengamatan, pendampingan terpadu usaha mikro berpotensi membantu mendorong kenaikan pendapatan pelaku usaha lokal secara bertahap.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Penulis",
-        "benar": false
+        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian omzet bulanan perajin lokal.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Relasi objek dan tempat penyimpanannya: 'arsip' disimpan di dalam 'lemari', sedangkan 'buku' disimpan di 'perpustakaan'.",
-    "id": "tiu_gratis_004",
-    "mode": "lama"
+    "kunci": "D",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Ternate, Kabupaten Sukabumi, Kabupaten Purworejo) sama-sama menunjukkan dampak positif setelah menerapkan program pendampingan kemasan dan pemasaran digital UMKM.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi D."
   },
   {
     "kategori": "TIU",
@@ -1009,76 +1029,86 @@ window.DATA_TIU_GRATIS = [
     "mode": "baru"
   },
   {
+    "id": "tiu_gratis_029",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Perhatikan kelima gambar berikut. Pilihlah SATU gambar yang tidak memiliki kesamaan pola rotasi dengan keempat gambar lainnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><polygon points=\"15.4,41.6 17.7,19.2 39.8,14.5 51.1,34.0 36.0,50.8\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"22.4,15.4 48.6,22.4 41.6,48.6 15.4,41.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><polygon points=\"48.6,22.4 32.0,51.2 15.4,22.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><polygon points=\"22.4,15.4 44.8,17.7 49.5,39.8 30.0,51.1 13.2,36.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"48.6,22.4 41.6,48.6 15.4,41.6 22.4,15.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><polygon points=\"41.6,48.6 12.8,32.0 41.6,15.4\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><polygon points=\"48.6,22.4 46.3,44.8 24.2,49.5 12.9,30.0 28.0,13.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"41.6,48.6 15.4,41.6 22.4,15.4 48.6,22.4\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(90) scale(-1,1) translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"15.4,41.6 32.0,12.8 48.6,41.6\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"15.4,41.6 22.4,15.4 48.6,22.4 41.6,48.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"15.4,41.6 32.0,12.8 48.6,41.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"22.4,15.4 51.2,32.0 22.4,48.6\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"15.4,41.6 32.0,12.8 48.6,41.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "A"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(90)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "B"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(180)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "C"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(270)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "D"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(0)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "E"
+        "poin": 5
       }
     ],
-    "pembahasan": "Keempat gambar lainnya merupakan hasil rotasi murni (0°, 90°, 180°, 270°) dari bentuk huruf-L yang sama, sedangkan satu gambar mengalami pencerminan (mirror).",
-    "id": "tiu_gratis_029",
-    "kunci": "A",
-    "mode": "lama"
+    "kunci": "E",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu segilima, Kolom 2 selalu persegi, dan Kolom 3 selalu segitiga.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (1 → 2 → 3).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi E (segitiga, 3 titik, arsir polos)."
   },
   {
+    "id": "tiu_gratis_030",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Pilihlah SATU gambar yang berbeda pola hubungannya antara bentuk bangun datar dan titik di dalamnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"27.0,13.5 50.5,37.0 18.4,45.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><polygon points=\"50.5,27.0 37.0,50.5 13.5,37.0 27.0,13.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"50.5,27.0 27.0,50.5 18.4,18.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><polygon points=\"37.0,50.5 13.5,37.0 27.0,13.5 50.5,27.0\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"37.0,50.5 13.5,27.0 45.6,18.4\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,54.0 15.8,54.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,37.0 27.0,13.5 50.5,27.0 37.0,50.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "A"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 68.0,40.0 40.0,68.0 12.0,40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"51.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,37.0 27.0,13.5 50.5,27.0 37.0,50.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "B"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 66.6,31.3 56.5,62.7 23.5,62.7 13.4,31.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"50.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"46.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"33.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"29.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
-        "benar": false,
-        "label": "C"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,54.0 15.8,54.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"50.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"46.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"33.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"29.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,37.0 27.0,13.5 50.5,27.0 37.0,50.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "D"
+        "poin": 5
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,26.0 64.2,54.0 40.0,68.0 15.8,54.0 15.8,26.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"27.0,13.5 50.5,27.0 37.0,50.5 13.5,37.0\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></svg>",
         "benar": false,
-        "label": "E"
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,37.0 37.0,13.5 45.6,45.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "pembahasan": "Pada empat gambar lainnya, jumlah titik di dalam bangun sama dengan jumlah sisi poligonnya. Pada gambar yang berbeda, jumlah titik tidak sama dengan jumlah sisinya.",
-    "id": "tiu_gratis_030",
-    "kunci": "D",
-    "mode": "lama"
+    "kunci": "C",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu lingkaran, Kolom 2 selalu segitiga, dan Kolom 3 selalu persegi.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (2 → 3 → 4).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi C (persegi, 4 titik, arsir polos)."
   },
   {
     "kategori": "TIU",
@@ -1266,148 +1296,168 @@ window.DATA_TIU_GRATIS = [
     "mode": "lama"
   },
   {
-    "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **RESIDU** adalah...",
-    "opsi": [
-      {
-        "label": "A",
-        "teks": "Larutan",
-        "benar": false
-      },
-      {
-        "label": "B",
-        "teks": "Endapan",
-        "benar": true
-      },
-      {
-        "label": "C",
-        "teks": "Saringan",
-        "benar": false
-      },
-      {
-        "label": "D",
-        "teks": "Campuran",
-        "benar": false
-      },
-      {
-        "label": "E",
-        "teks": "Uapan",
-        "benar": false
-      }
-    ],
-    "kunci": "B",
-    "pembahasan": "Menurut KBBI, 'residu' berarti ampas, endapan, atau sisa.",
     "id": "tiu_gratis_036",
-    "mode": "lama"
-  },
-  {
     "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **RIGID** adalah...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan arsip digital di tiga loket berbeda:\n• Loket 1: memproses 9 arsip digital membutuhkan 27 menit.\n• Loket 2: memproses 14 arsip digital membutuhkan 37 menit.\n• Loket 3: memproses 18 arsip digital membutuhkan 45 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 24 arsip digital?",
     "opsi": [
       {
         "label": "A",
-        "teks": "Lentur",
-        "benar": false
+        "teks": "55 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Dinamis",
-        "benar": false
+        "teks": "48 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Rapuh",
-        "benar": false
+        "teks": "57 menit",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Halus",
-        "benar": false
+        "teks": "59 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Kaku",
-        "benar": true
-      }
-    ],
-    "kunci": "E",
-    "pembahasan": "Menurut KBBI, 'rigid' berarti kaku atau tidak mudah berubah/fleksibel.",
-    "id": "tiu_gratis_037",
-    "mode": "lama"
-  },
-  {
-    "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "HAKIM : PALU = DOKTER : ...",
-    "opsi": [
-      {
-        "label": "A",
-        "teks": "Pasien",
-        "benar": false
-      },
-      {
-        "label": "B",
-        "teks": "Rumah Sakit",
-        "benar": false
-      },
-      {
-        "label": "C",
-        "teks": "Stetoskop",
-        "benar": true
-      },
-      {
-        "label": "D",
-        "teks": "Resep",
-        "benar": false
-      },
-      {
-        "label": "E",
-        "teks": "Kesehatan",
-        "benar": false
+        "teks": "66 menit",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Relasi profesi dan alat kerja khasnya: 'hakim' identik dengan 'palu', sebagaimana 'dokter' identik dengan 'stetoskop'.",
-    "id": "tiu_gratis_038",
-    "mode": "lama"
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah arsip digital antara Loket 1→2 adalah (37 − 27) ÷ (14 − 9) = 2 menit per arsip digital.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 27 − (2 × 9) = +9 menit persiapan. Jadi aturan umum: (2 × jumlah) + 9.\nUji & Prediksi:: Loket 3: (2 × 18) + 9 = 45 menit (cocok). Untuk 24: (2 × 24) + 9 = 57 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi C (57 menit)."
   },
   {
+    "id": "tiu_gratis_037",
     "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "KERING : LEMBAP = GELAP : ...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"FUBI\" dikodekan menjadi \"GVCJ\"\n• \"KAHO\" dikodekan menjadi \"LBIP\"\n• \"SEJU\" dikodekan menjadi \"TFKV\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"HUBA\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Terang",
-        "benar": true
+        "teks": "JWDC",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Malam",
-        "benar": false
+        "teks": "IVCB",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Hitam",
-        "benar": false
+        "teks": "PCJI",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Lampu",
-        "benar": false
+        "teks": "BCVI",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Redup",
-        "benar": false
+        "teks": "IWDC",
+        "benar": false,
+        "poin": 0
+      }
+    ],
+    "kunci": "B",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (F→G, K→L, S→T).\nTarik Pola Induktif:: Setiap huruf digeser maju +1 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"HUBA\" digeser +1 menjadi \"IVCB\".\nKesimpulan:: Jawaban yang tepat adalah opsi B (IVCB)."
+  },
+  {
+    "id": "tiu_gratis_038",
+    "kategori": "TIU",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi, tinggi genangan pasang rob di permukiman di Kabupaten Pacitan tercatat berkurang 19%.\n(2) Di Kota Cirebon, kebijakan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi membuat tinggi genangan pasang rob di permukiman berkurang 41%.\n(3) Pemantauan di Kota Makassar juga mencatat tinggi genangan pasang rob di permukiman berkurang 29% pasca pelaksanaan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Penerapan rehabilitasi ekosistem pesisir alami cenderung efektif untuk membantu meredam dampak genangan rob di wilayah pantai di wilayah pengamatan.",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Jika tidak menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi, tinggi genangan pasang rob di permukiman di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kota Cirebon.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Pacitan secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Hanya Kabupaten Pacitan, Kota Cirebon, dan Kota Makassar yang mampu menjalankan rehabilitasi ekosistem pesisir alami secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "A",
-    "pembahasan": "Relasi antonim (lawan kondisi): 'kering' berlawanan dengan 'lembap', sebagaimana 'gelap' berlawanan dengan 'terang'.",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Pacitan, Kota Cirebon, Kota Makassar) sama-sama menunjukkan dampak positif setelah menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
+  },
+  {
     "id": "tiu_gratis_039",
-    "mode": "lama"
+    "kategori": "TIU",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan pelatihan pembukuan digital untuk koperasi tani desa, ketepatan laporan keuangan tahunan koperasi di Kota Banjarmasin tercatat meningkat 34%.\n(2) Di Kabupaten Kebumen, kebijakan pelatihan pembukuan digital untuk koperasi tani desa membuat ketepatan laporan keuangan tahunan koperasi meningkat 38%.\n(3) Pemantauan di Kabupaten Nganjuk juga mencatat ketepatan laporan keuangan tahunan koperasi meningkat 30% pasca pelaksanaan pelatihan pembukuan digital untuk koperasi tani desa.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Hanya Kota Banjarmasin, Kabupaten Kebumen, dan Kabupaten Nganjuk yang mampu menjalankan penguatan tata kelola akuntansi koperasi secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Banjarmasin secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Jika tidak menerapkan pelatihan pembukuan digital untuk koperasi tani desa, ketepatan laporan keuangan tahunan koperasi di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kabupaten Kebumen.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Berdasarkan fakta pengamatan, penguatan tata kelola akuntansi koperasi berpotensi membantu memperbaiki akuntabilitas pelaporan keuangan desa secara bertahap.",
+        "benar": true,
+        "poin": 5
+      }
+    ],
+    "kunci": "E",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Banjarmasin, Kabupaten Kebumen, Kabupaten Nganjuk) sama-sama menunjukkan dampak positif setelah menerapkan pelatihan pembukuan digital untuk koperasi tani desa.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi E."
   },
   {
     "kategori": "TIU",
@@ -2274,76 +2324,86 @@ window.DATA_TIU_GRATIS = [
     "mode": "baru"
   },
   {
+    "id": "tiu_gratis_064",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Perhatikan kelima gambar berikut. Pilihlah SATU gambar yang tidak memiliki kesamaan pola rotasi dengan keempat gambar lainnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"32.0,12.8 51.2,32.0 32.0,51.2 12.8,32.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><polygon points=\"51.2,32.0 37.9,50.3 16.5,43.3 16.5,20.7 37.9,13.7\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"51.2,32.0 32.0,51.2 12.8,32.0 32.0,12.8\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><polygon points=\"32.0,51.2 13.7,37.9 20.7,16.5 43.3,16.5 50.3,37.9\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"32.0,51.2 12.8,32.0 32.0,12.8 51.2,32.0\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(135) scale(-1,1) translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"12.8,32.0 32.0,12.8 51.2,32.0 32.0,51.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"12.8,32.0 26.1,13.7 47.5,20.7 47.5,43.3 26.1,50.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "A"
+        "poin": 5
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(135)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"12.8,32.0 26.1,13.7 47.5,20.7 47.5,43.3 26.1,50.3\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "B"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(225)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"32.0,12.8 50.3,26.1 43.3,47.5 20.7,47.5 13.7,26.1\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></svg>",
         "benar": false,
-        "label": "C"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(315)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"12.8,32.0 26.1,13.7 47.5,20.7 47.5,43.3 26.1,50.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "D"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(45)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "E"
+        "poin": 0
       }
     ],
-    "pembahasan": "Keempat gambar lainnya merupakan hasil rotasi murni (0°, 90°, 180°, 270°) dari bentuk huruf-L yang sama, sedangkan satu gambar mengalami pencerminan (mirror).",
-    "id": "tiu_gratis_064",
-    "kunci": "A",
-    "mode": "lama"
+    "kunci": "B",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu lingkaran, Kolom 2 selalu persegi, dan Kolom 3 selalu segilima.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (1 → 2 → 3).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi B (segilima, 3 titik, arsir polos)."
   },
   {
+    "id": "tiu_gratis_065",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Pilihlah SATU gambar yang berbeda pola hubungannya antara bentuk bangun datar dan titik di dalamnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"37.0,13.5 51.2,31.0 38.9,49.9 17.1,44.1 15.9,21.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><polygon points=\"50.5,37.0 37.0,50.5 18.4,45.6 13.5,27.0 27.0,13.5 45.6,18.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"50.5,37.0 33.0,51.2 14.1,38.9 19.9,17.1 42.5,15.9\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><polygon points=\"27.0,50.5 13.5,37.0 18.4,18.4 37.0,13.5 50.5,27.0 45.6,45.6\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"27.0,50.5 12.8,33.0 25.1,14.1 46.9,19.9 48.1,42.5\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,54.0 15.8,54.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,27.0 27.0,13.5 45.6,18.4 50.5,37.0 37.0,50.5 18.4,45.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "A"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 68.0,40.0 40.0,68.0 12.0,40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"51.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,27.0 27.0,13.5 45.6,18.4 50.5,37.0 37.0,50.5 18.4,45.6\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "B"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 66.6,31.3 56.5,62.7 23.5,62.7 13.4,31.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"50.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"46.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"33.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"29.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
-        "benar": false,
-        "label": "C"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 68.0,40.0 40.0,68.0 12.0,40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,27.0 27.0,13.5 45.6,18.4 50.5,37.0 37.0,50.5 18.4,45.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "D"
+        "poin": 5
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,26.0 64.2,54.0 40.0,68.0 15.8,54.0 15.8,26.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"37.0,13.5 50.5,27.0 45.6,45.6 27.0,50.5 13.5,37.0 18.4,18.4\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></svg>",
         "benar": false,
-        "label": "E"
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"13.5,27.0 31.0,12.8 49.9,25.1 44.1,46.9 21.5,48.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "pembahasan": "Pada empat gambar lainnya, jumlah titik di dalam bangun sama dengan jumlah sisi poligonnya. Pada gambar yang berbeda, jumlah titik tidak sama dengan jumlah sisinya.",
-    "id": "tiu_gratis_065",
-    "kunci": "D",
-    "mode": "lama"
+    "kunci": "C",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu lingkaran, Kolom 2 selalu segilima, dan Kolom 3 selalu segienam.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (2 → 3 → 4).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi C (segienam, 4 titik, arsir polos)."
   },
   {
     "kategori": "TIU",
@@ -2531,148 +2591,168 @@ window.DATA_TIU_GRATIS = [
     "mode": "lama"
   },
   {
-    "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **REMISI** adalah...",
-    "opsi": [
-      {
-        "label": "A",
-        "teks": "Penambahan masa tahanan",
-        "benar": false
-      },
-      {
-        "label": "B",
-        "teks": "Pengurangan masa hukuman",
-        "benar": true
-      },
-      {
-        "label": "C",
-        "teks": "Pembebasan tanpa syarat",
-        "benar": false
-      },
-      {
-        "label": "D",
-        "teks": "Pemindahan lokasi tahanan",
-        "benar": false
-      },
-      {
-        "label": "E",
-        "teks": "Penundaan sidang perkara",
-        "benar": false
-      }
-    ],
-    "kunci": "B",
-    "pembahasan": "Menurut KBBI, 'remisi' adalah pengampunan atau pengurangan hukuman yang diberikan kepada narapidana.",
     "id": "tiu_gratis_071",
-    "mode": "lama"
-  },
-  {
     "kategori": "TIU",
-    "subKategori": "Verbal - Kosakata & Sinonim",
-    "soal": "Sinonim yang paling tepat untuk kata **RESISTAN** adalah...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan berkas di tiga loket berbeda:\n• Loket 1: memproses 8 berkas membutuhkan 45 menit.\n• Loket 2: memproses 13 berkas membutuhkan 70 menit.\n• Loket 3: memproses 21 berkas membutuhkan 110 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 26 berkas?",
     "opsi": [
       {
         "label": "A",
-        "teks": "Rentan",
-        "benar": false
+        "teks": "130 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Rapuh",
-        "benar": false
+        "teks": "156 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Peka",
-        "benar": false
+        "teks": "135 menit",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Loyo",
-        "benar": false
+        "teks": "138 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Kebal",
-        "benar": true
-      }
-    ],
-    "kunci": "E",
-    "pembahasan": "Menurut KBBI, 'resistan' berarti tahan terhadap sesuatu atau kebal.",
-    "id": "tiu_gratis_072",
-    "mode": "lama"
-  },
-  {
-    "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "BENANG : KAIN = KATA : ...",
-    "opsi": [
-      {
-        "label": "A",
-        "teks": "Huruf",
-        "benar": false
-      },
-      {
-        "label": "B",
-        "teks": "Kamera",
-        "benar": false
-      },
-      {
-        "label": "C",
-        "teks": "Kalimat",
-        "benar": true
-      },
-      {
-        "label": "D",
-        "teks": "Pena",
-        "benar": false
-      },
-      {
-        "label": "E",
-        "teks": "Kertas",
-        "benar": false
+        "teks": "140 menit",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Relasi bagian pembentuk: kumpulan 'benang' ditenun menjadi 'kain', sebagaimana kumpulan 'kata' dirangkai menjadi 'kalimat'.",
-    "id": "tiu_gratis_073",
-    "mode": "lama"
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah berkas antara Loket 1→2 adalah (70 − 45) ÷ (13 − 8) = 5 menit per berkas.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 45 − (5 × 8) = +5 menit persiapan. Jadi aturan umum: (5 × jumlah) + 5.\nUji & Prediksi:: Loket 3: (5 × 21) + 5 = 110 menit (cocok). Untuk 26: (5 × 26) + 5 = 135 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi C (135 menit)."
   },
   {
+    "id": "tiu_gratis_072",
     "kategori": "TIU",
-    "subKategori": "Verbal - Analogi",
-    "soal": "VAKSIN : PENYAKIT = PAYUNG : ...",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"FEJA\" dikodekan menjadi \"MLQH\"\n• \"TUDU\" dikodekan menjadi \"ABKB\"\n• \"CUKA\" dikodekan menjadi \"JBRH\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"HAKA\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Hujan",
-        "benar": true
+        "teks": "PISI",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Awan",
-        "benar": false
+        "teks": "OISI",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Angin",
-        "benar": false
+        "teks": "NGQG",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Basah",
-        "benar": false
+        "teks": "HRHO",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Musim",
-        "benar": false
+        "teks": "OHRH",
+        "benar": true,
+        "poin": 5
+      }
+    ],
+    "kunci": "E",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (F→M, T→A, C→J).\nTarik Pola Induktif:: Setiap huruf digeser maju +7 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"HAKA\" digeser +7 menjadi \"OHRH\".\nKesimpulan:: Jawaban yang tepat adalah opsi E (OHRH)."
+  },
+  {
+    "id": "tiu_gratis_073",
+    "kategori": "TIU",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program irigasi tetes hemat air di lahan hortikultura kering, hasil panen petani pada musim kemarau di Kabupaten Tuban tercatat meningkat 24%.\n(2) Di Kota Palembang, kebijakan program irigasi tetes hemat air di lahan hortikultura kering membuat hasil panen petani pada musim kemarau meningkat 39%.\n(3) Pemantauan di Kabupaten Garut juga mencatat hasil panen petani pada musim kemarau meningkat 37% pasca pelaksanaan program irigasi tetes hemat air di lahan hortikultura kering.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Penerapan teknologi pengairan presisi pertanian cenderung efektif untuk membantu menjaga produktivitas panen saat pasokan air terbatas di wilayah pengamatan.",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Hanya Kabupaten Tuban, Kota Palembang, dan Kabupaten Garut yang mampu menjalankan teknologi pengairan presisi pertanian secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Tuban secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Jika tidak menerapkan program irigasi tetes hemat air di lahan hortikultura kering, hasil panen petani pada musim kemarau di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian hasil panen petani pada musim kemarau.",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "A",
-    "pembahasan": "Relasi fungsi pelindung: 'vaksin' digunakan untuk melindungi dari 'penyakit', sebagaimana 'payung' melindungi dari 'hujan'.",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Tuban, Kota Palembang, Kabupaten Garut) sama-sama menunjukkan dampak positif setelah menerapkan program irigasi tetes hemat air di lahan hortikultura kering.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
+  },
+  {
     "id": "tiu_gratis_074",
-    "mode": "lama"
+    "kategori": "TIU",
+    "subKategori": "Verbal - Penalaran Induktif",
+    "mode": "baru",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN, insiden kebocoran akun portal kepegawaian di Kota Makassar tercatat menurun 34%.\n(2) Di Kabupaten Cilacap, kebijakan audit berkala keamanan kata sandi dan autentikasi ganda ASN membuat insiden kebocoran akun portal kepegawaian menurun 40%.\n(3) Pemantauan di Kabupaten Sleman juga mencatat insiden kebocoran akun portal kepegawaian menurun 43% pasca pelaksanaan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "opsi": [
+      {
+        "label": "A",
+        "teks": "Berdasarkan fakta pengamatan, penguatan disiplin keamanan akses internal berpotensi membantu memperkecil risiko peretasan sistem layanan pemerintahan secara bertahap.",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
+        "teks": "Jika tidak menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN, insiden kebocoran akun portal kepegawaian di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian insiden kebocoran akun portal kepegawaian.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kabupaten Cilacap.",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Makassar secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "benar": false,
+        "poin": 0
+      }
+    ],
+    "kunci": "A",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Makassar, Kabupaten Cilacap, Kabupaten Sleman) sama-sama menunjukkan dampak positif setelah menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
   },
   {
     "kategori": "TIU",
@@ -3539,76 +3619,86 @@ window.DATA_TIU_GRATIS = [
     "mode": "baru"
   },
   {
+    "id": "tiu_gratis_099",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Perhatikan kelima gambar berikut. Pilihlah SATU gambar yang tidak memiliki kesamaan pola rotasi dengan keempat gambar lainnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><polygon points=\"15.4,22.4 48.6,22.4 32.0,51.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"41.6,15.4 48.6,41.6 22.4,48.6 15.4,22.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><polygon points=\"41.6,15.4 41.6,48.6 12.8,32.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"48.6,41.6 22.4,48.6 15.4,22.4 41.6,15.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><polygon points=\"48.6,41.6 15.4,41.6 32.0,12.8\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"22.4,48.6 15.4,22.4 41.6,15.4 48.6,41.6\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(180) scale(-1,1) translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "A"
+        "poin": 5
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(180)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"15.4,22.4 41.6,15.4 48.6,41.6 22.4,48.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "B"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(270)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "C"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(360)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></svg>",
         "benar": false,
-        "label": "D"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\">\n    <g transform=\"translate(40,40) rotate(90)  translate(-40,-40)\">\n      <path d=\"M24,18 L24,58 L54,58 L54,48 L34,48 L34,18 Z\" fill=\"#1e293b\"/>\n      <circle cx=\"48\" cy=\"28\" r=\"6\" fill=\"#1e3a8a\"/>\n    </g>\n  </svg>",
-        "benar": false,
-        "label": "E"
+        "poin": 0
       }
     ],
-    "pembahasan": "Keempat gambar lainnya merupakan hasil rotasi murni (0°, 90°, 180°, 270°) dari bentuk huruf-L yang sama, sedangkan satu gambar mengalami pencerminan (mirror).",
-    "id": "tiu_gratis_099",
-    "kunci": "A",
-    "mode": "lama"
+    "kunci": "B",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu segitiga, Kolom 2 selalu persegi, dan Kolom 3 selalu lingkaran.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (1 → 2 → 3).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi B (lingkaran, 3 titik, arsir polos)."
   },
   {
+    "id": "tiu_gratis_100",
     "kategori": "TIU",
-    "subKategori": "Figural - Ketidaksamaan",
-    "soal": "Pilihlah SATU gambar yang berbeda pola hubungannya antara bentuk bangun datar dan titik di dalamnya!",
+    "subKategori": "Figural - Penalaran Matriks",
+    "mode": "baru",
+    "soal": "Perhatikan pola Matriks 9 Kotak (3×3) berikut sesuai kisi-kisi terbaru, lalu tentukan gambar yang tepat untuk mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 204\" width=\"204\" height=\"204\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><polygon points=\"18.4,18.4 45.6,18.4 45.6,45.6 18.4,45.6\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#ffffff\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"45.6,18.4 49.1,40.7 29.0,51.0 13.0,35.0 23.3,14.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"6\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,70)\"><polygon points=\"45.6,18.4 45.6,45.6 18.4,45.6 18.4,18.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,70)\"><polygon points=\"45.6,45.6 23.3,49.1 13.0,29.0 29.0,13.0 49.1,23.3\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"70\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,70)\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"6\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,134)\"><polygon points=\"45.6,45.6 18.4,45.6 18.4,18.4 45.6,18.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"134\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,134)\"><polygon points=\"18.4,45.6 14.9,23.3 35.0,13.0 51.0,29.0 40.7,49.1\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></g><rect x=\"134\" y=\"134\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"166\" y=\"173\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,54.0 15.8,54.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"35\" r=\"2.2\" fill=\"#0f172a\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "A"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 68.0,40.0 40.0,68.0 12.0,40.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"51.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "B"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 66.6,31.3 56.5,62.7 23.5,62.7 13.4,31.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"50.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"46.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"31.1\" cy=\"33.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"43.4\" cy=\"29.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"18.4,18.4 40.7,14.9 51.0,35.0 35.0,51.0 14.9,40.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "C"
+        "poin": 0
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 66.6,31.3 56.5,62.7 23.5,62.7 13.4,31.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"46.9\" cy=\"48.6\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"37.6\" cy=\"50.7\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"30.1\" cy=\"44.8\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"30.1\" cy=\"35.2\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"37.6\" cy=\"29.3\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"46.9\" cy=\"31.4\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#334155\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#ffffff\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "D"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><polygon points=\"40.0,12.0 64.2,26.0 64.2,54.0 40.0,68.0 15.8,54.0 15.8,26.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"51.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"49.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"29.0\" cy=\"40.0\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"34.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"45.5\" cy=\"30.5\" r=\"3.2\" fill=\"#0f172a\"/></svg>",
-        "benar": false,
-        "label": "E"
+        "poin": 5
       }
     ],
-    "pembahasan": "Pada empat gambar lainnya, jumlah titik di dalam bangun sama dengan jumlah sisi poligonnya. Pada gambar yang berbeda, jumlah titik tidak sama dengan jumlah sisinya.",
-    "id": "tiu_gratis_100",
-    "kunci": "D",
-    "mode": "lama"
+    "kunci": "E",
+    "pembahasan": "Pola Kolom (Bentuk):: Kolom 1 selalu persegi, Kolom 2 selalu segilima, dan Kolom 3 selalu lingkaran.\nPola Titik:: Turun ke bawah tiap baris titik bertambah 1 (2 → 3 → 4).\nPola Arsiran & Rotasi:: Arsiran bergeser siklik per sel hingga kotak (?) berarsir polos, dan orientasi berputar +90° tiap langkah.\nKesimpulan:: Jawaban yang tepat adalah opsi E (lingkaran, 4 titik, arsir polos)."
   },
   {
     "kategori": "TIU",

@@ -1148,15 +1148,15 @@ function getLockedSubtesLabel(subtesUpper, paketNo) {
 }
 
 function hasTryoutPaketAccess(prof, toNo) {
-    if (Number(toNo) === 0) return true;
+    const n = Number(toNo);
+    if (n === 0 || n === 6) return true; // 2 Tryout Gratis terbuka untuk semua akun
     if (!prof) return false;
-    if (prof.isAdmin) return true;
+    if (prof.isAdmin || prof.isPartner) return true;
     if (!prof.isPaid) return false;
     const t = String(prof.tier || 'free').toLowerCase();
     if (t === 'gold' || t === 'platinum' || t === 'admin') return true;
-    if (t === 'silver') return Number(toNo) <= 3;
-    if (t === 'bronze') return Number(toNo) <= 1;
-    if (t === 'satuan') return Number(toNo) <= 1;
+    if (t === 'silver') return n <= 11; // 8 TO Akbar (#1-#3, #6-#10) + 2 Gratis
+    if (t === 'bronze' || t === 'satuan') return n === 1 || n === 7 || n === 8; // 3 TO Akbar (#1, #6, #7) + 2 Gratis
     return false;
 }
 
@@ -1166,22 +1166,34 @@ window.renderTryoutPaketCards = () => {
 
     const prof = window.currentUserProfile || { tier: 'free', isPaid: false, isAdmin: false };
     const configs = [
-        { no: 0, tierAttr: 'free', badgeLeft: 'GRATIS • SEMUA AKUN', badgeRight: 'TRYOUT GRATIS', icon: 'fa-laptop-code', iconColor: 'blue', title: 'Tryout Gratis (Simulasi SKD)', sub: '110 Soal Pilihan • 100 Menit • TWK + TIU + TKP', desc: 'Simulasi Akbar SKD gratis untuk semua akun (30 TWK, 35 TIU, 45 TKP) lengkap dengan evaluasi Passing Grade BKN.', minTierLabel: 'Gratis Semua Akun', buyers: '999+' },
-        { no: 1, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 1', icon: 'fa-fire', iconColor: 'gold', title: 'TO Akbar #1 — SKD HOTS 2026', sub: '110 Soal • 100 Menit • Standar BKN', desc: 'Tryout Akbar ke-1 dengan kombinasi soal HOTS TWK, TIU, dan TKP berbobot 1–5 + analisis Brankas Pembahasan.', minTierLabel: 'Paket Bronze', buyers: '620+' },
-        { no: 2, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 2', icon: 'fa-bolt', iconColor: 'gold', title: 'TO Akbar #2 — SKD Prediksi 2026', sub: '110 Soal • 100 Menit • Format FR 2026', desc: 'Tryout Akbar ke-2 mencakup soal penalaran kasuistis, numerik tabel/matriks, serta evaluasi nilai subtes otomatis.', minTierLabel: 'Paket Silver', buyers: '510+' },
-        { no: 3, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 3', icon: 'fa-award', iconColor: 'gold', title: 'TO Akbar #3 — SKD Intensif 2026', sub: '110 Soal • 100 Menit • Batch FR 2026', desc: 'Tryout Akbar ke-3 dengan tingkat kesulitan HOTS lanjutan, soal Kecukupan Data TIU & studi kasus TKP Anti-Radikalisme.', minTierLabel: 'Paket Silver', buyers: '475+' },
-        { no: 4, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 4', icon: 'fa-crown', iconColor: 'gold', title: 'TO Akbar #4 — SKD Sultan All-In', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-4 eksklusif Paket Gold dengan komposisi soal Batch 2 FR 2026 (Figural 9 Kotak, Matriks & HOTS).', minTierLabel: 'Paket Gold', buyers: '390+' },
-        { no: 5, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 5', icon: 'fa-trophy', iconColor: 'gold', title: 'TO Akbar #5 — Grand Final SKD 2027', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar pamungkas ke-5 khusus Gold untuk menguji kesiapan penuh menembus Passing Grade & SKB CASN 2027.', minTierLabel: 'Paket Gold', buyers: '365+' }
+        { no: 0, akbarNo: 0, tierAttr: 'free', badgeLeft: 'GRATIS • SEMUA AKUN', badgeRight: 'TRYOUT GRATIS #1', icon: 'fa-laptop-code', iconColor: 'blue', title: 'Tryout Gratis #1 (Simulasi SKD)', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Simulasi Akbar SKD gratis (30 TWK, 35 TIU Penalaran Induktif & Matriks, 45 TKP) dengan evaluasi Passing Grade BKN.', minTierLabel: 'Gratis Semua Akun', buyers: '999+' },
+        { no: 6, akbarNo: 0, tierAttr: 'free', badgeLeft: 'GRATIS • BARU 674/2026', badgeRight: 'TRYOUT GRATIS #2', icon: 'fa-gift', iconColor: 'blue', title: 'Tryout Gratis #2 — Edisi KepmenPANRB 674/2026', sub: '110 Soal Kurasi Baru • 100 Menit • Gratis', desc: 'Tryout gratis ke-2 hasil kurasi gabungan bank soal terbaru sesuai KepmenPANRB 674/2026 (bebas soal duplikat).', minTierLabel: 'Gratis Semua Akun', buyers: '420+' },
+        { no: 1, akbarNo: 1, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 1', icon: 'fa-fire', iconColor: 'gold', title: 'TO Akbar #1 — SKD HOTS 2026', sub: '110 Soal • 100 Menit • Standar BKN', desc: 'Tryout Akbar ke-1 dengan kombinasi soal HOTS TWK, TIU Penalaran Induktif & Matriks, dan TKP berbobot 1–5.', minTierLabel: 'Paket Bronze', buyers: '620+' },
+        { no: 7, akbarNo: 6, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 6', icon: 'fa-shield-alt', iconColor: 'gold', title: 'TO Akbar #6 — Prediksi Kisi-Kisi 674/2026', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-6 terkurasi khusus untuk menguji Penalaran Induktif, Kecukupan Data, Matriks 9 Kotak, dan TWK HOTS.', minTierLabel: 'Paket Bronze', buyers: '310+' },
+        { no: 8, akbarNo: 7, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 7', icon: 'fa-compass', iconColor: 'gold', title: 'TO Akbar #7 — Simulasi Pemantapan SKD', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-7 untuk mengukur konsistensi nilai di atas Passing Grade TWK 65, TIU 80, dan TKP 166.', minTierLabel: 'Paket Bronze', buyers: '285+' },
+        { no: 2, akbarNo: 2, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 2', icon: 'fa-bolt', iconColor: 'gold', title: 'TO Akbar #2 — SKD Prediksi 2026', sub: '110 Soal • 100 Menit • Format 674/2026', desc: 'Tryout Akbar ke-2 mencakup soal penalaran kasuistis, numerik tabel/matriks, serta evaluasi nilai subtes otomatis.', minTierLabel: 'Paket Silver', buyers: '510+' },
+        { no: 3, akbarNo: 3, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 3', icon: 'fa-award', iconColor: 'gold', title: 'TO Akbar #3 — SKD Intensif 2026', sub: '110 Soal • 100 Menit • Format 674/2026', desc: 'Tryout Akbar ke-3 dengan tingkat kesulitan HOTS lanjutan, Kecukupan Data TIU & studi kasus TKP Anti-Radikalisme.', minTierLabel: 'Paket Silver', buyers: '475+' },
+        { no: 9, akbarNo: 8, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 8', icon: 'fa-rocket', iconColor: 'gold', title: 'TO Akbar #8 — Akselerasi Skor TIU & TWK', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Tryout Akbar ke-8 fokus kecepatan penyelesaian Matriks Deret, Tabel Kombinasi Optimal, dan Empat Konsensus Kebangsaan.', minTierLabel: 'Paket Silver', buyers: '260+' },
+        { no: 10, akbarNo: 9, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 9', icon: 'fa-bullseye', iconColor: 'gold', title: 'TO Akbar #9 — Uji Ketahanan Fokus 100 Menit', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Tryout Akbar ke-9 berisi 110 butir unik lintas subtes untuk melatih manajemen waktu menghadapi tes CAT sesungguhnya.', minTierLabel: 'Paket Silver', buyers: '240+' },
+        { no: 11, akbarNo: 10, tierAttr: 'paid', badgeLeft: 'SILVER • GOLD', badgeRight: 'TO AKBAR 10', icon: 'fa-medal', iconColor: 'gold', title: 'TO Akbar #10 — Evaluasi Menengah SKD 2026', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Tryout Akbar ke-10 mencakup variasi silogisme 3 premis, penalaran induktif data, dan adaptasi TIK pemerintahan.', minTierLabel: 'Paket Silver', buyers: '225+' },
+        { no: 4, akbarNo: 4, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 4', icon: 'fa-crown', iconColor: 'gold', title: 'TO Akbar #4 — SKD Sultan All-In', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-4 eksklusif Paket Gold/Platinum dengan komposisi penuh Format 2026 (Matriks 9 Kotak, Induktif & HOTS).', minTierLabel: 'Paket Gold', buyers: '390+' },
+        { no: 5, akbarNo: 5, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 5', icon: 'fa-trophy', iconColor: 'gold', title: 'TO Akbar #5 — Grand Final SKD 2026', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-5 khusus Gold/Platinum untuk menguji kesiapan penuh menembus Passing Grade & peringkat 3× formasi.', minTierLabel: 'Paket Gold', buyers: '365+' },
+        { no: 12, akbarNo: 11, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 11', icon: 'fa-chess-queen', iconColor: 'gold', title: 'TO Akbar #11 — Master Penalaran & HOTS', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-11 khusus Gold/Platinum dengan bobot soal penalaran tinggi serta opsi pengecoh homogen ketat.', minTierLabel: 'Paket Gold', buyers: '210+' },
+        { no: 13, akbarNo: 12, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 12', icon: 'fa-gem', iconColor: 'gold', title: 'TO Akbar #12 — Simulasi Peringkat Top 3×', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-12 dirancang menyimulasikan persaingan skor tinggi menuju SKB pada instansi pusat & daerah.', minTierLabel: 'Paket Gold', buyers: '195+' },
+        { no: 14, akbarNo: 13, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 13', icon: 'fa-star', iconColor: 'gold', title: 'TO Akbar #13 — Pra-Final CAT BKN', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-13 memadukan variasi terbaru KepmenPANRB 674/2026 dari seluruh kisi-kisi TWK, TIU, dan TKP.', minTierLabel: 'Paket Gold', buyers: '185+' },
+        { no: 15, akbarNo: 14, tierAttr: 'paid', badgeLeft: 'KHUSUS GOLD', badgeRight: 'TO AKBAR 14', icon: 'fa-flag-checkered', iconColor: 'gold', title: 'TO Akbar #14 — Pamungkas SKD 2026/2027', sub: '110 Soal • 100 Menit • Eksklusif Gold', desc: 'Tryout Akbar ke-14 edisi pamungkas lengkap dengan evaluasi Brankas Pembahasan, Trik 10 Detik, dan AI Mentor.', minTierLabel: 'Paket Gold', buyers: '180+' }
     ];
 
     grid.innerHTML = configs.map(c => {
         const unlocked = hasTryoutPaketAccess(prof, c.no);
-        const isFree = c.no === 0;
-        const badgeAccessCls = isFree ? 'free' : (c.no >= 4 ? 'gold-badge' : 'paid');
-        const cardCls = `card-mode packet-card ${isFree ? 'free' : 'paid'}${c.no >= 4 ? ' gold-border' : ''}`;
+        const isFree = c.tierAttr === 'free';
+        const isGoldTier = !isFree && (c.no === 4 || c.no === 5 || c.no >= 12);
+        const badgeAccessCls = isFree ? 'free' : (isGoldTier ? 'gold-badge' : 'paid');
+        const cardCls = `card-mode packet-card ${isFree ? 'free' : 'paid'}${isGoldTier ? ' gold-border' : ''}`;
+        const lockTierName = (c.no === 1 || c.no === 7 || c.no === 8) ? 'Bronze' : (c.no <= 11 ? 'Silver' : 'Gold');
         const ctaHtml = unlocked
             ? `<button class="btn-card ${isFree ? 'free-cta' : 'paid-cta'}" onclick="window.mulaiSingleplayer('${isFree ? 'to_gratis' : 'to_akbar'}', ${c.no})"><i class="fas fa-play"></i> Mulai Tryout</button>`
-            : `<button class="btn-card paid-cta" onclick="window.bukaModalUpgrade('${c.title}', '${c.minTierLabel}')"><i class="fas fa-lock"></i> ${c.no === 1 ? 'Bronze' : (c.no <= 3 ? 'Silver' : 'Gold')}</button>`;
+            : `<button class="btn-card paid-cta" onclick="window.bukaModalUpgrade('${c.title}', '${c.minTierLabel}')"><i class="fas fa-lock"></i> ${lockTierName}</button>`;
 
         return `
             <div class="${cardCls}" data-tier="${c.tierAttr}">
@@ -2376,18 +2388,20 @@ window.mulaiSingleplayer = (tipe, paketNo = null, forceMode = null) => {
         const toeflCat = found ? found.catKey : 'structure';
         window.examTimeRemaining = toeflCat === 'listening' ? 35 * 60 : (toeflCat === 'reading' ? 55 * 60 : 25 * 60);
     } else if (tipe === 'to_gratis') {
+        const toNo = Number(paketNo) === 6 ? 6 : 0;
         const toPool = window.DATA_TRYOUT_AKBAR || [];
-        window.currentQuestions = toPool.filter(q => q.paketTo === 0);
+        window.currentQuestions = toPool.filter(q => q.paketTo === toNo);
         window.examTimeRemaining = 100 * 60;
-        title = 'Tryout Gratis (Simulasi SKD 110 Soal)';
-        saveId = 'to_gratis_0';
+        title = toNo === 6 ? 'Tryout Gratis #2 (KepmenPANRB 674/2026)' : 'Tryout Gratis #1 (Simulasi SKD 110 Soal)';
+        saveId = `to_gratis_${toNo}`;
     } else if (tipe === 'to_akbar') {
-        const no = Math.max(1, Math.min(5, Number(paketNo) || 1));
+        const no = Math.max(1, Math.min(15, Number(paketNo) || 1));
+        const akbarLabelNo = no <= 5 ? no : (no - 1);
         const toPool = window.DATA_TRYOUT_AKBAR || [];
         window.currentQuestions = toPool.filter(q => q.paketTo === no);
         window.examTimeRemaining = 100 * 60;
-        title = `TO Akbar #${no} (Simulasi SKD 2026)`;
-        saveId = `to_akbar_${no}`;
+        title = `TO Akbar #${akbarLabelNo} (Simulasi SKD 674/2026)`;
+        saveId = `to_akbar_${akbarLabelNo}`;
     } else {
         const twk1 = rawData.filter(q => q.kategori === 'TWK' && /^twk_\d{4}$/.test(q.id)).slice(0, 30);
         const tiu1 = rawData.filter(q => q.kategori === 'TIU' && /^tiu_\d{4}$/.test(q.id)).slice(0, 35);
@@ -2468,7 +2482,7 @@ window.bukaLobbyPersiapanPaket = () => {
             maxValue: `${totalSoal * 5} Poin`,
             maxSub: 'Benar +5 • Salah / Kosong 0',
             desc: `Paket latihan Tes Wawasan Kebangsaan (TWK) berstandar CAT BKN yang dirancang untuk menguji penguasaan nasionalisme, integritas, bela negara, pilar kebangsaan, serta kemampuan berbahasa Indonesia melalui studi kasus penalaran HOTS.`,
-            defaultTopics: ['Nasionalisme', 'Integritas ASN', 'Bela Negara', 'Pilar Negara (Pancasila & UUD 1945)', 'Bahasa Indonesia']
+            defaultTopics: ['Nasionalisme', 'Integritas ASN', 'Bela Negara', 'Empat Konsensus Kebangsaan', 'Bahasa Indonesia']
         },
         tiu: {
             tag: isFree ? '[GRATIS]' : (isBatch2 ? '[BATCH 2026 BARU]' : '[PAKET BERBAYAR]'),
@@ -2481,7 +2495,7 @@ window.bukaLobbyPersiapanPaket = () => {
             maxValue: `${totalSoal * 5} Poin`,
             maxSub: 'Benar +5 • Salah / Kosong 0',
             desc: `Paket latihan Tes Inteligensi Umum (TIU) untuk mengukur kecerdasan verbal (analogi, silogisme, analitis), numerik (berhitung cepat, deret, matriks, perbandingan, tabel), serta penalaran figural 9 kotak & ketidaksamaan gambar SVG.`,
-            defaultTopics: ['Verbal Analogi & Silogisme', 'Verbal Analitis', 'Numerik Berhitung & Deret', 'Perbandingan & Soal Cerita', 'Figural SVG & Matriks']
+            defaultTopics: ['Penalaran Induktif & Silogisme', 'Penalaran Analitis', 'Numerik & Kecukupan Data', 'Perbandingan & Soal Cerita', 'Figural Serial, Analogi & Matriks']
         },
         tkp: {
             tag: isFree ? '[GRATIS]' : (isBatch2 ? '[BATCH 2026 BARU]' : '[PAKET BERBAYAR]'),
@@ -6299,7 +6313,7 @@ function buildMentorVisualHtml(q) {
                 <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap; font-size:0.74rem; font-weight:700;">
                     <span style="${chipStyle(isRot, '#eef2ff', '#3730a3', '#6366f1')}">↻ Rotasi (90° / 180°)</span>
                     <span style="${chipStyle(isMirror, '#ecfeff', '#0e7490', '#06b6d4')}">↔ Cermin / Refleksi</span>
-                    <span style="${chipStyle(isCount || isKetidaksamaan, '#fef3c7', '#92400e', '#f59e0b')}">${isKetidaksamaan ? '≠ Cari 1 Fitur Berbeda' : '+ / − Jumlah Sisi & Titik'}</span>
+                    <span style="${chipStyle(isCount || isKetidaksamaan || sub.includes('matriks'), '#fef3c7', '#92400e', '#f59e0b')}">${isKetidaksamaan ? '≠ Cari 1 Fitur Berbeda' : (sub.includes('matriks') ? '⊞ Pola Baris & Kolom 3×3' : '+ / − Jumlah Sisi & Titik')}</span>
                 </div>
             </div>
         `;
@@ -6376,6 +6390,9 @@ function buildMentorTrikAndJebakan(q, userAns, kunciLabel, gotPoin, maxPoin) {
     } else if (sub.includes('argumen')) {
         trik = 'Temukan hubungan sebab → akibat pada klaim: penguat menyingkirkan faktor lain, pelemah menunjukkan faktor alternatif atau data tandingan.';
         jebakan = 'Memilih pernyataan yang masih satu topik, padahal tidak memengaruhi hubungan sebab-akibat yang diklaim.';
+    } else if (sub.includes('induktif')) {
+        trik = 'Amati kesamaan 3 contoh data/kasus khusus, lalu tarik simpulan umum yang proporsional (hindari kata mutlak seperti "seluruh", "hanya", atau "dipastikan").';
+        jebakan = 'Memilih opsi overgeneralisasi yang mengklaim semua daerah/kasus pasti sama persis tanpa syarat.';
     } else if (sub.includes('analitis')) {
         trik = 'Tulis syarat yang pasti/mutlak lebih dulu (posisi ujung atau hari tetap), baru susun syarat berurutan dan larangan.';
         jebakan = 'Mengabaikan satu syarat negatif ("tidak bersebelahan" / "bukan hari Sabtu") saat menyusun urutan.';
@@ -9899,7 +9916,7 @@ const KERANJANG_CATALOG = [
         price: 74900,
         discountLabel: 'HEMAT 25%',
         badge: 'POPULER',
-        desc: '90 Paket TWK, 90 TIU, 90 TKP, 5 TO Akbar, Pusat Studi, AI Mentor & Arena.'
+        desc: '90 Paket TWK, 90 TIU, 90 TKP, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor & Arena.'
     },
     {
         id: 'silver',
@@ -9908,7 +9925,7 @@ const KERANJANG_CATALOG = [
         price: 49000,
         discountLabel: 'DISKON 35%',
         badge: 'HEMAT',
-        desc: '50 Paket per Subtes + 3 Tryout Akbar + Pembahasan Lengkap.'
+        desc: '45 Paket per Subtes + 8 Tryout Akbar + 2 Gratis + Pembahasan Lengkap.'
     },
     {
         id: 'bronze',
@@ -9917,7 +9934,7 @@ const KERANJANG_CATALOG = [
         price: 29000,
         discountLabel: 'HEMAT 42%',
         badge: 'DASAR',
-        desc: '15 Paket per Subtes + 1 Tryout Akbar + Pembahasan Step-by-Step.'
+        desc: '17 Paket per Subtes + 3 Tryout Akbar + 2 Gratis + Pembahasan Step-by-Step.'
     },
     {
         id: 'satuan_to',
@@ -10087,10 +10104,10 @@ window.renderKeranjangPaketAktif = () => {
     const tierMetaMap = {
         admin: { label: 'SUPER ADMIN', bg: 'linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%)', desc: 'Akses penuh seluruh fitur & Command Center.' },
         coadmin: { label: 'CO-ADMIN', bg: 'linear-gradient(135deg,#0369a1 0%,#0ea5e9 100%)', desc: 'Akses penuh seluruh fitur & Command Center (Setara Admin).' },
-        platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 5 TO Akbar, Pusat Studi, AI Mentor, TOEFL & PDF.' },
-        gold: { label: 'PAKET GOLD', bg: 'linear-gradient(135deg,#713f12 0%,#ca8a04 100%)', desc: '90 Paket per Subtes, 5 TO Akbar, Pusat Studi, AI Mentor & CBT Arena.' },
-        silver: { label: 'PAKET SILVER', bg: 'linear-gradient(135deg,#334155 0%,#475569 100%)', desc: '50 Paket per Subtes & 3 Tryout Akbar.' },
-        bronze: { label: 'PAKET BRONZE', bg: 'linear-gradient(135deg,#78350f 0%,#b45309 100%)', desc: '15 Paket per Subtes & 1 Tryout Akbar.' },
+        platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor, TOEFL & PDF.' },
+        gold: { label: 'PAKET GOLD', bg: 'linear-gradient(135deg,#713f12 0%,#ca8a04 100%)', desc: '90 Paket per Subtes, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor & CBT Arena.' },
+        silver: { label: 'PAKET SILVER', bg: 'linear-gradient(135deg,#334155 0%,#475569 100%)', desc: '45 Paket per Subtes, 8 Tryout Akbar & 2 TO Gratis.' },
+        bronze: { label: 'PAKET BRONZE', bg: 'linear-gradient(135deg,#78350f 0%,#b45309 100%)', desc: '17 Paket per Subtes, 3 Tryout Akbar & 2 TO Gratis.' },
         satuan: { label: 'PAKET SATUAN', bg: 'linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%)', desc: 'Akses berbasis kredit satuan yang kamu beli.' },
         free: { label: 'AKUN FREE', bg: 'linear-gradient(135deg,#1e293b 0%,#334155 100%)', desc: 'Akses gratis 3 Paket TWK, 3 TIU, 3 TKP.' }
     };
@@ -10099,12 +10116,12 @@ window.renderKeranjangPaketAktif = () => {
     const PAKET_QUOTA_MAP = {
         admin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
         coadmin: { subtesText: 'Full 90 Paket/Subtes', tryoutText: 'Semua TO Akbar' },
-        platinum: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
-        gold: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '5 Paket TO Akbar' },
-        silver: { subtesText: '45 Paket/Subtes', tryoutText: '3 Paket TO Akbar' },
-        bronze: { subtesText: '17 Paket/Subtes', tryoutText: '1 Paket TO Akbar' },
+        platinum: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '14 TO Akbar + 2 Gratis' },
+        gold: { subtesText: 'Full 90 Paket/Subtes', tryoutText: '14 TO Akbar + 2 Gratis' },
+        silver: { subtesText: '45 Paket/Subtes', tryoutText: '8 TO Akbar + 2 Gratis' },
+        bronze: { subtesText: '17 Paket/Subtes', tryoutText: '3 TO Akbar + 2 Gratis' },
         satuan: { subtesText: 'Sesuai Kredit Satuan', tryoutText: 'Sesuai Kredit Satuan' },
-        free: { subtesText: '3 Paket Gratis/Subtes', tryoutText: 'TO Gratis Tersedia' }
+        free: { subtesText: '3 Paket Gratis/Subtes', tryoutText: '2× TO Gratis Tersedia' }
     };
     const quota = PAKET_QUOTA_MAP[tier] || PAKET_QUOTA_MAP.free;
     const isPlatOrAdmin = tier === 'platinum' || tier === 'admin' || tier === 'coadmin';
