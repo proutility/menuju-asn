@@ -557,6 +557,34 @@ async function activatePaidOrder(db, admin, orderId, orderData, notifPayload = {
       lastOrderId: orderId,
       updatedAtMs: Date.now()
     }, { merge: true });
+
+    // Auto-aktivasi VIP di Menuju Calon Hakim (vip_access) untuk Paket Platinum (VIP)
+    const tierLower = String(orderData.tier || "").toLowerCase().trim();
+    if (["platinum", "vip", "cakim_vip"].includes(tierLower)) {
+      let buyerEmail = String(orderData.email || "").toLowerCase().trim();
+      if (!buyerEmail) {
+        try {
+          const authUser = await admin.auth().getUser(orderData.uid);
+          buyerEmail = String(authUser.email || "").toLowerCase().trim();
+        } catch (eAuth) {}
+      }
+      if (buyerEmail) {
+        await db.collection("vip_access").doc(buyerEmail).set({
+          email: buyerEmail,
+          name: String(orderData.customerName || buyerEmail.split("@")[0]),
+          role: "VIP",
+          isVerified: true,
+          isBlocked: false,
+          hasTryoutAccess: true,
+          allowedTryouts: ["ALL"],
+          allowedModules: ["ALL"],
+          allowedPusatStudi: ["ALL"],
+          paidVia: "midtrans_menuju_asn",
+          lastOrderId: orderId,
+          activatedAt: new Date()
+        }, { merge: true });
+      }
+    }
   } else if (orderData.grantType === "satuan") {
     await userRef.set({
       satuanCredits: admin.firestore.FieldValue.increment(1),

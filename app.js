@@ -497,23 +497,103 @@ window.switchAppView = (viewName) => {
     } else if (viewName === 'keranjang') {
         if (typeof window.renderKeranjangView === 'function') window.renderKeranjangView();
     } else if (viewName === 'cakim-cha') {
+        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('chg', true) : 'https://menujucalonhakim.web.app?track=chg&embedded=1';
+        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
         const fr = document.getElementById('cakimChaFrame');
         if (fr && !fr.getAttribute('src')) {
-            fr.setAttribute('src', './mejahijau/index.html?track=cha&embedded=1');
+            fr.setAttribute('src', cakimUrl);
         }
     } else if (viewName === 'cakim-chu') {
+        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('chu', true) : 'https://menujucalonhakim.web.app?track=chu&embedded=1';
+        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
         const fr = document.getElementById('cakimChuFrame');
         if (fr && !fr.getAttribute('src')) {
-            fr.setAttribute('src', './mejahijau/index.html?track=chu&embedded=1');
+            fr.setAttribute('src', cakimUrl);
+        }
+    } else if (viewName === 'cakim-cht') {
+        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('cht', true) : 'https://menujucalonhakim.web.app?track=cht&embedded=1';
+        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
+        const fr = document.getElementById('cakimChtFrame');
+        if (fr && !fr.getAttribute('src')) {
+            fr.setAttribute('src', cakimUrl);
         }
     }
 };
 
+window.getWibDateKeyCakim = () => {
+    try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jakarta' }).format(new Date()); }
+    catch (e) { return new Date().toISOString().slice(0, 10); }
+};
+
+window.computeDailyCakimCode = (email, dateKey) => {
+    const raw = `${String(email || '').toLowerCase().trim()}|${dateKey}|PROTAMA_CAKIM_2026_KEY`;
+    let h1 = 0x811c9dc5, h2 = 0x9e3779b9;
+    for (let i = 0; i < raw.length; i++) {
+        const c = raw.charCodeAt(i);
+        h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+        h2 = Math.imul(h2 ^ (c + i), 0x85ebca6b) >>> 0;
+    }
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let code = 'CH-';
+    let val = (BigInt(h1) << 32n) | BigInt(h2);
+    for (let i = 0; i < 6; i++) {
+        code += chars[Number(val % 32n)];
+        val = val / 32n + 7n;
+    }
+    return code;
+};
+
+window.getCurrentUserDailyCakimCode = () => {
+    const u = window.currentUser || (typeof auth !== 'undefined' && auth && auth.currentUser) || null;
+    const em = u && u.email ? u.email.toLowerCase().trim() : '';
+    if (!em) return '';
+    return window.computeDailyCakimCode(em, window.getWibDateKeyCakim());
+};
+
+window.buildCakimPortalUrl = (track, embedded) => {
+    const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
+    const code = window.getCurrentUserDailyCakimCode();
+    return `https://menujucalonhakim.web.app?track=${tr}${embedded ? '&embedded=1' : ''}${code ? '&code=' + encodeURIComponent(code) : ''}`;
+};
+
+window.syncDailyCakimCodeUI = () => {
+    const code = window.getCurrentUserDailyCakimCode() || 'Login dahulu';
+    const elCha = document.getElementById('kodeUnikCakimChaText');
+    const elChu = document.getElementById('kodeUnikCakimChuText');
+    const elCht = document.getElementById('kodeUnikCakimChtText');
+    if (elCha) elCha.textContent = code;
+    if (elChu) elChu.textContent = code;
+    if (elCht) elCht.textContent = code;
+    const linkCha = document.getElementById('linkFullCakimCha');
+    const linkChu = document.getElementById('linkFullCakimChu');
+    const linkCht = document.getElementById('linkFullCakimCht');
+    if (linkCha) linkCha.href = window.buildCakimPortalUrl('chg', false);
+    if (linkChu) linkChu.href = window.buildCakimPortalUrl('chu', false);
+    if (linkCht) linkCht.href = window.buildCakimPortalUrl('cht', false);
+};
+
+window.copyDailyCakimCode = (track) => {
+    const code = window.getCurrentUserDailyCakimCode();
+    if (!code) return alert('Silakan login di Menuju ASN terlebih dahulu.');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(() => {
+            if (typeof Swal !== 'undefined') {
+                Swal.fire({ toast: true, position: 'top-end', icon: 'success', title: `Kode ${code} disalin!`, showConfirmButton: false, timer: 1600 });
+            } else {
+                alert(`Kode ${code} berhasil disalin!`);
+            }
+        });
+    } else {
+        alert(`Kode Unik Harian Anda: ${code}`);
+    }
+};
+
 window.reloadCakimFrame = (track) => {
-    const id = track === 'chu' ? 'cakimChuFrame' : 'cakimChaFrame';
+    const id = track === 'chu' ? 'cakimChuFrame' : (track === 'cht' ? 'cakimChtFrame' : 'cakimChaFrame');
     const fr = document.getElementById(id);
     if (!fr) return;
-    fr.setAttribute('src', './mejahijau/index.html?track=' + (track === 'chu' ? 'chu' : 'cha') + '&embedded=1&t=' + Date.now());
+    const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
+    fr.setAttribute('src', window.buildCakimPortalUrl(tr, true) + '&t=' + Date.now());
 };
 
 // ==========================================================

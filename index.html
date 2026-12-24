@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.4">
+    <link rel="stylesheet" href="style.css?v=2.9.5">
 </head>
 <body>
 
@@ -521,7 +521,11 @@
                 </button>
                 <button class="sidebar-item" data-view="cakim-chu" onclick="window.switchAppView('cakim-chu')">
                     <i class="fas fa-gavel"></i><span>Calon Hakim Umum (CHU)</span>
-                    <span class="sidebar-badge" style="background:#f59e0b; color:#0f172a;">SOON</span>
+                    <span class="sidebar-badge" style="background:#f59e0b; color:#0f172a;">CHU</span>
+                </button>
+                <button class="sidebar-item" data-view="cakim-cht" onclick="window.switchAppView('cakim-cht')">
+                    <i class="fas fa-landmark"></i><span>Calon Hakim TUN (CHT)</span>
+                    <span class="sidebar-badge" style="background:#2563eb; color:#fff;">CHT</span>
                 </button>
                 <div class="sidebar-sub-label">BANTUAN &amp; AI</div>
                 <button class="sidebar-item" data-view="diskusi" onclick="window.switchAppView('diskusi')">
@@ -1791,10 +1795,18 @@
                             <button type="button" class="btn-dash-ghost" onclick="window.reloadCakimFrame('cha')">
                                 <i class="fas fa-sync-alt"></i> Muat Ulang
                             </button>
-                            <a href="./mejahijau/index.html?track=cha" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
+                            <a id="linkFullCakimCha" href="https://menujucalonhakim.web.app?track=chg" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
                                 <i class="fas fa-expand"></i> Buka Layar Penuh
                             </a>
                         </div>
+                    </div>
+                    <div id="boxKodeUnikCakimCha" style="margin-top:12px; background:rgba(15,23,42,0.45); border:1px solid rgba(253,224,71,0.45); border-radius:12px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                        <div style="font-size:0.82rem; color:#fef9c3;">
+                            🔑 <b>Kode Unik Harian Akun Anda (CHG):</b> <span id="kodeUnikCakimChaText" style="font-family:monospace; font-size:0.98rem; font-weight:900; color:#fde047; letter-spacing:1.5px; background:rgba(0,0,0,0.35); padding:3px 10px; border-radius:8px; margin-left:6px;">Memuat...</span>
+                        </div>
+                        <button type="button" onclick="window.copyDailyCakimCode('cha')" class="btn-dash-ghost" style="padding:5px 12px; font-size:0.78rem;">
+                            <i class="fas fa-copy"></i> Salin Kode
+                        </button>
                     </div>
                 </div>
                 <div class="cakim-frame-wrap">
@@ -1817,14 +1829,56 @@
                             <button type="button" class="btn-dash-ghost" onclick="window.reloadCakimFrame('chu')">
                                 <i class="fas fa-sync-alt"></i> Muat Ulang
                             </button>
-                            <a href="./mejahijau/index.html?track=chu" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
+                            <a id="linkFullCakimChu" href="https://menujucalonhakim.web.app?track=chu" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
                                 <i class="fas fa-expand"></i> Buka Layar Penuh
                             </a>
                         </div>
                     </div>
+                    <div id="boxKodeUnikCakimChu" style="margin-top:12px; background:rgba(15,23,42,0.45); border:1px solid rgba(253,224,71,0.45); border-radius:12px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                        <div style="font-size:0.82rem; color:#fef9c3;">
+                            🔑 <b>Kode Unik Harian Akun Anda (CHU):</b> <span id="kodeUnikCakimChuText" style="font-family:monospace; font-size:0.98rem; font-weight:900; color:#fde047; letter-spacing:1.5px; background:rgba(0,0,0,0.35); padding:3px 10px; border-radius:8px; margin-left:6px;">Memuat...</span>
+                        </div>
+                        <button type="button" onclick="window.copyDailyCakimCode('chu')" class="btn-dash-ghost" style="padding:5px 12px; font-size:0.78rem;">
+                            <i class="fas fa-copy"></i> Salin Kode
+                        </button>
+                    </div>
                 </div>
                 <div class="cakim-frame-wrap">
                     <iframe id="cakimChuFrame" class="cakim-iframe" title="Menuju Calon Hakim Umum (CHU)"></iframe>
+                </div>
+            </section>
+
+            <!-- VIEW 9C: MENUJU CALON HAKIM TATA USAHA NEGARA (CHT) -->
+            <section id="view-cakim-cht" class="app-view">
+                <div class="view-banner" style="background:linear-gradient(135deg,#1e3a8a 0%,#1d4ed8 100%); margin-bottom:14px; padding:16px 20px;">
+                    <div class="command-banner-row" style="width:100%;">
+                        <div>
+                            <h2><i class="fas fa-landmark"></i> Menuju Calon Hakim Tata Usaha Negara (CHT)</h2>
+                            <p>Materi umum bersama (UU MA, UU Kekuasaan Kehakiman, Regulasi MA/MK, Psikotes/TPA) sudah aktif &amp; siap dipelajari. Materi khusus Peradilan TUN sedang disusun.</p>
+                        </div>
+                        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                            <button type="button" class="btn-dash-ghost" onclick="window.switchAppView('beranda')">
+                                <i class="fas fa-arrow-left"></i> Kembali ke ASN
+                            </button>
+                            <button type="button" class="btn-dash-ghost" onclick="window.reloadCakimFrame('cht')">
+                                <i class="fas fa-sync-alt"></i> Muat Ulang
+                            </button>
+                            <a id="linkFullCakimCht" href="https://menujucalonhakim.web.app?track=cht" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
+                                <i class="fas fa-expand"></i> Buka Layar Penuh
+                            </a>
+                        </div>
+                    </div>
+                    <div id="boxKodeUnikCakimCht" style="margin-top:12px; background:rgba(15,23,42,0.45); border:1px solid rgba(253,224,71,0.45); border-radius:12px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+                        <div style="font-size:0.82rem; color:#fef9c3;">
+                            🔑 <b>Kode Unik Harian Akun Anda (CHT):</b> <span id="kodeUnikCakimChtText" style="font-family:monospace; font-size:0.98rem; font-weight:900; color:#fde047; letter-spacing:1.5px; background:rgba(0,0,0,0.35); padding:3px 10px; border-radius:8px; margin-left:6px;">Memuat...</span>
+                        </div>
+                        <button type="button" onclick="window.copyDailyCakimCode('cht')" class="btn-dash-ghost" style="padding:5px 12px; font-size:0.78rem;">
+                            <i class="fas fa-copy"></i> Salin Kode
+                        </button>
+                    </div>
+                </div>
+                <div class="cakim-frame-wrap">
+                    <iframe id="cakimChtFrame" class="cakim-iframe" title="Menuju Calon Hakim TUN (CHT)"></iframe>
                 </div>
             </section>
         </main>
@@ -1984,22 +2038,22 @@
     </footer>
 
     <!-- SCRIPTS -->
-    <script src="data_skd_cpns.js?v=2.9.4"></script>
+    <script src="data_skd_cpns.js?v=2.9.5"></script>
     <script src="data_twk_gratis.js?v=2.5.7"></script>
     <script src="data_twk_batch2.js?v=2.5.7"></script>
-    <script src="data_tiu_gratis.js?v=2.9.4"></script>
-    <script src="data_tiu_batch2.js?v=2.9.4"></script>
+    <script src="data_tiu_gratis.js?v=2.9.5"></script>
+    <script src="data_tiu_batch2.js?v=2.9.5"></script>
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
-    <script src="data_tryout_akbar.js?v=2.9.4"></script>
-    <script src="data_toefl.js?v=2.9.4"></script>
-    <script type="module" src="app.js?v=2.9.4"></script>
+    <script src="data_tryout_akbar.js?v=2.9.5"></script>
+    <script src="data_toefl.js?v=2.9.5"></script>
+    <script type="module" src="app.js?v=2.9.5"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.4')
+                navigator.serviceWorker.register('./sw.js?v=2.9.5')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
