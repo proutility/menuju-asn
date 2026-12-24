@@ -462,7 +462,7 @@ window.switchAppView = (viewName) => {
     });
 
     if (typeof window.applySidebarCollapse === 'function' && window.innerWidth > 960) {
-        if (viewName === 'persiapan') {
+        if (viewName === 'persiapan' || viewName === 'cakim-cha' || viewName === 'cakim-chu') {
             window.applySidebarCollapse(true);
         } else {
             let userPref = false;
@@ -496,7 +496,24 @@ window.switchAppView = (viewName) => {
         if (typeof window.renderPdfLibraryView === 'function') window.renderPdfLibraryView();
     } else if (viewName === 'keranjang') {
         if (typeof window.renderKeranjangView === 'function') window.renderKeranjangView();
+    } else if (viewName === 'cakim-cha') {
+        const fr = document.getElementById('cakimChaFrame');
+        if (fr && !fr.getAttribute('src')) {
+            fr.setAttribute('src', './mejahijau/index.html?track=cha&embedded=1');
+        }
+    } else if (viewName === 'cakim-chu') {
+        const fr = document.getElementById('cakimChuFrame');
+        if (fr && !fr.getAttribute('src')) {
+            fr.setAttribute('src', './mejahijau/index.html?track=chu&embedded=1');
+        }
     }
+};
+
+window.reloadCakimFrame = (track) => {
+    const id = track === 'chu' ? 'cakimChuFrame' : 'cakimChaFrame';
+    const fr = document.getElementById(id);
+    if (!fr) return;
+    fr.setAttribute('src', './mejahijau/index.html?track=' + (track === 'chu' ? 'chu' : 'cha') + '&embedded=1&t=' + Date.now());
 };
 
 // ==========================================================

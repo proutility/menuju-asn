@@ -6738,3 +6738,30 @@ body.sidebar-collapsed .sidebar-sub-label,
         padding: 15px 14px;
     }
 }
+
+
+/* MENUJU CALON HAKIM (CHA & CHU) IFRAME WORKSPACE */
+.cakim-frame-wrap {
+    width: 100%;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1.5px solid #cbd5e1;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.cakim-iframe {
+    width: 100%;
+    height: calc(100vh - 190px);
+    min-height: 660px;
+    border: none;
+    display: block;
+    background: #ffffff;
+}
+
+@media (max-width: 760px) {
+    .cakim-iframe {
+        height: calc(100vh - 220px);
+        min-height: 540px;
+    }
+}

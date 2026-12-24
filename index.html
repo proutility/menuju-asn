@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.3">
+    <link rel="stylesheet" href="style.css?v=2.9.4">
 </head>
 <body>
 
@@ -513,6 +513,15 @@
                 <button class="sidebar-item" data-view="pdf-library" onclick="window.switchAppView('pdf-library')">
                     <i class="fas fa-file-pdf"></i><span>Download PDF Materi &amp; Soal</span>
                     <span class="sidebar-badge platinum">PLATINUM</span>
+                </button>
+                <div class="sidebar-sub-label">MENUJU CALON HAKIM</div>
+                <button class="sidebar-item" data-view="cakim-cha" onclick="window.switchAppView('cakim-cha')">
+                    <i class="fas fa-balance-scale"></i><span>Calon Hakim Agama (CHA)</span>
+                    <span class="sidebar-badge" style="background:#059669; color:#fff;">CHA</span>
+                </button>
+                <button class="sidebar-item" data-view="cakim-chu" onclick="window.switchAppView('cakim-chu')">
+                    <i class="fas fa-gavel"></i><span>Calon Hakim Umum (CHU)</span>
+                    <span class="sidebar-badge" style="background:#f59e0b; color:#0f172a;">SOON</span>
                 </button>
                 <div class="sidebar-sub-label">BANTUAN &amp; AI</div>
                 <button class="sidebar-item" data-view="diskusi" onclick="window.switchAppView('diskusi')">
@@ -1766,6 +1775,58 @@
                     </div>
                 </div>
             </section>
+
+            <!-- VIEW 9A: MENUJU CALON HAKIM AGAMA (CHA - INTEGRASI MENUJU MEJA HIJAU) -->
+            <section id="view-cakim-cha" class="app-view">
+                <div class="view-banner" style="background:linear-gradient(135deg,#064e3b 0%,#047857 100%); margin-bottom:14px; padding:16px 20px;">
+                    <div class="command-banner-row" style="width:100%;">
+                        <div>
+                            <h2><i class="fas fa-balance-scale"></i> Menuju Calon Hakim Agama (CHA)</h2>
+                            <p>Seluruh bank soal, hukum materil &amp; formil (HIR/RBg, KHI, KHES, UU MA, UU KK), Psikotes/TPA, dan Tryout Menuju Meja Hijau.</p>
+                        </div>
+                        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                            <button type="button" class="btn-dash-ghost" onclick="window.switchAppView('beranda')">
+                                <i class="fas fa-arrow-left"></i> Kembali ke ASN
+                            </button>
+                            <button type="button" class="btn-dash-ghost" onclick="window.reloadCakimFrame('cha')">
+                                <i class="fas fa-sync-alt"></i> Muat Ulang
+                            </button>
+                            <a href="./mejahijau/index.html?track=cha" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
+                                <i class="fas fa-expand"></i> Buka Layar Penuh
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="cakim-frame-wrap">
+                    <iframe id="cakimChaFrame" class="cakim-iframe" title="Menuju Calon Hakim Agama (CHA)"></iframe>
+                </div>
+            </section>
+
+            <!-- VIEW 9B: MENUJU CALON HAKIM UMUM (CHU - DUPLIKAT MATERI BERSAMA + COMING SOON) -->
+            <section id="view-cakim-chu" class="app-view">
+                <div class="view-banner" style="background:linear-gradient(135deg,#78350f 0%,#b45309 100%); margin-bottom:14px; padding:16px 20px;">
+                    <div class="command-banner-row" style="width:100%;">
+                        <div>
+                            <h2><i class="fas fa-gavel"></i> Menuju Calon Hakim Umum (CHU) <span style="background:#fde047; color:#0f172a; font-size:0.7rem; font-weight:900; padding:3px 10px; border-radius:999px; vertical-align:middle; margin-left:6px;">COMING SOON</span></h2>
+                            <p>Materi umum yang sama dengan CHA (UU MA, UU Kekuasaan Kehakiman, HIR/RBg/BW, Regulasi MA/MK, Formil, Psikotes/TPA) sudah aktif &amp; siap dipelajari. Materi khusus Peradilan Umum sedang disusun.</p>
+                        </div>
+                        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                            <button type="button" class="btn-dash-ghost" onclick="window.switchAppView('beranda')">
+                                <i class="fas fa-arrow-left"></i> Kembali ke ASN
+                            </button>
+                            <button type="button" class="btn-dash-ghost" onclick="window.reloadCakimFrame('chu')">
+                                <i class="fas fa-sync-alt"></i> Muat Ulang
+                            </button>
+                            <a href="./mejahijau/index.html?track=chu" target="_blank" rel="noopener noreferrer" class="btn-dash-gold" style="text-decoration:none;">
+                                <i class="fas fa-expand"></i> Buka Layar Penuh
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="cakim-frame-wrap">
+                    <iframe id="cakimChuFrame" class="cakim-iframe" title="Menuju Calon Hakim Umum (CHU)"></iframe>
+                </div>
+            </section>
         </main>
 
         <!-- BOTTOM NAVIGATION (KHUSUS MOBILE) -->
@@ -1804,6 +1865,8 @@
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('studi'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-graduation-cap"></i><span>Pusat Studi</span><small class="gold">GOLD</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('toefl'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-language"></i><span>Latihan TOEFL</span><small class="platinum">PLATINUM</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('pdf-library'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-file-pdf"></i><span>Download PDF</span><small class="platinum">PLATINUM</small></button>
+                <button type="button" class="mob-drawer-item" onclick="window.switchAppView('cakim-cha'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-balance-scale"></i><span>Hakim Agama (CHA)</span><small style="background:#059669; color:#fff;">CHA</small></button>
+                <button type="button" class="mob-drawer-item" onclick="window.switchAppView('cakim-chu'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-gavel"></i><span>Hakim Umum (CHU)</span><small style="background:#f59e0b; color:#0f172a;">SOON</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('bot'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-robot"></i><span>AI Bot &amp; Berita</span><small class="ai">AI</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('diskusi'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-headset"></i><span>Pengaduan</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('keranjang'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-shopping-cart"></i><span>Keranjang</span></button>
@@ -1929,7 +1992,7 @@
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
     <script src="data_tryout_akbar.js?v=2.9.4"></script>
-    <script src="data_toefl.js?v=2.9.3"></script>
+    <script src="data_toefl.js?v=2.9.4"></script>
     <script type="module" src="app.js?v=2.9.4"></script>
     
     <script>
