@@ -100,6 +100,7 @@ async function loadUserProfile(user) {
                 isAdmin: hasAdminAccess,
                 isPartner: isPartnerEmail,
                 satuanCredits: Number(d.satuanCredits || 0),
+                platinumCakimTrack: String(d.platinumCakimTrack || '').toLowerCase().trim(),
                 paidVia: d.paidVia || '',
                 lastOrderId: d.lastOrderId || '',
                 nama: d.nama || localBio.nama || user.displayName || 'Pejuang ASN',
@@ -496,26 +497,10 @@ window.switchAppView = (viewName) => {
         if (typeof window.renderPdfLibraryView === 'function') window.renderPdfLibraryView();
     } else if (viewName === 'keranjang') {
         if (typeof window.renderKeranjangView === 'function') window.renderKeranjangView();
-    } else if (viewName === 'cakim-cha') {
-        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('chg', true) : 'https://menujucalonhakim.web.app?track=chg&embedded=1';
-        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
-        const fr = document.getElementById('cakimChaFrame');
-        if (fr && !fr.getAttribute('src')) {
-            fr.setAttribute('src', cakimUrl);
-        }
-    } else if (viewName === 'cakim-chu') {
-        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('chu', true) : 'https://menujucalonhakim.web.app?track=chu&embedded=1';
-        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
-        const fr = document.getElementById('cakimChuFrame');
-        if (fr && !fr.getAttribute('src')) {
-            fr.setAttribute('src', cakimUrl);
-        }
-    } else if (viewName === 'cakim-cht') {
-        const cakimUrl = window.buildCakimPortalUrl ? window.buildCakimPortalUrl('cht', true) : 'https://menujucalonhakim.web.app?track=cht&embedded=1';
-        if (typeof window.syncDailyCakimCodeUI === 'function') window.syncDailyCakimCodeUI();
-        const fr = document.getElementById('cakimChtFrame');
-        if (fr && !fr.getAttribute('src')) {
-            fr.setAttribute('src', cakimUrl);
+    } else if (viewName === 'cakim-cha' || viewName === 'cakim-chu' || viewName === 'cakim-cht') {
+        const tr = viewName === 'cakim-chu' ? 'chu' : (viewName === 'cakim-cht' ? 'cht' : 'chg');
+        if (typeof window.openCakimTrackView === 'function') {
+            window.openCakimTrackView(tr);
         }
     }
 };
@@ -525,8 +510,10 @@ window.getWibDateKeyCakim = () => {
     catch (e) { return new Date().toISOString().slice(0, 10); }
 };
 
-window.computeDailyCakimCode = (email, dateKey) => {
-    const raw = `${String(email || '').toLowerCase().trim()}|${dateKey}|PROTAMA_CAKIM_2026_KEY`;
+window.computeDailyCakimCode = (email, dateKey, track = 'chg') => {
+    const trNorm = String(track || 'chg').toUpperCase().trim();
+    const tr = trNorm === 'CHA' ? 'CHG' : (['CHG', 'CHU', 'CHT'].includes(trNorm) ? trNorm : 'CHG');
+    const raw = `${String(email || '').toLowerCase().trim()}|${tr}|${dateKey}|PROTAMA_CAKIM_2026_KEY`;
     let h1 = 0x811c9dc5, h2 = 0x9e3779b9;
     for (let i = 0; i < raw.length; i++) {
         const c = raw.charCodeAt(i);
@@ -543,56 +530,208 @@ window.computeDailyCakimCode = (email, dateKey) => {
     return code;
 };
 
-window.getCurrentUserDailyCakimCode = () => {
+window.getCakimAccessForTrack = (track) => {
+    const tr = (track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg'));
+    const prof = window.currentUserProfile || {};
+    if (prof.isAdmin || prof.isPartner) return { status: 'allowed', chosenTrack: tr };
+    const tier = String(prof.tier || 'free').toLowerCase();
+    if (tier !== 'platinum') return { status: 'need_upgrade', chosenTrack: '' };
+    const chosen = String(prof.platinumCakimTrack || '').toLowerCase().trim();
+    if (!['chg', 'chu', 'cht'].includes(chosen)) return { status: 'need_pick', chosenTrack: '' };
+    if (chosen === tr) return { status: 'allowed', chosenTrack: chosen };
+    return { status: 'locked_other', chosenTrack: chosen };
+};
+
+window.getCurrentUserDailyCakimCode = (track = 'chg') => {
+    const tr = (track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg'));
+    const access = window.getCakimAccessForTrack(tr);
+    if (access.status !== 'allowed') return '';
     const u = window.currentUser || (typeof auth !== 'undefined' && auth && auth.currentUser) || null;
     const em = u && u.email ? u.email.toLowerCase().trim() : '';
     if (!em) return '';
-    return window.computeDailyCakimCode(em, window.getWibDateKeyCakim());
+    return window.computeDailyCakimCode(em, window.getWibDateKeyCakim(), tr);
 };
 
 window.buildCakimPortalUrl = (track, embedded) => {
     const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
-    const code = window.getCurrentUserDailyCakimCode();
+    const code = window.getCurrentUserDailyCakimCode(tr);
     return `https://menujucalonhakim.web.app?track=${tr}${embedded ? '&embedded=1' : ''}${code ? '&code=' + encodeURIComponent(code) : ''}`;
 };
 
+window.bukaModalPilihJalurPlatinum = async (preferredTrack = 'chg') => {
+    const prof = window.currentUserProfile || {};
+    const tier = String(prof.tier || 'free').toLowerCase();
+    if (tier !== 'platinum' && !prof.isAdmin && !prof.isPartner) {
+        return window.bukaModalUpgrade('Akses Menuju Calon Hakim', 'Paket Platinum (Rp 99.000)');
+    }
+    if (['chg', 'chu', 'cht'].includes(String(prof.platinumCakimTrack || '').toLowerCase())) {
+        return;
+    }
+    const def = ['chg', 'chu', 'cht'].includes(preferredTrack) ? preferredTrack : 'chg';
+    const res = await Swal.fire({
+        title: '⚖️ Aktivasi Jalur Platinum Cakim',
+        html: `
+            <div style="text-align:left; font-size:0.86rem; color:#334155;">
+                <p style="margin:0 0 10px; line-height:1.5;">
+                    <b>1 Paket Platinum</b> hanya dapat memilih <b>1 jalur Calon Hakim</b> dan pilihan ini bersifat <b>permanen</b> untuk akunmu:
+                </p>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <label style="cursor:pointer; border:2px solid #cbd5e1; border-radius:12px; padding:10px 12px; display:flex; align-items:center; gap:10px; background:#f8fafc;">
+                        <input type="radio" name="platCakimPick" value="chg" ${def === 'chg' ? 'checked' : ''} style="accent-color:#059669;">
+                        <div><strong>CHG — Calon Hakim Agama</strong><br><small style="color:#64748b;">Peradilan Agama, KHI, KHES, Formil, UU MA &amp; UU KK</small></div>
+                    </label>
+                    <label style="cursor:pointer; border:2px solid #cbd5e1; border-radius:12px; padding:10px 12px; display:flex; align-items:center; gap:10px; background:#f8fafc;">
+                        <input type="radio" name="platCakimPick" value="chu" ${def === 'chu' ? 'checked' : ''} style="accent-color:#d97706;">
+                        <div><strong>CHU — Calon Hakim Umum</strong><br><small style="color:#64748b;">Peradilan Umum, HIR/RBg/BW, UU MA &amp; UU KK</small></div>
+                    </label>
+                    <label style="cursor:pointer; border:2px solid #cbd5e1; border-radius:12px; padding:10px 12px; display:flex; align-items:center; gap:10px; background:#f8fafc;">
+                        <input type="radio" name="platCakimPick" value="cht" ${def === 'cht' ? 'checked' : ''} style="accent-color:#2563eb;">
+                        <div><strong>CHT — Calon Hakim TUN</strong><br><small style="color:#64748b;">Peradilan Tata Usaha Negara, UU MA &amp; UU KK</small></div>
+                    </label>
+                </div>
+            </div>
+        `,
+        confirmButtonText: '🔒 Aktifkan Jalur Pilihan Ini',
+        confirmButtonColor: '#059669',
+        showCancelButton: true,
+        cancelButtonText: 'Nanti Saja',
+        preConfirm: () => {
+            const el = document.querySelector('input[name="platCakimPick"]:checked');
+            return el ? el.value : 'chg';
+        }
+    });
+    if (!res.isConfirmed || !res.value || !window.currentUser) return;
+    const chosen = res.value;
+    try {
+        await updateDoc(doc(db, COLLECTIONS.USERS, window.currentUser.uid), {
+            platinumCakimTrack: chosen,
+            platinumCakimTrackSetAt: Date.now()
+        });
+        if (window.currentUserProfile) window.currentUserProfile.platinumCakimTrack = chosen;
+        await Swal.fire('Jalur Diaktifkan!', `Paket Platinum Anda kini terhubung ke jalur ${chosen.toUpperCase()}.`, 'success');
+        const targetView = chosen === 'chu' ? 'cakim-chu' : (chosen === 'cht' ? 'cakim-cht' : 'cakim-cha');
+        window.switchAppView(targetView);
+    } catch (err) {
+        Swal.fire('Gagal Aktivasi', err?.message || 'Terjadi kesalahan saat menyimpan pilihan jalur.', 'error');
+    }
+};
+
 window.syncDailyCakimCodeUI = () => {
-    const code = window.getCurrentUserDailyCakimCode() || 'Login dahulu';
-    const elCha = document.getElementById('kodeUnikCakimChaText');
-    const elChu = document.getElementById('kodeUnikCakimChuText');
-    const elCht = document.getElementById('kodeUnikCakimChtText');
-    if (elCha) elCha.textContent = code;
-    if (elChu) elChu.textContent = code;
-    if (elCht) elCht.textContent = code;
-    const linkCha = document.getElementById('linkFullCakimCha');
-    const linkChu = document.getElementById('linkFullCakimChu');
-    const linkCht = document.getElementById('linkFullCakimCht');
-    if (linkCha) linkCha.href = window.buildCakimPortalUrl('chg', false);
-    if (linkChu) linkChu.href = window.buildCakimPortalUrl('chu', false);
-    if (linkCht) linkCht.href = window.buildCakimPortalUrl('cht', false);
+    const mapCfg = [
+        { tr: 'chg', textId: 'kodeUnikCakimChaText', linkId: 'linkFullCakimCha', frameId: 'cakimChaFrame' },
+        { tr: 'chu', textId: 'kodeUnikCakimChuText', linkId: 'linkFullCakimChu', frameId: 'cakimChuFrame' },
+        { tr: 'cht', textId: 'kodeUnikCakimChtText', linkId: 'linkFullCakimCht', frameId: 'cakimChtFrame' }
+    ];
+    mapCfg.forEach(cfg => {
+        const access = window.getCakimAccessForTrack(cfg.tr);
+        const textEl = document.getElementById(cfg.textId);
+        const linkEl = document.getElementById(cfg.linkId);
+        const frameEl = document.getElementById(cfg.frameId);
+        const wrapEl = frameEl ? frameEl.parentElement : null;
+        let lockEl = wrapEl ? wrapEl.querySelector('.cakim-lock-panel') : null;
+
+        if (access.status === 'allowed') {
+            const code = window.getCurrentUserDailyCakimCode(cfg.tr) || 'Login dahulu';
+            if (textEl) textEl.textContent = code;
+            if (linkEl) {
+                linkEl.href = window.buildCakimPortalUrl(cfg.tr, false);
+                linkEl.style.display = '';
+            }
+            if (frameEl) frameEl.style.display = 'block';
+            if (lockEl) lockEl.style.display = 'none';
+        } else {
+            if (textEl) {
+                textEl.textContent = access.status === 'need_pick'
+                    ? 'PILIH JALUR DULU'
+                    : (access.status === 'locked_other' ? `TERKUNCI (PAKET ${access.chosenTrack.toUpperCase()})` : 'KHUSUS PLATINUM');
+            }
+            if (linkEl) linkEl.style.display = 'none';
+            if (frameEl) {
+                frameEl.removeAttribute('src');
+                frameEl.style.display = 'none';
+            }
+            if (wrapEl) {
+                if (!lockEl) {
+                    lockEl = document.createElement('div');
+                    lockEl.className = 'cakim-lock-panel';
+                    wrapEl.appendChild(lockEl);
+                }
+                lockEl.style.display = 'flex';
+                lockEl.style.cssText = 'display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:48px 24px; min-height:360px; background:#f8fafc; gap:12px;';
+                if (access.status === 'need_pick') {
+                    lockEl.innerHTML = `
+                        <div style="font-size:2.2rem;">⚖️</div>
+                        <h3 style="margin:0; color:#0f172a;">Aktivasi Jalur Calon Hakim (1x Pilihan)</h3>
+                        <p style="margin:0; max-width:460px; font-size:0.88rem; color:#475569;">1 Paket Platinum hanya dapat memilih <b>1 jalur</b> (CHG, CHU, atau CHT). Pilih jalurmu untuk membuka kode unik harian dan akses soal.</p>
+                        <button type="button" class="btn-dash-gold" onclick="window.bukaModalPilihJalurPlatinum('${cfg.tr}')"><i class="fas fa-check-circle"></i> Pilih Jalur Platinum Sekarang</button>
+                    `;
+                } else if (access.status === 'locked_other') {
+                    const targetView = access.chosenTrack === 'chu' ? 'cakim-chu' : (access.chosenTrack === 'cht' ? 'cakim-cht' : 'cakim-cha');
+                    lockEl.innerHTML = `
+                        <div style="font-size:2.2rem;">🔒</div>
+                        <h3 style="margin:0; color:#0f172a;">Jalur ${cfg.tr.toUpperCase()} Terkunci</h3>
+                        <p style="margin:0; max-width:460px; font-size:0.88rem; color:#475569;">Akun Platinum Anda sudah terdaftar pada jalur <b>${access.chosenTrack.toUpperCase()}</b>. Satu paket Platinum hanya berlaku untuk satu jalur Calon Hakim.</p>
+                        <button type="button" class="btn-dash-gold" onclick="window.switchAppView('${targetView}')"><i class="fas fa-arrow-right"></i> Buka Jalur ${access.chosenTrack.toUpperCase()} Saya</button>
+                    `;
+                } else {
+                    lockEl.innerHTML = `
+                        <div style="font-size:2.2rem;">💎</div>
+                        <h3 style="margin:0; color:#0f172a;">Akses Khusus Paket Platinum</h3>
+                        <p style="margin:0; max-width:460px; font-size:0.88rem; color:#475569;">Upgrade ke <b>Paket Platinum (Rp 99.000)</b> untuk mendapatkan kode unik harian &amp; akses penuh ke portal Menuju Calon Hakim (pilih 1 jalur: CHG, CHU, atau CHT).</p>
+                        <button type="button" class="btn-dash-gold" onclick="window.switchAppView('upgrade')"><i class="fas fa-crown"></i> Upgrade ke Platinum</button>
+                    `;
+                }
+            }
+        }
+    });
+};
+
+window.openCakimTrackView = (track) => {
+    const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
+    window.syncDailyCakimCodeUI();
+    const access = window.getCakimAccessForTrack(tr);
+    if (access.status === 'need_pick') {
+        window.bukaModalPilihJalurPlatinum(tr);
+        return;
+    }
+    if (access.status !== 'allowed') return;
+    const frameId = tr === 'chu' ? 'cakimChuFrame' : (tr === 'cht' ? 'cakimChtFrame' : 'cakimChaFrame');
+    const fr = document.getElementById(frameId);
+    const targetUrl = window.buildCakimPortalUrl(tr, true);
+    if (fr && fr.getAttribute('src') !== targetUrl) {
+        fr.setAttribute('src', targetUrl);
+    }
 };
 
 window.copyDailyCakimCode = (track) => {
-    const code = window.getCurrentUserDailyCakimCode();
+    const tr = (track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg'));
+    const access = window.getCakimAccessForTrack(tr);
+    if (access.status === 'need_pick') return window.bukaModalPilihJalurPlatinum(tr);
+    if (access.status !== 'allowed') {
+        return Swal.fire('Kode Terkunci', access.status === 'locked_other' ? `Paket Platinum Anda terdaftar di jalur ${access.chosenTrack.toUpperCase()}.` : 'Kode Unik Harian hanya tersedia untuk Paket Platinum.', 'warning');
+    }
+    const code = window.getCurrentUserDailyCakimCode(tr);
     if (!code) return alert('Silakan login di Menuju ASN terlebih dahulu.');
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(code).then(() => {
             if (typeof Swal !== 'undefined') {
-                Swal.fire({ toast: true, position: 'top-end', icon: 'success', title: `Kode ${code} disalin!`, showConfirmButton: false, timer: 1600 });
+                Swal.fire({ toast: true, position: 'top-end', icon: 'success', title: `Kode ${tr.toUpperCase()} (${code}) disalin!`, showConfirmButton: false, timer: 1600 });
             } else {
                 alert(`Kode ${code} berhasil disalin!`);
             }
         });
     } else {
-        alert(`Kode Unik Harian Anda: ${code}`);
+        alert(`Kode Unik Harian (${tr.toUpperCase()}): ${code}`);
     }
 };
 
 window.reloadCakimFrame = (track) => {
-    const id = track === 'chu' ? 'cakimChuFrame' : (track === 'cht' ? 'cakimChtFrame' : 'cakimChaFrame');
+    const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
+    const access = window.getCakimAccessForTrack(tr);
+    if (access.status !== 'allowed') return window.openCakimTrackView(tr);
+    const id = tr === 'chu' ? 'cakimChuFrame' : (tr === 'cht' ? 'cakimChtFrame' : 'cakimChaFrame');
     const fr = document.getElementById(id);
     if (!fr) return;
-    const tr = track === 'chu' ? 'chu' : (track === 'cht' ? 'cht' : 'chg');
     fr.setAttribute('src', window.buildCakimPortalUrl(tr, true) + '&t=' + Date.now());
 };
 

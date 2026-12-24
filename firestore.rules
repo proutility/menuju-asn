@@ -291,7 +291,14 @@ service cloud.firestore {
         request.resource.data.get('tier', 'free') == resource.data.get('tier', 'free') &&
         request.resource.data.get('isPaid', false) == resource.data.get('isPaid', false) &&
         request.resource.data.get('isBlocked', false) == resource.data.get('isBlocked', false) &&
-        request.resource.data.get('satuanCredits', 0) == resource.data.get('satuanCredits', 0)
+        request.resource.data.get('satuanCredits', 0) == resource.data.get('satuanCredits', 0) &&
+        (
+          request.resource.data.get('platinumCakimTrack', '') == resource.data.get('platinumCakimTrack', '') ||
+          (
+            resource.data.get('platinumCakimTrack', '') == '' &&
+            request.resource.data.get('platinumCakimTrack', '') in ['chg', 'chu', 'cht']
+          )
+        )
       );
       allow delete: if isCpnsSuperAdmin();
     }
