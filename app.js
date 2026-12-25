@@ -1035,6 +1035,7 @@ window.filterCommandUsers = () => {
 
     tbody.innerHTML = filtered.map(u => {
         const tier = (u.tier || 'free').toLowerCase();
+        const cakimTrack = String(u.platinumCakimTrack || '').toLowerCase().trim();
         const blocked = !!u.isBlocked;
         const instansi = (u.tujuanInstansi || '').trim();
         const jabatan = (u.tujuanJabatan || '').trim();
@@ -1054,7 +1055,10 @@ window.filterCommandUsers = () => {
                     <small style="color:#64748b;">${esc(u.email || '-')}</small>
                 </td>
                 <td>${instansiCellHtml}</td>
-                <td><span class="cc-tier-badge ${tier}">${tier.toUpperCase()}</span></td>
+                <td>
+                    <span class="cc-tier-badge ${tier}">${tier.toUpperCase()}</span>
+                    ${cakimTrack ? `<div style="margin-top:4px; font-size:0.68rem; font-weight:800; color:#047857;">Jalur: ${cakimTrack.toUpperCase()}</div>` : ''}
+                </td>
                 <td>${blocked ? '<span class="cc-status-pill blocked">DIBLOKIR</span>' : '<span class="cc-status-pill active">AKTIF</span>'}</td>
                 <td>${fmtLastLogin(u)}</td>
                 <td>${(() => {
@@ -1086,6 +1090,12 @@ window.filterCommandUsers = () => {
                         <option value="gold" ${tier === 'gold' ? 'selected' : ''}>GOLD</option>
                         <option value="platinum" ${tier === 'platinum' ? 'selected' : ''}>PLATINUM</option>
                     </select>
+                    <select id="cakimTrackSelect-${u.id}" class="cc-select-mini" style="margin-top:5px;" title="Jalur Cakim Platinum (Ubah/Reset)">
+                        <option value="" ${!cakimTrack ? 'selected' : ''}>Jalur: Belum Pilih</option>
+                        <option value="chg" ${cakimTrack === 'chg' ? 'selected' : ''}>Jalur: CHG</option>
+                        <option value="chu" ${cakimTrack === 'chu' ? 'selected' : ''}>Jalur: CHU</option>
+                        <option value="cht" ${cakimTrack === 'cht' ? 'selected' : ''}>Jalur: CHT</option>
+                    </select>
                 </td>
                 <td class="cc-actions-cell">
                     <button class="cc-btn primary" onclick="window.adminUbahTierUser('${u.id}')">Simpan</button>
@@ -1106,9 +1116,21 @@ window.adminUbahTierUser = async (uid) => {
     if (!sel) return;
     const newTier = sel.value;
     const isPaid = newTier !== 'free';
+    const trackSel = document.getElementById(`cakimTrackSelect-${uid}`);
+    const newTrack = trackSel ? String(trackSel.value || '').toLowerCase().trim() : '';
     try {
-        await updateDoc(doc(db, COLLECTIONS.USERS, uid), { tier: newTier, isPaid });
-        Swal.fire({ icon: 'success', title: 'Paket Diperbarui', text: `User diubah ke paket ${newTier.toUpperCase()}.`, timer: 1400, showConfirmButton: false });
+        await updateDoc(doc(db, COLLECTIONS.USERS, uid), {
+            tier: newTier,
+            isPaid,
+            platinumCakimTrack: newTrack
+        });
+        Swal.fire({
+            icon: 'success',
+            title: 'Paket & Jalur Diperbarui',
+            text: `User diubah ke ${newTier.toUpperCase()}${newTrack ? ' • Jalur ' + newTrack.toUpperCase() : ' • Jalur di-reset'}.`,
+            timer: 1500,
+            showConfirmButton: false
+        });
         window.loadCommandCenterData();
     } catch (err) {
         Swal.fire('Gagal Update', err.message, 'error');
