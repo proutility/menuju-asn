@@ -271,6 +271,9 @@ function updateAuthUI(user) {
         if (lobbyEl && window.currentAppMode === 'lobby') {
             lobbyEl.style.display = 'flex';
         }
+        if (typeof window.syncDailyCakimCodeUI === 'function') {
+            window.syncDailyCakimCodeUI();
+        }
         if (typeof window.renderTwk40PaketCards === 'function') {
             window.renderTwk40PaketCards();
         }
@@ -617,6 +620,16 @@ window.bukaModalPilihJalurPlatinum = async (preferredTrack = 'chg') => {
 };
 
 window.syncDailyCakimCodeUI = () => {
+    // Sembunyikan jalur CHG/CHU/CHT yang tidak dipilih agar sidebar & menu HP simpel
+    const prof = window.currentUserProfile || {};
+    const isPrivileged = Boolean(prof.isAdmin || prof.isPartner);
+    const chosenTrack = String(prof.platinumCakimTrack || '').toLowerCase().trim();
+    const hasChosenOne = !isPrivileged && String(prof.tier || '').toLowerCase() === 'platinum' && ['chg', 'chu', 'cht'].includes(chosenTrack);
+    document.querySelectorAll('[data-cakim-track]').forEach(btn => {
+        const btnTr = String(btn.getAttribute('data-cakim-track') || '').toLowerCase();
+        btn.style.display = (hasChosenOne && btnTr !== chosenTrack) ? 'none' : '';
+    });
+
     const mapCfg = [
         { tr: 'chg', textId: 'kodeUnikCakimChaText', linkId: 'linkFullCakimCha', frameId: 'cakimChaFrame' },
         { tr: 'chu', textId: 'kodeUnikCakimChuText', linkId: 'linkFullCakimChu', frameId: 'cakimChuFrame' },
