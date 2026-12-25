@@ -1462,6 +1462,9 @@ window.renderTryoutPaketCards = () => {
         const badgeAccessCls = isFree ? 'free' : (isGoldTier ? 'gold-badge' : 'paid');
         const cardCls = `card-mode packet-card ${isFree ? 'free' : 'paid'}${isGoldTier ? ' gold-border' : ''}`;
         const lockTierName = (c.no === 1 || c.no === 7 || c.no === 8) ? 'Bronze' : (c.no <= 11 ? 'Silver' : 'Gold');
+        const shortBadge = isFree ? 'GRATIS' : (lockTierName.toUpperCase() + '+');
+        const shortTag = isFree ? 'SKD GRATIS' : 'TRYOUT AKBAR';
+        const cleanTitle = c.title.replace(/\s*\(Simulasi SKD\)|— Edisi KepmenPANRB 674\/2026/gi, '').trim();
         const ctaHtml = unlocked
             ? `<button class="btn-card ${isFree ? 'free-cta' : 'paid-cta'}" onclick="window.mulaiSingleplayer('${isFree ? 'to_gratis' : 'to_akbar'}', ${c.no})"><i class="fas fa-play"></i> Mulai Tryout</button>`
             : `<button class="btn-card paid-cta" onclick="window.bukaModalUpgrade('${c.title}', '${c.minTierLabel}')"><i class="fas fa-lock"></i> ${lockTierName}</button>`;
@@ -1470,18 +1473,17 @@ window.renderTryoutPaketCards = () => {
             <div class="${cardCls}" data-tier="${c.tierAttr}">
                 <div>
                     <div class="packet-badges">
-                        <span class="badge-access ${badgeAccessCls}"><i class="fas ${unlocked ? 'fa-unlock' : 'fa-lock'}"></i> ${c.badgeLeft}</span>
-                        <span class="badge-cat">${c.badgeRight}</span>
+                        <span class="badge-access ${badgeAccessCls}"><i class="fas ${unlocked ? 'fa-unlock' : 'fa-lock'}"></i> ${shortBadge}</span>
+                        <span class="badge-cat">${shortTag}</span>
                         <span class="pkg-buyer-pill" style="margin-left:auto;" title="Peserta telah mengerjakan"><i class="fas fa-user-check"></i> ${c.buyers}</span>
                     </div>
-                    <div class="card-mode-header">
+                    <div class="card-mode-header" style="margin-bottom:4px;">
                         <div class="mode-icon ${c.iconColor}"><i class="fas ${c.icon}"></i></div>
                         <div>
-                            <h3>${c.title}</h3>
-                            <span style="font-size:0.75rem; color:${isFree ? '#2563eb' : '#b45309'}; font-weight:700;">${c.sub}</span>
+                            <h3>${cleanTitle}</h3>
+                            <span style="font-size:0.75rem; color:#64748b; font-weight:700;">110 Soal • 100 Menit • Standar BKN</span>
                         </div>
                     </div>
-                    <p>${c.desc}</p>
                 </div>
                 ${ctaHtml}
             </div>
