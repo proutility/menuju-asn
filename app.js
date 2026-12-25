@@ -1516,25 +1516,19 @@ function renderSubtes90PaketCards(subtes) {
 
         let iconHtml = '';
         let subLine = '';
-        let descHtml = '';
         let frBadge = '';
 
         if (subtes === 'twk') {
             iconHtml = '<div class="mode-icon blue"><i class="fas fa-landmark"></i></div>';
-            subLine = '<span style="font-size:0.75rem; color:#1d4ed8; font-weight:700;">30 Soal • 30 Menit • 5 Pilar TWK</span>';
-            descHtml = `Simulasi TWK 30 soal lengkap (Nasionalisme, Integritas, Bela Negara, Pilar Negara, Bahasa Indonesia • Paket ${i} dari 90).`;
+            subLine = '<span style="font-size:0.75rem; color:#64748b; font-weight:700;">30 Soal • 30 Menit • PG 65</span>';
             frBadge = isBatch2 ? ' <span style="font-size:0.65rem;background:#dbeafe;color:#1d4ed8;padding:2px 6px;border-radius:999px;vertical-align:middle;">FR 2026</span>' : '';
         } else if (subtes === 'tiu') {
             iconHtml = '<div class="mode-icon gold"><i class="fas fa-brain"></i></div>';
-            subLine = `<span style="font-size:0.75rem; color:#b45309; font-weight:700;">35 Soal • 35 Menit • ${isBatch2 ? 'Kecukupan Data &amp; Matriks' : 'Mode Lama &amp; Baru'}</span>`;
-            descHtml = isBatch2
-                ? `Format TIU SKD FR 2026: Kecukupan Data, Matriks Deret, Tabel Kombinasi, Argumen &amp; Figural 9 Kotak (Paket ${i} dari 90).`
-                : `Simulasi TIU 35 soal seimbang (12 Verbal, 16 Numerik, 7 Figural SVG • Paket ${i} dari 90).`;
+            subLine = `<span style="font-size:0.75rem; color:#64748b; font-weight:700;">35 Soal • 35 Menit • ${isBatch2 ? 'FR 2026' : 'PG 80'}</span>`;
             frBadge = isBatch2 ? ' <span style="font-size:0.65rem;background:#dbeafe;color:#1d4ed8;padding:2px 6px;border-radius:999px;vertical-align:middle;">FR 2026</span>' : '';
         } else {
             iconHtml = '<div class="mode-icon green"><i class="fas fa-user-check"></i></div>';
-            subLine = '<span style="font-size:0.75rem; color:#059669; font-weight:700;">45 Soal • 45 Menit • 6 Topik Seimbang</span>';
-            descHtml = `Simulasi TKP 45 soal seimbang semua aspek (Paket ${i} dari 90 • Bank Soal TKP).`;
+            subLine = '<span style="font-size:0.75rem; color:#64748b; font-weight:700;">45 Soal • 45 Menit • PG 166</span>';
             frBadge = isBatch2 ? ' <span style="font-size:0.65rem;background:#dcfce7;color:#15803d;padding:2px 6px;border-radius:999px;vertical-align:middle;">FR 2026</span>' : '';
         }
 
@@ -1544,17 +1538,16 @@ function renderSubtes90PaketCards(subtes) {
             <div>
                 <div class="packet-badges">
                     <span class="badge-crown-only ${tierMeta.badgeCls}" title="Paket ${tierMeta.label}"><i class="fas fa-crown"></i></span>
-                    <span class="badge-cat">${upper} • PAKET ${i}</span>
+                    <span class="badge-cat">${upper}</span>
                     <span class="pkg-buyer-pill" style="margin-left:auto;" title="Peserta telah mengerjakan"><i class="fas fa-user-check"></i> ${buyerCount}+</span>
                 </div>
-                <div class="card-mode-header">
+                <div class="card-mode-header" style="margin-bottom:4px;">
                     ${iconHtml}
                     <div>
-                        <h3>${upper} Paket #${i}${frBadge}</h3>
+                        <h3>Paket #${i}${frBadge}</h3>
                         ${subLine}
                     </div>
                 </div>
-                <p>${descHtml}</p>
             </div>
             ${ctaHtml}
         `;
