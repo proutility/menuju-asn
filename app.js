@@ -243,6 +243,7 @@ function updateAuthUI(user) {
         if (kpiTierValue) kpiTierValue.textContent = tierText;
 
         const canOpenCmd = Boolean(prof.isAdmin || prof.isPartner);
+        document.body.classList.toggle('admin-unlock-copy', canOpenCmd);
         const navCmdBtn = document.getElementById('navCommandCenterBtn');
         if (navCmdBtn) {
             navCmdBtn.style.display = canOpenCmd ? 'flex' : 'none';
@@ -330,6 +331,7 @@ function updateAuthUI(user) {
             startInvitePopupListener(user);
         }
     } else {
+        document.body.classList.remove('admin-unlock-copy');
         if (window.invitePopupUnsubscribe) {
             window.invitePopupUnsubscribe();
             window.invitePopupUnsubscribe = null;
@@ -11293,3 +11295,73 @@ window.clearAppCacheAndReload = async () => {
     }
     window.location.reload(true);
 };
+
+// ==========================================
+// ANTI-COPY, ANTI-RIGHT-CLICK & ANTI-F12
+// (Kecuali Super Admin / Co-Admin)
+// ==========================================
+window.isSuperAdminProtectionBypass = () => {
+    const p = window.currentUserProfile || {};
+    return Boolean(p.isAdmin || p.isPartner);
+};
+
+(function initAntiCheatContentProtection() {
+    if (window.__antiCheatContentInit) return;
+    window.__antiCheatContentInit = true;
+
+    const isEditableTarget = (el) => {
+        if (!el || !el.tagName) return false;
+        const tag = el.tagName.toUpperCase();
+        return tag === 'INPUT' || tag === 'TEXTAREA' || Boolean(el.isContentEditable);
+    };
+
+    document.addEventListener('contextmenu', (e) => {
+        if (window.isSuperAdminProtectionBypass()) return;
+        if (isEditableTarget(e.target)) return;
+        e.preventDefault();
+    });
+
+    document.addEventListener('copy', (e) => {
+        if (window.isSuperAdminProtectionBypass()) return;
+        if (isEditableTarget(e.target)) return;
+        e.preventDefault();
+    });
+
+    document.addEventListener('cut', (e) => {
+        if (window.isSuperAdminProtectionBypass()) return;
+        if (isEditableTarget(e.target)) return;
+        e.preventDefault();
+    });
+
+    document.addEventListener('selectstart', (e) => {
+        if (window.isSuperAdminProtectionBypass()) return;
+        if (isEditableTarget(e.target)) return;
+        e.preventDefault();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (window.isSuperAdminProtectionBypass()) return;
+        const key = String(e.key || '').toUpperCase();
+        const ctrlOrCmd = e.ctrlKey || e.metaKey;
+
+        // Blokir F12 & DevTools shortcuts (Ctrl+Shift+I/J/C, Cmd+Opt+I/J/C)
+        if (e.key === 'F12' || e.keyCode === 123) {
+            e.preventDefault();
+            return;
+        }
+        if ((e.ctrlKey && e.shiftKey && ['I', 'J', 'C', 'K'].includes(key)) ||
+            (e.metaKey && e.altKey && ['I', 'J', 'C', 'U'].includes(key))) {
+            e.preventDefault();
+            return;
+        }
+        // Blokir View Source (Ctrl+U) & Save Page (Ctrl+S)
+        if (ctrlOrCmd && ['U', 'S'].includes(key)) {
+            e.preventDefault();
+            return;
+        }
+        // Blokir Copy / Cut / Select All di luar input/textarea
+        if (ctrlOrCmd && ['C', 'X', 'A'].includes(key) && !isEditableTarget(e.target)) {
+            e.preventDefault();
+        }
+    });
+})();

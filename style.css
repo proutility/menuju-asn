@@ -7083,3 +7083,15 @@ body.sidebar-collapsed .sidebar-sub-label,
         justify-content: flex-start;
     }
 }
+
+/* Anti-Copy CSS Protection (disabled automatically for Super Admin / Co-Admin) */
+body:not(.admin-unlock-copy) {
+    -webkit-user-select: none;
+    user-select: none;
+}
+body:not(.admin-unlock-copy) input,
+body:not(.admin-unlock-copy) textarea,
+body:not(.admin-unlock-copy) [contenteditable="true"] {
+    -webkit-user-select: text;
+    user-select: text;
+}
