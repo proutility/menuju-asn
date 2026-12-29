@@ -10213,7 +10213,7 @@ const KERANJANG_CATALOG = [
         price: 99000,
         discountLabel: 'DISKON 34%',
         badge: 'BEST VALUE',
-        desc: 'Semua akses Gold + Latihan Mandiri TOEFL + Download PDF Soal & Pembahasan.'
+        desc: 'Semua akses Gold + VIP Menuju Calon Hakim (CHG/CHU/CHT) + Latihan TOEFL + Download PDF.'
     },
     {
         id: 'gold',
@@ -10410,7 +10410,7 @@ window.renderKeranjangPaketAktif = () => {
     const tierMetaMap = {
         admin: { label: 'SUPER ADMIN', bg: 'linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%)', desc: 'Akses penuh seluruh fitur & Command Center.' },
         coadmin: { label: 'CO-ADMIN', bg: 'linear-gradient(135deg,#0369a1 0%,#0ea5e9 100%)', desc: 'Akses penuh seluruh fitur & Command Center (Setara Admin).' },
-        platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor, TOEFL & PDF.' },
+        platinum: { label: 'PAKET PLATINUM', bg: 'linear-gradient(135deg,#312e81 0%,#4f46e5 100%)', desc: 'Akses All-In: 90 Paket SKD, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor, VIP Calon Hakim (CHG/CHU/CHT), TOEFL & PDF.' },
         gold: { label: 'PAKET GOLD', bg: 'linear-gradient(135deg,#713f12 0%,#ca8a04 100%)', desc: '90 Paket per Subtes, 14 TO Akbar + 2 Gratis, Pusat Studi, AI Mentor & CBT Arena.' },
         silver: { label: 'PAKET SILVER', bg: 'linear-gradient(135deg,#334155 0%,#475569 100%)', desc: '45 Paket per Subtes, 8 Tryout Akbar & 2 TO Gratis.' },
         bronze: { label: 'PAKET BRONZE', bg: 'linear-gradient(135deg,#78350f 0%,#b45309 100%)', desc: '17 Paket per Subtes, 3 Tryout Akbar & 2 TO Gratis.' },
