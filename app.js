@@ -8954,7 +8954,7 @@ window.renderHalamanPusatStudi = (subtes, queryText = '') => {
         const roadmapHtml = mod.topics.map((item, idx) => {
             const itemDone = Boolean(doneMap[item.id]);
             const isActive = idx === safeBabIdx;
-            const shortTitle = item.title.length > 28 ? `${item.title.slice(0, 28)}...` : item.title;
+            const shortTitle = item.title.length > 44 ? `${item.title.slice(0, 44)}...` : item.title;
             return `
                 <button type="button"
                     class="studi-bab-chip ${isActive ? 'active' : ''} ${itemDone ? 'done' : ''}"
@@ -8970,6 +8970,12 @@ window.renderHalamanPusatStudi = (subtes, queryText = '') => {
         let footerRightBtnHtml = '';
 
         if (step === 1) {
+            const pointIcons = ['fa-lightbulb', 'fa-bullseye', 'fa-bolt', 'fa-shield-alt', 'fa-check-double'];
+            const compactPoints = (topic.points || []).slice(0, 4).map((p, i) => {
+                const firstSentence = String(p || '').split(/(?<=\.)\s+/)[0] || String(p || '');
+                const shortText = firstSentence.length > 115 ? `${firstSentence.slice(0, 112)}...` : firstSentence;
+                return { icon: pointIcons[i % pointIcons.length], text: shortText, idx: i + 1 };
+            });
             stageBodyHtml = `
                 <div class="studi-stage-body" key="step-1">
                     <div class="studi-stage-kicker">
@@ -8977,24 +8983,40 @@ window.renderHalamanPusatStudi = (subtes, queryText = '') => {
                     </div>
                     <p class="studi-lead-summary">${escapeHtmlMentor(topic.summary)}</p>
                     ${typeof window.getStudiVisualHtml === 'function' ? window.getStudiVisualHtml(topic.id) : ''}
-                    <div class="studi-animated-points">
-                        ${topic.points.map((p, i) => `
-                            <div class="studi-point-item" style="animation-delay: ${i * 0.08}s">
-                                <span class="studi-point-num">${i + 1}</span>
-                                <div class="studi-point-text">${escapeHtmlMentor(p)}</div>
+                    <div class="studi-animated-points compact-grid">
+                        ${compactPoints.map((cp, i) => `
+                            <div class="studi-point-item compact" style="animation-delay: ${i * 0.07}s">
+                                <span class="studi-point-num"><i class="fas ${cp.icon}"></i></span>
+                                <div class="studi-point-text">
+                                    <span class="studi-point-kicker">Poin Inti ${cp.idx}</span>
+                                    <div>${escapeHtmlMentor(cp.text)}</div>
+                                </div>
                             </div>
                         `).join('')}
                     </div>
-                    ${topic.cheatSheet ? `
-                        <div class="studi-cheatsheet-box">
-                            <div class="studi-cheatsheet-title">
-                                <i class="fas fa-bolt"></i> Kotak Rumus Serba Cepat &amp; Jembatan Keledai
+                    <details class="studi-more-details">
+                        <summary><i class="fas fa-layer-group"></i> Buka Catatan Lengkap &amp; Kotak Rumus Cepat</summary>
+                        <div class="studi-more-details-body">
+                            <div class="studi-animated-points">
+                                ${(topic.points || []).map((p, i) => `
+                                    <div class="studi-point-item">
+                                        <span class="studi-point-num">${i + 1}</span>
+                                        <div class="studi-point-text">${escapeHtmlMentor(p)}</div>
+                                    </div>
+                                `).join('')}
                             </div>
-                            <div class="studi-cheatsheet-content">
-                                ${topic.cheatSheet}
-                            </div>
+                            ${topic.cheatSheet ? `
+                                <div class="studi-cheatsheet-box">
+                                    <div class="studi-cheatsheet-title">
+                                        <i class="fas fa-bolt"></i> Kotak Rumus Serba Cepat &amp; Jembatan Keledai
+                                    </div>
+                                    <div class="studi-cheatsheet-content">
+                                        ${topic.cheatSheet}
+                                    </div>
+                                </div>
+                            ` : ''}
                         </div>
-                    ` : ''}
+                    </details>
                 </div>
             `;
             footerRightBtnHtml = `

@@ -69,67 +69,81 @@ window.getStudiVisualHtml = function (topicId) {
         },
 
         'twk-bela-negara': {
-            badge: 'VISUAL KONSEP • 5 NILAI BELA NEGARA',
+            badge: 'VISUAL KONSEP • LAMBANG GARUDA & 5 NILAI BELA NEGARA',
             caption: 'Pasal 27 Ayat (3) mengatur Bela Negara (hak & kewajiban seluruh warga), sedangkan Pasal 30 Ayat (1) mengatur Pertahanan & Keamanan Negara.',
-            svg: `<svg viewBox="0 0 640 205" class="studi-svg-anim" xmlns="http://www.w3.org/2000/svg">
-                <rect x="14" y="12" width="612" height="181" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-                <!-- Perisai Tengah -->
-                <path d="M320 26 L372 44 L364 106 C360 132 340 150 320 160 C300 150 280 132 276 106 L268 44 Z" fill="#0f2847" stroke="#f59e0b" stroke-width="3" class="studi-pulse"/>
-                <text x="320" y="88" text-anchor="middle" fill="#fde047" font-size="12" font-weight="900">BELA</text>
-                <text x="320" y="105" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="900">NEGARA</text>
-                <text x="320" y="124" text-anchor="middle" fill="#93c5fd" font-size="9.5" font-weight="700">Ps 27 (3)</text>
+            svg: `<svg viewBox="0 0 640 215" class="studi-svg-anim" xmlns="http://www.w3.org/2000/svg">
+                <rect x="14" y="12" width="612" height="191" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                <!-- Perisai Tengah + Lambang Garuda Pancasila -->
+                <path d="M320 22 L380 42 L370 118 C365 148 342 168 320 179 C298 168 275 148 270 118 L260 42 Z" fill="#0f2847" stroke="#f59e0b" stroke-width="3" class="studi-pulse"/>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="292" y="38" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
+                <text x="320" y="114" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">BELA NEGARA</text>
+                <text x="320" y="132" text-anchor="middle" fill="#93c5fd" font-size="10" font-weight="700">Pasal 27 (3)</text>
 
-                <!-- 5 Pilar Mengelilingi -->
-                <rect x="28" y="34" width="196" height="36" rx="10" fill="#dbeafe" stroke="#2563eb"/>
-                <text x="126" y="56" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="800">1. Cinta Tanah Air</text>
-                <line x1="224" y1="52" x2="268" y2="66" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
+                <!-- 5 Pilar Simetris -->
+                <rect x="28" y="30" width="196" height="38" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+                <text x="126" y="53" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="800">1. Cinta Tanah Air</text>
+                <line x1="224" y1="49" x2="262" y2="62" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
 
-                <rect x="28" y="86" width="196" height="36" rx="10" fill="#dbeafe" stroke="#2563eb"/>
-                <text x="126" y="108" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="800">2. Sadar Berbangsa &amp; Negara</text>
-                <line x1="224" y1="104" x2="274" y2="104" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
+                <rect x="28" y="88" width="196" height="38" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+                <text x="126" y="111" text-anchor="middle" fill="#1e3a8a" font-size="10.5" font-weight="800">2. Sadar Berbangsa &amp; Negara</text>
+                <line x1="224" y1="107" x2="270" y2="107" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
 
-                <rect x="28" y="138" width="196" height="36" rx="10" fill="#fef3c7" stroke="#d97706"/>
-                <text x="126" y="160" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">3. Yakin Pancasila Ideologi</text>
-                <line x1="224" y1="154" x2="282" y2="132" stroke="#d97706" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
+                <rect x="28" y="146" width="196" height="38" rx="10" fill="#fef3c7" stroke="#d97706"/>
+                <text x="126" y="169" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="800">3. Yakin Pancasila Ideologi</text>
+                <line x1="224" y1="162" x2="282" y2="140" stroke="#d97706" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
 
-                <rect x="416" y="50" width="196" height="36" rx="10" fill="#dcfce7" stroke="#16a34a"/>
-                <text x="514" y="72" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">4. Rela Berkorban Bangsa</text>
-                <line x1="416" y1="68" x2="372" y2="76" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
+                <rect x="416" y="52" width="196" height="38" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+                <text x="514" y="75" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">4. Rela Berkorban Bangsa</text>
+                <line x1="416" y1="71" x2="376" y2="78" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
 
-                <rect x="416" y="114" width="196" height="36" rx="10" fill="#dcfce7" stroke="#16a34a"/>
-                <text x="514" y="136" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">5. Kemampuan Awal Bela Negara</text>
-                <line x1="416" y1="132" x2="366" y2="118" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
+                <rect x="416" y="122" width="196" height="38" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+                <text x="514" y="145" text-anchor="middle" fill="#166534" font-size="10.5" font-weight="800">5. Kemampuan Awal Bela Negara</text>
+                <line x1="416" y1="141" x2="368" y2="128" stroke="#16a34a" stroke-width="2" stroke-dasharray="5 3" class="studi-dash-flow"/>
             </svg>`
         },
 
         'twk-pilar-pancasila': {
-            badge: 'VISUAL KONSEP • SILA 1–5 & TOKOH PERUMUS',
-            caption: 'Alur perumusan dasar negara: Moh. Yamin (29 Mei), Soepomo (31 Mei), dan Soekarno (1 Juni 1945) yang melahirkan istilah Pancasila.',
-            svg: `<svg viewBox="0 0 640 205" class="studi-svg-anim" xmlns="http://www.w3.org/2000/svg">
-                <rect x="14" y="12" width="612" height="181" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
-                <text x="320" y="36" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">TIMELINE PERUMUSAN PANCASILA (BPUPKI SIDANG I • 1945)</text>
-                <line x1="70" y1="88" x2="570" y2="88" stroke="#d97706" stroke-width="4" stroke-dasharray="8 4" class="studi-dash-flow"/>
+            badge: 'VISUAL KONSEP • GARUDA PANCASILA & TOKOH PERUMUS',
+            caption: 'Alur perumusan dasar negara: Moh. Yamin (29 Mei), Prof. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni 1945) yang melahirkan istilah Pancasila.',
+            svg: `<svg viewBox="0 0 640 230" class="studi-svg-anim" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <clipPath id="clipYamin"><circle cx="115" cy="96" r="24"/></clipPath>
+                    <clipPath id="clipSoepomo"><circle cx="320" cy="96" r="24"/></clipPath>
+                    <clipPath id="clipSoekarno"><circle cx="525" cy="96" r="24"/></clipPath>
+                </defs>
+                <rect x="14" y="12" width="612" height="206" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="48" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
+                <text x="320" y="39" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">TIMELINE PERUMUSAN PANCASILA (BPUPKI SIDANG I • 1945)</text>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="564" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
 
-                <circle cx="115" cy="88" r="16" fill="#0f2847" stroke="#fde047" stroke-width="3" class="studi-pulse"/>
-                <text x="115" y="92" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">29/5</text>
-                <rect x="38" y="114" width="154" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
-                <text x="115" y="133" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Moh. Yamin</text>
-                <text x="115" y="149" text-anchor="middle" fill="#475569" font-size="9.5">Peri Kebangsaan, Kemanusiaan,</text>
-                <text x="115" y="162" text-anchor="middle" fill="#475569" font-size="9.5">Ketuhanan, Kerakyatan, Kesra</text>
+                <line x1="70" y1="96" x2="570" y2="96" stroke="#d97706" stroke-width="4" stroke-dasharray="8 4" class="studi-dash-flow"/>
 
-                <circle cx="320" cy="88" r="16" fill="#0f2847" stroke="#fde047" stroke-width="3" class="studi-pulse"/>
-                <text x="320" y="92" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">31/5</text>
-                <rect x="243" y="114" width="154" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
-                <text x="320" y="133" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Prof. Soepomo</text>
-                <text x="320" y="149" text-anchor="middle" fill="#475569" font-size="9.5">Persatuan, Kekeluargaan,</text>
-                <text x="320" y="162" text-anchor="middle" fill="#475569" font-size="9.5">Keseimbangan, Musyawarah, Adil</text>
+                <!-- Moh. Yamin -->
+                <circle cx="115" cy="96" r="26" fill="#0f2847" stroke="#f59e0b" stroke-width="2.5"/>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Yamin_(1954).jpg?width=200" x="91" y="72" width="48" height="48" clip-path="url(#clipYamin)" preserveAspectRatio="xMidYMid slice"/>
+                <rect x="78" y="54" width="74" height="16" rx="8" fill="#0f2847"/><text x="115" y="65" text-anchor="middle" fill="#fde047" font-size="9" font-weight="800">29 MEI 1945</text>
+                <rect x="30" y="130" width="170" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+                <text x="115" y="150" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Moh. Yamin</text>
+                <text x="115" y="167" text-anchor="middle" fill="#475569" font-size="9.5">Peri Kebangsaan, Kemanusiaan,</text>
+                <text x="115" y="181" text-anchor="middle" fill="#475569" font-size="9.5">Ketuhanan, Kerakyatan, Kesra</text>
 
-                <circle cx="525" cy="88" r="18" fill="#d97706" stroke="#0f2847" stroke-width="3" class="studi-pulse"/>
-                <text x="525" y="92" text-anchor="middle" fill="#fff" font-size="10" font-weight="900">1/6</text>
-                <rect x="448" y="114" width="154" height="62" rx="10" fill="#0f2847" stroke="#f59e0b"/>
-                <text x="525" y="133" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Ir. Soekarno</text>
-                <text x="525" y="149" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Lahir Nama "PANCASILA"</text>
-                <text x="525" y="162" text-anchor="middle" fill="#93c5fd" font-size="9.5">Trisila → Ekasila (Gotong Royong)</text>
+                <!-- Prof. Soepomo -->
+                <circle cx="320" cy="96" r="26" fill="#0f2847" stroke="#f59e0b" stroke-width="2.5"/>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Soepomo.jpg?width=200" x="296" y="72" width="48" height="48" clip-path="url(#clipSoepomo)" preserveAspectRatio="xMidYMid slice"/>
+                <rect x="283" y="54" width="74" height="16" rx="8" fill="#0f2847"/><text x="320" y="65" text-anchor="middle" fill="#fde047" font-size="9" font-weight="800">31 MEI 1945</text>
+                <rect x="235" y="130" width="170" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+                <text x="320" y="150" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Prof. Soepomo</text>
+                <text x="320" y="167" text-anchor="middle" fill="#475569" font-size="9.5">Persatuan, Kekeluargaan,</text>
+                <text x="320" y="181" text-anchor="middle" fill="#475569" font-size="9.5">Keseimbangan, Musyawarah, Adil</text>
+
+                <!-- Ir. Soekarno -->
+                <circle cx="525" cy="96" r="27" fill="#d97706" stroke="#0f2847" stroke-width="2.5" class="studi-pulse"/>
+                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Presiden_Sukarno_(3x4_cropped).jpg?width=200" x="501" y="72" width="48" height="48" clip-path="url(#clipSoekarno)" preserveAspectRatio="xMidYMid slice"/>
+                <rect x="488" y="54" width="74" height="16" rx="8" fill="#d97706"/><text x="525" y="65" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="900">1 JUNI 1945</text>
+                <rect x="440" y="130" width="170" height="72" rx="10" fill="#0f2847" stroke="#f59e0b"/>
+                <text x="525" y="150" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Ir. Soekarno</text>
+                <text x="525" y="167" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Lahir Nama "PANCASILA"</text>
+                <text x="525" y="182" text-anchor="middle" fill="#93c5fd" font-size="9">Trisila → Ekasila (Gotong Royong)</text>
             </svg>`
         },
 
@@ -464,16 +478,16 @@ window.getStudiVisualHtml = function (topicId) {
             svg: `<svg viewBox="0 0 640 205" class="studi-svg-anim" xmlns="http://www.w3.org/2000/svg">
                 <rect x="14" y="12" width="612" height="181" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
                 <text x="320" y="38" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">BHINNEKA TUNGGAL IKA DALAM TUGAS ASN</text>
-                <circle cx="240" cy="112" r="54" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-width="2" class="studi-float"/>
-                <text x="210" y="114" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="800">Kearifan</text>
-                <text x="210" y="129" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="800">Lokal</text>
+                <circle cx="222" cy="115" r="60" fill="rgba(37,99,235,0.16)" stroke="#2563eb" stroke-width="2" class="studi-float"/>
+                <text x="208" y="111" text-anchor="middle" fill="#1e3a8a" font-size="11.5" font-weight="800">Kearifan</text>
+                <text x="208" y="127" text-anchor="middle" fill="#1e3a8a" font-size="11.5" font-weight="800">Lokal</text>
 
-                <circle cx="400" cy="112" r="54" fill="rgba(22,163,74,0.18)" stroke="#16a34a" stroke-width="2" class="studi-float"/>
-                <text x="430" y="114" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">Netralitas</text>
-                <text x="430" y="129" text-anchor="middle" fill="#166534" font-size="11" font-weight="800">&amp; Empati</text>
+                <circle cx="418" cy="115" r="60" fill="rgba(22,163,74,0.16)" stroke="#16a34a" stroke-width="2" class="studi-float"/>
+                <text x="432" y="111" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="800">Netralitas</text>
+                <text x="432" y="127" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="800">&amp; Empati</text>
 
-                <circle cx="320" cy="112" r="28" fill="#0f2847" stroke="#fde047" stroke-width="2.5" class="studi-pulse"/>
-                <text x="320" y="116" text-anchor="middle" fill="#fde047" font-size="10" font-weight="900">HARMONI</text>
+                <circle cx="320" cy="115" r="32" fill="#0f2847" stroke="#fde047" stroke-width="2.5" class="studi-pulse"/>
+                <text x="320" y="119" text-anchor="middle" fill="#fde047" font-size="10.5" font-weight="900">HARMONI</text>
             </svg>`
         },
 
