@@ -7058,6 +7058,7 @@ body.sidebar-collapsed .sidebar-sub-label,
     gap: 8px;
     margin-bottom: 8px;
 }
+.app-shell.sidebar-collapsed .sidebar-exec-label,
 .app-shell.sidebar-collapsed .sidebar-exec-brand > div,
 .app-shell.sidebar-collapsed .sidebar-exec-user > div,
 .app-shell.sidebar-collapsed .sidebar-count-pill,
