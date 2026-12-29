@@ -12,36 +12,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Upaya menjaga citra positif pimpinan daerah di hadapan pelaku usaha setempat",
-        "benar": false,
-        "poin": 0
+        "teks": "Keberpihakan nyata pada kemandirian ekonomi rakyat serta penguatan ketahanan industri produksi dalam negeri",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Penerapan prinsip efisiensi anggaran dengan tetap memperhatikan mutu seragam",
+        "teks": "Pelestarian warisan teknik tenun tradisional daerah sebagai komoditas unggulan sektor pariwisata kreatif lokal",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Keberpihakan nyata pada kemandirian ekonomi rakyat dan ketahanan produksi dalam negeri",
-        "benar": true,
-        "poin": 5
+        "teks": "Penerapan asas efisiensi anggaran negara untuk mengoptimalkan pemenuhan target belanja modal daerah tahunan",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kepatuhan administratif terhadap prosedur pengadaan barang dan jasa pemerintah demi menjaga ketertiban",
+        "teks": "Penguatan akuntabilitas administratif panitia pengadaan dalam menjaga kesesuaian spesifikasi teknis berkas kontrak",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Penghargaan terhadap warisan budaya daerah agar dikenal oleh masyarakat luas",
+        "teks": "Kepatuhan terhadap prinsip persaingan usaha sehat dan keterbukaan akses vendor dalam tata kelola pengadaan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "A",
     "pembahasan": "Memilih produk UMKM lokal di tengah godaan harga impor lebih murah merupakan wujud nasionalisme ekonomi (Trisakti: berdikari di bidang ekonomi). Langkah ini menggerakkan ekonomi domestik dan memperkuat kemandirian bangsa."
   },
   {
@@ -52,36 +52,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Peningkatan daya saing pariwisata daerah guna menambah pendapatan asli kecamatan",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Kewajiban pegawai negeri untuk mengikuti seluruh agenda kegiatan sosial kecamatan",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "B",
+        "teks": "Penyeragaman selera seni generasi muda agar kembali menyukai kesenian tradisional bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "C",
-        "teks": "Penyeragaman selera seni generasi muda agar kembali menyukai kesenian tradisional sesuai kewenangan yang dimiliki",
+        "teks": "Penolakan terhadap seluruh bentuk budaya asing yang masuk melalui media digital",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Pelestarian identitas budaya nasional melalui adaptasi kreatif yang relevan dengan zaman",
-        "benar": true,
-        "poin": 5
+        "teks": "Peningkatan daya saing pariwisata daerah guna menambah pendapatan asli kecamatan",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Penolakan terhadap seluruh bentuk budaya asing yang masuk melalui media digital",
-        "benar": false,
-        "poin": 0
+        "teks": "Pelestarian identitas budaya nasional melalui adaptasi kreatif yang relevan dengan zaman",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "D",
+    "kunci": "E",
     "pembahasan": "Nasionalisme kultural tidak bersifat menutup diri secara kaku, melainkan merawat jati diri bangsa dengan cara adaptif. Mengemas tradisi ke format digital menjaga identitas nasional tetap hidup di kalangan generasi muda."
   },
   {
@@ -92,7 +92,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap imbauan pimpinan kementerian untuk berpartisipasi aktif",
+        "teks": "Empati sosial antarpegawai yang terbiasa bekerja sama dalam kegiatan kemanusiaan",
         "benar": false,
         "poin": 0
       },
@@ -110,7 +110,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Empati sosial antarpegawai yang terbiasa bekerja sama dalam kegiatan kemanusiaan",
+        "teks": "Kepatuhan terhadap imbauan pimpinan kementerian untuk berpartisipasi aktif",
         "benar": false,
         "poin": 0
       },
@@ -138,21 +138,21 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Penerapan teknik negosiasi modern untuk meredam konflik horizontal di tingkat desa demi menjaga ketertiban",
+        "teks": "Penerapan teknik negosiasi modern untuk meredam konflik horizontal di tingkat desa",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Kepatuhan terhadap pedoman teknis penyusunan rencana kerja pemerintah desa",
-        "benar": false,
-        "poin": 0
+        "teks": "Pengutamaan kepentingan umum di atas kepentingan kelompok melalui semangat persatuan secara berkelanjutan",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Pengutamaan kepentingan umum di atas kepentingan kelompok melalui semangat persatuan",
-        "benar": true,
-        "poin": 5
+        "teks": "Kepatuhan terhadap pedoman teknis penyusunan rencana kerja pemerintah desa",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
@@ -161,7 +161,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "C",
     "pembahasan": "Nasionalisme menuntut penempatan kepentingan bersama bangsa/masyarakat luas di atas kepentingan sektoral atau golongan melalui musyawarah yang adil."
   },
   {
@@ -172,36 +172,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kewajiban moral penerima beasiswa untuk mengabdi di instansi asal sesuai kontrak",
-        "benar": false,
-        "poin": 0
+        "teks": "Komitmen mendharmabaktikan keahlian bagi kedaulatan ilmu pengetahuan dan kepentingan bangsa",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Pertimbangan rasional mengenai kenyamanan tinggal dekat dengan keluarga di tanah air demi menjaga ketertiban",
+        "teks": "Keinginan memperoleh pengakuan akademik dari komunitas peneliti di dalam negeri sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Keinginan memperoleh pengakuan akademik dari komunitas peneliti di dalam negeri",
+        "teks": "Kehati-hatian terhadap perbedaan regulasi ketenagakerjaan di negara maju secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kehati-hatian terhadap perbedaan regulasi ketenagakerjaan di negara maju",
+        "teks": "Kewajiban moral penerima beasiswa untuk mengabdi di instansi asal sesuai kontrak dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Komitmen mendharmabaktikan keahlian bagi kedaulatan ilmu pengetahuan dan kepentingan bangsa",
-        "benar": true,
-        "poin": 5
+        "teks": "Pertimbangan rasional mengenai kenyamanan tinggal dekat dengan keluarga di tanah air bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Menjaga agar potensi hayati dan paten strategis dikelola untuk kemaslahatan bangsa sendiri merupakan bentuk nyata nasionalisme intelektual dan pengabdian kepada tanah air."
   },
   {
@@ -224,19 +224,19 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Strategi pemasaran koperasi untuk memperluas jaringan distribusi anggota baru",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Kerja sama bisnis saling menguntungkan antara pengelola koperasi dan pemasok",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "D",
+        "teks": "Pemenuhan standar mutu kemasan agar produk pertanian terlihat lebih profesional bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Pemenuhan standar mutu kemasan agar produk pertanian terlihat lebih profesional",
+        "teks": "Strategi pemasaran koperasi untuk memperluas jaringan distribusi anggota baru",
         "benar": false,
         "poin": 0
       }
@@ -252,21 +252,21 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
+        "teks": "Menolak undangan secara santun demi menjaga objektivitas dan menghindari konflik kepentingan",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
         "teks": "Menunda pertemuan hingga pengumuman pemenang tender resmi ditayangkan di sistem",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "B",
-        "teks": "Menghadiri undangan dengan syarat seluruh biaya makan ditanggung masing-masing pihak",
+        "label": "C",
+        "teks": "Menghadiri pertemuan sebentar lalu melaporkan isi pembicaraan kepada atasan langsung sesuai asas tata kelola",
         "benar": false,
         "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Menolak undangan secara santun demi menjaga objektivitas dan menghindari konflik kepentingan",
-        "benar": true,
-        "poin": 5
       },
       {
         "label": "D",
@@ -276,12 +276,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menghadiri pertemuan sebentar lalu melaporkan isi pembicaraan kepada atasan langsung",
+        "teks": "Menghadiri undangan dengan syarat seluruh biaya makan ditanggung masing-masing pihak",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "A",
     "pembahasan": "Selama proses tender berlangsung, segala bentuk pertemuan informal dengan peserta berpotensi menimbulkan konflik kepentingan dan mencederai integritas pengadaan."
   },
   {
@@ -292,36 +292,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tetap mencatat temuan secara objektif dalam laporan audit sesuai prosedur yang berlaku",
-        "benar": true,
-        "poin": 5
+        "teks": "Melaporkan temuan tersebut secara lisan kepada atasan tanpa mencantumkannya di berkas",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Menjadikan kasus tersebut sebagai catatan pembinaan pribadi agar tidak terulang kembali",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Meminta bagian keuangan menyelesaikan selisih tersebut secara administratif internal",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Memberikan tenggat waktu tiga hari agar uang dikembalikan sebelum laporan disusun",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Tetap mencatat temuan secara objektif dalam laporan audit sesuai prosedur yang berlaku",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menjadikan kasus tersebut sebagai catatan pembinaan pribadi agar tidak terulang kembali",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Melaporkan temuan tersebut secara lisan kepada atasan tanpa mencantumkannya di berkas demi menjaga ketertiban",
+        "teks": "Meminta bagian keuangan menyelesaikan selisih tersebut secara administratif internal",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "C",
     "pembahasan": "Integritas menuntut konsistensi antara aturan dan tindakan meski berhadapan dengan relasi dekat. Temuan audit wajib dicatat objektif sesuai fakta."
   },
   {
@@ -338,30 +338,30 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Kejujuran yang tetap terjaga secara konsisten meskipun tidak ada pengawasan langsung",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Tanggung jawab pelayanan prima agar pemohon merasa nyaman datang ke kantor sesuai kewenangan yang dimiliki",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Kepatuhan pegawai terhadap standar keamanan barang inventaris di lingkungan kerja",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "C",
         "teks": "Kepedulian sosial terhadap sesama warga yang sedang mengalami musibah kehilangan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Kejujuran yang tetap terjaga secara konsisten meskipun tidak ada pengawasan langsung",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Tanggung jawab pelayanan prima agar pemohon merasa nyaman datang ke kantor",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "D",
     "pembahasan": "Inti integritas adalah melakukan hal yang benar secara konsisten bahkan ketika tidak ada orang lain atau kamera yang mengawasi."
   },
   {
@@ -372,36 +372,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kehati-hatian administratif agar tidak terjadi ketidaksesuaian nomor agenda surat",
-        "benar": false,
-        "poin": 0
+        "teks": "Keberanian moral mempertahankan kebenaran data meskipun menghadapi tekanan hierarki",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Kepatuhan terhadap ketentuan pencairan tunjangan kinerja berbasis capaian bulanan",
+        "teks": "Kepatuhan terhadap ketentuan pencairan tunjangan kinerja berbasis capaian bulanan bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Keterampilan komunikasi asertif dalam menyampaikan pendapat kepada pimpinan unit demi menjaga ketertiban",
+        "teks": "Keterampilan komunikasi asertif dalam menyampaikan pendapat kepada pimpinan unit sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Upaya menghindari beban pekerjaan tambahan akibat revisi dokumen kegiatan",
+        "teks": "Kehati-hatian administratif agar tidak terjadi ketidaksesuaian nomor agenda surat dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Keberanian moral mempertahankan kebenaran data meskipun menghadapi tekanan hierarki",
-        "benar": true,
-        "poin": 5
+        "teks": "Upaya menghindari beban pekerjaan tambahan akibat revisi dokumen kegiatan secara berkelanjutan",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Integritas diuji saat berhadapan dengan tekanan atasan untuk memanipulasi data. Keberanian menolak pemalsuan tanggal adalah wujud integritas tinggi."
   },
   {
@@ -412,36 +412,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap prosedur pelaporan kegiatan penyuluhan kepada unit pengawasan",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Upaya menjaga kesederhanaan gaya hidup pegawai negeri di hadapan masyarakat umum demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Kesadaran untuk menghindari beban membawa barang bawaan selama perjalanan dinas",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Sikap profesional dalam membatasi interaksi personal dengan perangkat pemerintah desa",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "B",
+        "teks": "Kepatuhan terhadap prosedur pelaporan kegiatan penyuluhan kepada unit pengawasan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Upaya menjaga kesederhanaan gaya hidup pegawai negeri di hadapan masyarakat umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
         "teks": "Komitmen menjaga kemurnian pelayanan publik dari gratifikasi dalam bentuk apa pun",
         "benar": true,
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Kesadaran untuk menghindari beban membawa barang bawaan selama perjalanan dinas",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "D",
     "pembahasan": "Pelayanan publik adalah kewajiban ASN yang sudah dibiayai negara; menolak gratifikasi menjaga independensi dan kepercayaan masyarakat."
   },
   {
@@ -452,7 +452,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kemampuan menjaga keharmonisan suasana kerja antaranggota tim proyek",
+        "teks": "Kedisiplinan memenuhi target waktu penyelesaian tugas di luar jam kerja reguler secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
@@ -464,7 +464,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Kedisiplinan memenuhi target waktu penyelesaian tugas di luar jam kerja reguler",
+        "teks": "Kemampuan menjaga keharmonisan suasana kerja antaranggota tim proyek",
         "benar": false,
         "poin": 0
       },
@@ -476,7 +476,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kepatuhan terhadap prosedur pencatatan perubahan data pada sistem informasi demi menjaga ketertiban",
+        "teks": "Kepatuhan terhadap prosedur pencatatan perubahan data pada sistem informasi",
         "benar": false,
         "poin": 0
       }
@@ -492,36 +492,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjaga ketahanan informasi nasional dari ancaman disinformasi yang mengancam persatuan",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Melindungi reputasi individu penyelenggara negara dari pencemaran nama baik",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Melaksanakan tugas rutin kehumasan instansi dalam merespons pemberitaan media demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Meningkatkan keterampilan teknis pegawai dalam mengoperasikan perangkat lunak multimedia",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "B",
+        "teks": "Melaksanakan tugas rutin kehumasan instansi dalam merespons pemberitaan media",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
         "teks": "Mendorong partisipasi masyarakat untuk aktif menggunakan media sosial secara santun",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Menjaga ketahanan informasi nasional dari ancaman disinformasi yang mengancam persatuan",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Melindungi reputasi individu penyelenggara negara dari pencemaran nama baik",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Ancaman kontemporer terhadap keutuhan NKRI meliputi perang informasi dan disinformasi. Menangkal hoaks pemecah belah adalah wujud nyata bela negara non-militer."
   },
   {
@@ -532,31 +532,31 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pertahanan kedaulatan digital dan perlindungan aset informasi strategis negara",
+        "teks": "Pertahanan kedaulatan digital dan perlindungan aset informasi strategis milik negara bagi kepentingan umum sesuai asas tata kelola",
         "benar": true,
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Efisiensi anggaran teknologi informasi dengan menghindari pengeluaran tak terduga",
+        "teks": "Penerapan tata kelola pencadangan data rutin guna menjamin keberlangsungan administrasi perkantoran",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Kepatuhan terhadap jadwal pembaruan sistem operasi pada jaringan komputer kantor",
+        "teks": "Kepatuhan terhadap standar operasional pemeliharaan dan pemutakhiran berkala perangkat lunak pusat data",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Peningkatan kecepatan akses layanan daring bagi masyarakat pengguna aplikasi",
+        "teks": "Peningkatan keandalan dan kecepatan akses aplikasi pelayanan publik terpadu bagi masyarakat pengguna",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Penerapan standar operasional pemeliharaan perangkat keras di pusat data instansi",
+        "teks": "Efisiensi pengelolaan anggaran keamanan siber negara melalui optimalisasi tim teknologi informasi internal",
         "benar": false,
         "poin": 0
       }
@@ -572,19 +572,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pelaksanaan program kerja sama antara kelompok nelayan dan dinas kelautan",
+        "teks": "Upaya menjaga keindahan ekosistem pantai guna menarik kunjungan wisatawan sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Peningkatan hasil tangkapan ikan harian untuk memenuhi kebutuhan pasar lokal",
+        "teks": "Peningkatan hasil tangkapan ikan harian untuk memenuhi kebutuhan pasar lokal bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Upaya menjaga keindahan ekosistem pantai guna menarik kunjungan wisatawan sesuai kewenangan yang dimiliki",
+        "teks": "Kepatuhan nelayan terhadap aturan zona tangkap yang ditetapkan pemerintah daerah secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
@@ -596,7 +596,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kepatuhan nelayan terhadap aturan zona tangkap yang ditetapkan pemerintah daerah",
+        "teks": "Pelaksanaan program kerja sama antara kelompok nelayan dan dinas kelautan dalam kerangka aturan",
         "benar": false,
         "poin": 0
       }
@@ -612,31 +612,31 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Meningkatkan nilai tambah produk pertanian kelapa sawit di pasar domestik",
+        "teks": "Mendukung komitmen penurunan emisi gas rumah kaca nasional sesuai kesepakatan target transisi energi internasional",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Menekan biaya operasional rutin perusahaan pembangkit listrik milik negara demi menjaga ketertiban",
+        "teks": "Meningkatkan nilai tambah komoditas pertanian rakyat guna mendorong pertumbuhan pendapatan pelaku usaha pedesaan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Mengurangi emisi gas buang pembangkit sesuai standar lingkungan internasional",
+        "teks": "Menekan beban subsidi belanja operasional rutin energi pada APBN maupun APBD agar defisit fiskal tetap terkendali",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Memenuhi target inovasi tahunan yang ditetapkan manajemen perusahaan",
+        "teks": "Mengoptimalkan pemanfaatan inovasi teknologi tepat guna aparatur dalam meningkatkan efisiensi fasilitas umum daerah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Memperkuat ketahanan dan kemandirian energi nasional sebagai pilar keamanan negara",
+        "teks": "Memperkuat kemandirian serta ketahanan energi nasional berbasis sumber daya domestik sebagai pilar keamanan negara",
         "benar": true,
         "poin": 5
       }
@@ -652,36 +652,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pelatihan kemampuan berdiskusi dan berargumentasi bagi pelajar sekolah menengah",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Peningkatan minat baca siswa terhadap buku referensi geografi dan kenegaraan",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Pemenuhan beban jam mengajar tatap muka sesuai kurikulum nasional yang berlaku demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Penanaman kesadaran bernegara dan cinta tanah air sejak dini di lingkungan pendidikan",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "E",
+        "label": "B",
         "teks": "Pengayaan materi ajar sejarah agar siswa memperoleh nilai ujian yang tinggi",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Peningkatan minat baca siswa terhadap buku referensi geografi dan kenegaraan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Pelatihan kemampuan berdiskusi dan berargumentasi bagi pelajar sekolah menengah dalam kerangka aturan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Pemenuhan beban jam mengajar tatap muka sesuai kurikulum nasional yang berlaku",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "A",
     "pembahasan": "Pendidikan kesadaran berbangsa dan cinta tanah air kepada generasi muda adalah fondasi utama pembinaan kesadaran bela negara (UU No. 23 Tahun 2019 tentang PSDN)."
   },
   {
@@ -704,13 +704,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Kesiapsiagaan logistik instansi pemerintah dalam menyalurkan bantuan darurat demi menjaga ketertiban",
+        "teks": "Kepatuhan petugas terhadap surat tugas penanggulangan bencana dari pimpinan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kepatuhan petugas terhadap surat tugas penanggulangan bencana dari pimpinan",
+        "teks": "Kesiapsiagaan logistik instansi pemerintah dalam menyalurkan bantuan darurat bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
@@ -732,13 +732,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pasal 33 ayat (1) dan Pasal 34 ayat (1) tentang perekonomian asas kekeluargaan",
-        "benar": false,
-        "poin": 0
+        "teks": "Pasal 28D ayat (1) dan Pasal 28H ayat (2) mengenai kepastian hukum yang adil dan kemudahan khusus",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Pasal 28E ayat (1) dan Pasal 29 ayat (2) tentang kebebasan memeluk agama dan beribadah",
+        "teks": "Pasal 31 ayat (1) dan Pasal 32 ayat (1) mengenai hak pendidikan dan pemajuan budaya",
         "benar": false,
         "poin": 0
       },
@@ -750,18 +750,18 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Pasal 31 ayat (1) dan Pasal 32 ayat (1) mengenai hak pendidikan dan pemajuan budaya agar tidak menimbulkan polemik",
+        "teks": "Pasal 28E ayat (1) dan Pasal 29 ayat (2) tentang kebebasan memeluk agama dan beribadah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Pasal 28D ayat (1) dan Pasal 28H ayat (2) mengenai kepastian hukum yang adil dan kemudahan khusus",
-        "benar": true,
-        "poin": 5
+        "teks": "Pasal 33 ayat (1) dan Pasal 34 ayat (1) tentang perekonomian asas kekeluargaan",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Pasal 28D ayat (1) UUD 1945 menjamin perlakuan yang sama di hadapan hukum, sedangkan Pasal 28H ayat (2) menjamin hak mendapat kemudahan dan perlakuan khusus untuk memperoleh kesempatan dan manfaat yang sama (inklusi disabilitas)."
   },
   {
@@ -772,36 +772,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Kelima yang menjamin pembagian beban kerja bakti secara merata bagi semua warga",
+        "teks": "Sila Kelima yang menjamin pembagian beban kerja bakti secara merata bagi semua warga dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Pertama yang mewajibkan setiap warga menjalankan ibadah sesuai keyakinannya",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Sila Kedua yang menekankan persamaan derajat tanpa memandang latar belakang ekonomi demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Sila Keempat yang dipadukan dengan penghormatan Sila Pertama dalam musyawarah inklusif",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Sila Pertama yang mewajibkan setiap warga menjalankan ibadah sesuai keyakinannya bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Sila Kedua yang menekankan persamaan derajat tanpa memandang latar belakang ekonomi sesuai asas tata kelola",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Sila Ketiga yang mengutamakan persatuan wilayah RT di atas kepentingan pribadi",
+        "teks": "Sila Ketiga yang mengutamakan persatuan wilayah RT di atas kepentingan pribadi secara berkelanjutan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "B",
     "pembahasan": "Mengambil keputusan melalui musyawarah dengan mendengar semua suara secara adil (Sila Ke-4) sekaligus menghormati waktu ibadah warga (Sila Ke-1) menunjukkan kesatuan organis sila-sila Pancasila."
   },
   {
@@ -812,19 +812,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kesatuan wilayah ekonomi dan hukum nasional dalam negara kesatuan yang utuh",
-        "benar": true,
-        "poin": 5
+        "teks": "Kewenangan otonomi daerah dalam menggali sumber pendapatan asli daerah secara mandiri",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Harmonisasi prosedur pemeriksaan kendaraan angkutan barang di jalan lintas provinsi",
+        "teks": "Efisiensi biaya transportasi logistik guna menekan tingkat inflasi",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Efisiensi biaya transportasi logistik guna menekan tingkat inflasi harga pangan",
+        "teks": "Harmonisasi prosedur pemeriksaan kendaraan angkutan barang di jalan lintas provinsi",
         "benar": false,
         "poin": 0
       },
@@ -836,12 +836,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kewenangan otonomi daerah dalam menggali sumber pendapatan asli daerah secara mandiri",
-        "benar": false,
-        "poin": 0
+        "teks": "Kesatuan wilayah ekonomi dan hukum nasional dalam negara kesatuan yang utuh",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Dalam konsep NKRI, otonomi daerah tidak boleh menciptakan sekat ekonomi atau diskriminasi antarwilayah yang merusak kesatuan nasional."
   },
   {
@@ -852,19 +852,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
+        "teks": "Ketuhanan Yang Maha Esa dalam menjaga amanah sumpah jabatan peradilan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
         "teks": "Keadilan Sosial bagi Seluruh Rakyat Indonesia yang menjunjung keseimbangan hak",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "B",
-        "teks": "Kemanusiaan yang Adil dan Beradab dalam memperlakukan pihak berperkara secara santun",
-        "benar": false,
-        "poin": 0
-      },
-      {
         "label": "C",
-        "teks": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan",
+        "teks": "Kemanusiaan yang Adil dan Beradab dalam memperlakukan pihak berperkara secara santun",
         "benar": false,
         "poin": 0
       },
@@ -876,12 +876,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Ketuhanan Yang Maha Esa dalam menjaga amanah sumpah jabatan peradilan",
+        "teks": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "B",
     "pembahasan": "Menghadirkan keadilan substantif yang melindungi hak masyarakat rentan dan menyeimbangkan kepentingan sosial-ekonomi adalah inti Sila Kelima Pancasila."
   },
   {
@@ -892,36 +892,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mekanisme saling mengawasi dan mengimbangi (checks and balances) antar-lembaga negara",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Supremasi lembaga legislatif sebagai pemegang kedaulatan rakyat tertinggi di negara",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Pengurangan beban tugas administratif Presiden sebagai kepala pemerintahan demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Percepatan proses pengesahan rancangan undang-undang prioritas setiap tahun",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "B",
         "teks": "Pembagian kewenangan antara pemerintah pusat dan pemerintah daerah otonom",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Supremasi lembaga legislatif sebagai pemegang kedaulatan rakyat tertinggi di negara sesuai asas tata kelola",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Pengurangan beban tugas administratif Presiden sebagai kepala pemerintahan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Mekanisme saling mengawasi dan mengimbangi (checks and balances) antar-lembaga negara",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Amandemen UUD 1945 (Pasal 20) menggeser fungsi legislasi ke DPR dengan persetujuan bersama Presiden guna membangun sistem checks and balances yang demokratis."
   },
   {
@@ -932,36 +932,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Keberagaman budaya daerah merupakan kekayaan bersama yang menyatukan identitas bangsa",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Kewajiban setiap pelajar untuk menguasai minimal dua kesenian tradisional demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Penyeragaman seluruh tradisi daerah menjadi satu bentuk kesenian nasional baku",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Pemisahan kelompok seni berdasarkan asal daerah agar keasliannya tetap terjaga",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "B",
         "teks": "Peningkatan daya tarik pertunjukan seni sekolah dalam agenda festival kota",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "Kewajiban setiap pelajar untuk menguasai minimal dua kesenian tradisional",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Penyeragaman seluruh tradisi daerah menjadi satu bentuk kesenian nasional baku",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Keberagaman budaya daerah merupakan kekayaan bersama yang menyatukan identitas bangsa",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Bhinneka Tunggal Ika mengajarkan kesatuan dalam keberagaman: mengenal dan menghargai budaya saudara sebangsa memperkuat persatuan nasional."
   },
   {
@@ -1012,36 +1012,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kata \"terus berupaya\" merupakan bentuk tidak baku dan harus diubah menjadi \"berusaha terus\"",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Tanda koma sebelum kata \"namun demikian\" seharusnya dihilangkan agar kalimat mengalir",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Frasa \"diselesaikan bersama\" tidak memiliki subjek yang jelas sehingga perlu diubah pasif",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Kata \"terpencil\" seharusnya diganti dengan istilah resmi \"tertinggal\" agar lebih santun",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "B",
         "teks": "\"Namun demikian\" adalah konjungsi antarkalimat sehingga seharusnya diganti konjungsi intrakalimat \"tetapi\"",
         "benar": true,
         "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Tanda koma sebelum kata \"namun demikian\" seharusnya dihilangkan agar kalimat mengalir",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Frasa \"diselesaikan bersama\" tidak memiliki subjek yang jelas sehingga perlu diubah pasif",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Kata \"terus berupaya\" merupakan bentuk tidak baku dan harus diubah menjadi \"berusaha terus\" bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "B",
     "pembahasan": "Menurut PUEBI/EYD V, \"namun\" dan \"oleh karena itu\" adalah konjungsi antarkalimat (di awal kalimat), sedangkan di tengah kalimat majemuk setara pertentangan harus memakai \"tetapi\" atau \"sedangkan\"."
   },
   {
@@ -1052,31 +1052,31 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kecepatan pencarian dokumen kepegawaian yang kini hanya memakan waktu 10 detik",
+        "teks": "Penghematan biaya penggunaan kertas operasional sebesar enam puluh persen di seluruh kantor cabang instansi pemerintah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Penghematan penggunaan kertas sebesar 60% di seluruh kantor cabang instansi",
+        "teks": "Kebijakan percepatan integrasi arsip kepegawaian elektronik yang wajib diterapkan serentak di setiap kantor cabang daerah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Manfaat digitalisasi arsip kepegawaian beserta tantangan infrastruktur jaringannya",
+        "teks": "Dampak positif efisiensi digitalisasi arsip kepegawaian beserta tantangan kesiapan infrastruktur jaringan di cabang daerah",
         "benar": true,
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Kewajiban seluruh kantor cabang untuk segera beralih ke sistem arsip elektronik",
+        "teks": "Percepatan waktu pencarian dokumen kepegawaian digital yang terpangkas tajam dari dua puluh lima menit menjadi sepuluh detik",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Kendala jaringan internet yang menghambat proses kerja di kantor cabang daerah",
+        "teks": "Hambatan keterbatasan infrastruktur koneksi internet di kantor cabang daerah yang memperlambat transformasi kerja pegawai",
         "benar": false,
         "poin": 0
       }
@@ -1172,13 +1172,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kata \"kami\" tidak boleh digunakan dalam surat resmi instansi dan harus diganti \"saya\"",
+        "teks": "Kata \"kami\" tidak boleh digunakan dalam surat resmi instansi dan harus diganti \"saya\" dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kata \"ucapkan\" kurang formal sehingga harus diubah menjadi kata \"haturkan\"",
+        "teks": "Tanda koma setelah frasa \"Atas perhatiannya\" seharusnya diganti dengan tanda titik dua secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
@@ -1190,13 +1190,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Frasa \"terima kasih\" dalam surat resmi seharusnya ditulis serangkai menjadi \"terimakasih\"",
+        "teks": "Kata \"ucapkan\" kurang formal sehingga harus diubah menjadi kata \"haturkan\" bagi kepentingan umum sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Tanda koma setelah frasa \"Atas perhatiannya\" seharusnya diganti dengan tanda titik dua",
+        "teks": "Frasa \"terima kasih\" dalam surat resmi seharusnya ditulis serangkai menjadi \"terimakasih\" sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       }
@@ -1218,13 +1218,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menekankan pentingnya pendidikan karakter bagi pengguna internet usia sekolah",
+        "teks": "Melindungi hak kebebasan berpendapat setiap warga negara di media sosial",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Melindungi hak kebebasan berpendapat setiap warga negara di media sosial demi menjaga ketertiban",
+        "teks": "Menekankan pentingnya pendidikan karakter bagi pengguna internet usia sekolah",
         "benar": false,
         "poin": 0
       },
@@ -1252,36 +1252,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mematuhi protokol resmi penyelenggara kejuaraan olahraga tingkat internasional",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Menjaga hubungan diplomatik yang baik antara kedua negara peserta kejuaraan",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
+        "label": "B",
         "teks": "Menjunjung tinggi martabat bangsa melalui sportivitas tanpa bersikap chauvinistik",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Mematuhi protokol resmi penyelenggara kejuaraan olahraga tingkat internasional",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "D",
-        "teks": "Menghindari sanksi administratif dari federasi olahraga akibat sikap tidak tertib",
+        "teks": "Menunjukkan kesiapan fisik dan mental atlet dalam menghadapi tekanan kompetisi",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Menunjukkan kesiapan fisik dan mental atlet dalam menghadapi tekanan kompetisi demi menjaga ketertiban",
+        "teks": "Menghindari sanksi administratif dari federasi olahraga akibat sikap tidak tertib secara berkelanjutan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "B",
     "pembahasan": "Nasionalisme sejati menjunjung kehormatan bangsa secara bermartabat dan sportif, berbeda dengan chauvinisme yang merendahkan bangsa lain atau menolak kekalahan secara emosional."
   },
   {
@@ -1292,9 +1292,9 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Keikhlasan mengabdi demi pemerataan kemajuan di seluruh wilayah tanah air",
-        "benar": true,
-        "poin": 5
+        "teks": "Kepatuhan peserta terhadap syarat kelulusan program magang dari perguruan tinggi",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
@@ -1310,18 +1310,18 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Kepatuhan peserta terhadap syarat kelulusan program magang dari perguruan tinggi",
+        "teks": "Kemampuan teknis mahasiswa dalam memodifikasi perangkat lunak sesuai kondisi",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Kemampuan teknis mahasiswa dalam memodifikasi perangkat lunak sesuai kondisi",
-        "benar": false,
-        "poin": 0
+        "teks": "Keikhlasan mengabdi demi pemerataan kemajuan di seluruh wilayah tanah air",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Kesediaan beradaptasi dan tetap berkontribusi nyata bagi masyarakat daerah tertinggal menunjukkan jiwa nasionalisme yang peduli pada keadilan dan pemerataan pembangunan."
   },
   {
@@ -1338,21 +1338,21 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
+        "teks": "Menjaga memori kolektif sejarah perjuangan bangsa di tengah modernisasi kota",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
         "teks": "Mencegah potensi gugatan hukum dari pemilik lahan di sekitar kawasan lama",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
-        "teks": "Mengakomodasi aspirasi komunitas arsitek yang peduli pada estetika kota demi menjaga ketertiban",
+        "label": "D",
+        "teks": "Mengakomodasi aspirasi komunitas arsitek yang peduli pada estetika kota",
         "benar": false,
         "poin": 0
-      },
-      {
-        "label": "D",
-        "teks": "Menjaga memori kolektif sejarah perjuangan bangsa di tengah modernisasi kota",
-        "benar": true,
-        "poin": 5
       },
       {
         "label": "E",
@@ -1361,7 +1361,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "B",
     "pembahasan": "Merawat cagar budaya berarti menjaga akar sejarah dan jati diri bangsa agar tidak tergerus oleh komersialisasi semata."
   },
   {
@@ -1372,7 +1372,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap penempatan awal pegawai kesehatan sesuai surat keputusan",
+        "teks": "Kepatuhan terhadap penempatan awal pegawai kesehatan sesuai surat keputusan dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
@@ -1384,24 +1384,24 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
+        "teks": "Pengabdian untuk mewujudkan keadilan layanan dasar bagi seluruh warga negara",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "D",
         "teks": "Minat pribadi terhadap suasana kehidupan masyarakat pesisir yang lebih tenang",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "E",
         "teks": "Upaya membangun reputasi profesional di lingkungan pemerintah daerah setempat",
         "benar": false,
         "poin": 0
-      },
-      {
-        "label": "E",
-        "teks": "Pengabdian untuk mewujudkan keadilan layanan dasar bagi seluruh warga negara",
-        "benar": true,
-        "poin": 5
       }
     ],
-    "kunci": "E",
+    "kunci": "C",
     "pembahasan": "Nasionalisme terwujud dalam komitmen menghadirkan negara di wilayah 3T sehingga warga perbatasan merasakan hak yang setara sebagai bagian dari Indonesia."
   },
   {
@@ -1418,21 +1418,21 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menerapkan manajemen stok barang yang tertib menjelang peningkatan permintaan",
-        "benar": false,
-        "poin": 0
+        "teks": "Mengutamakan stabilitas dan kepentingan hajat hidup orang banyak di atas laba pribadi",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Menjaga hubungan baik jangka panjang dengan pelanggan tetap di pasar tradisional demi menjaga ketertiban",
+        "teks": "Menjaga hubungan baik jangka panjang dengan pelanggan tetap di pasar tradisional secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Mengutamakan stabilitas dan kepentingan hajat hidup orang banyak di atas laba pribadi",
-        "benar": true,
-        "poin": 5
+        "teks": "Menerapkan manajemen stok barang yang tertib menjelang peningkatan permintaan",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
@@ -1441,7 +1441,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "B",
     "pembahasan": "Tidak mengambil keuntungan dari kesusahan rakyat banyak dan menjaga stabilitas ekonomi masyarakat adalah wujud kepedulian sosial-ekonomi dalam nasionalisme."
   },
   {
@@ -1452,19 +1452,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Upaya menjaga kerahasiaan dokumen negara agar tidak tersebar ke pihak eksternal",
+        "teks": "Sikap profesional dalam memisahkan urusan keluarga dari",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kepatuhan terhadap pembagian beban kerja panitia sesuai surat keputusan pimpinan",
+        "teks": "Upaya menjaga kerahasiaan dokumen negara agar tidak tersebar ke pihak eksternal",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sikap profesional dalam memisahkan urusan keluarga dari aktivitas perkantoran",
+        "teks": "Kepatuhan terhadap pembagian beban kerja panitia sesuai surat keputusan pimpinan",
         "benar": false,
         "poin": 0
       },
@@ -1476,7 +1476,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kehati-hatian pegawai menghindari sorotan negatif dari peserta seleksi lainnya demi menjaga ketertiban",
+        "teks": "Kehati-hatian pegawai menghindari sorotan negatif dari peserta seleksi lainnya",
         "benar": false,
         "poin": 0
       }
@@ -1492,15 +1492,15 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kenyamanan berkendara menggunakan kendaraan milik sendiri untuk perjalanan jauh",
+        "teks": "Kepatuhan terhadap jadwal pemeliharaan berkala kendaraan operasional kantor",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kepatuhan terhadap jadwal pemeliharaan berkala kendaraan operasional kantor",
-        "benar": false,
-        "poin": 0
+        "teks": "Kedisiplinan memisahkan fasilitas negara dari kepentingan pribadi secara konsisten",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
@@ -1516,12 +1516,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kedisiplinan memisahkan fasilitas negara dari kepentingan pribadi secara konsisten",
-        "benar": true,
-        "poin": 5
+        "teks": "Kenyamanan berkendara menggunakan kendaraan milik sendiri untuk perjalanan jauh bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "B",
     "pembahasan": "Tidak menyalahgunakan aset atau fasilitas jabatan untuk urusan pribadi adalah wujud nyata integritas pengelolaan barang milik negara."
   },
   {
@@ -1532,36 +1532,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kecermatan administratif dalam mencocokkan daftar hadir dengan rincian belanja",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Akuntabilitas dan kejujuran dalam mengelola keuangan publik sesuai realisasi nyata",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Kepatuhan terhadap format pelaporan keuangan yang ditetapkan bendahara demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
+        "label": "B",
         "teks": "Kehati-hatian panitia menghadapi pemeriksaan berkala dari inspektorat jenderal",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "C",
         "teks": "Efisiensi perencanaan anggaran kegiatan agar tidak terjadi pemborosan dana",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Kecermatan administratif dalam mencocokkan daftar hadir dengan rincian belanja",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Kepatuhan terhadap format pelaporan keuangan yang ditetapkan bendahara",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "A",
     "pembahasan": "Mengembalikan sisa anggaran riil tanpa merekayasa bukti pengeluaran adalah praktik akuntabilitas dan integritas keuangan publik."
   },
   {
@@ -1572,36 +1572,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap prosedur pencatatan keluar-masuk stok obat di apotek puskesmas",
+        "teks": "Upaya menjaga ketersediaan obat program hingga akhir periode distribusi bulanan secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Penerapan standar operasional pelayanan kesehatan dasar bagi masyarakat umum",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
         "teks": "Keterampilan komunikasi medis dalam menjelaskan indikasi penggunaan obat kepada pasien",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "C",
         "teks": "Keadilan dan keteguhan prinsip profesional yang tidak dapat dibeli dengan imbalan",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Penerapan standar operasional pelayanan kesehatan dasar bagi masyarakat umum bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Upaya menjaga ketersediaan obat program hingga akhir periode distribusi bulanan",
+        "teks": "Kepatuhan terhadap prosedur pencatatan keluar-masuk stok obat di apotek puskesmas dalam kerangka aturan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "C",
     "pembahasan": "Integritas profesi menuntut perlakuan adil berdasarkan kebutuhan objektif, bukan karena imbalan materi."
   },
   {
@@ -1612,36 +1612,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap standar penyajian laporan kinerja yang akurat dan rapi",
+        "teks": "Ketelitian staf dalam memeriksa rumus perhitungan pada lembar kerja presentasi",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Upaya mencegah kesalahan pengambilan keputusan strategis oleh pimpinan rapat demi menjaga ketertiban",
+        "teks": "Upaya mencegah kesalahan pengambilan keputusan strategis oleh pimpinan rapat",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Kejujuran intelektual dan keberanian menjaga validitas informasi organisasi",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "D",
         "teks": "Keaktifan pegawai baru dalam memberikan masukan selama forum diskusi internal",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
-        "teks": "Ketelitian staf dalam memeriksa rumus perhitungan pada lembar kerja presentasi",
+        "label": "D",
+        "teks": "Kepatuhan terhadap standar penyajian laporan kinerja yang akurat dan rapi",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Kejujuran intelektual dan keberanian menjaga validitas informasi organisasi",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "C",
+    "kunci": "E",
     "pembahasan": "Menyampaikan kebenaran data meski berisiko tidak populer di hadapan tim merupakan keberanian moral yang menjadi pilar integritas."
   },
   {
@@ -1652,13 +1652,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Keteguhan menolak kolusi dan menjaga ketepatan sasaran hak masyarakat rentan",
-        "benar": true,
-        "poin": 5
+        "teks": "Kepatuhan terhadap jadwal verifikasi lapangan yang telah ditetapkan dinas sosial",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kepatuhan terhadap jadwal verifikasi lapangan yang telah ditetapkan dinas sosial",
+        "teks": "Keterampilan wawancara dalam menggali informasi penghasilan calon penerima",
         "benar": false,
         "poin": 0
       },
@@ -1670,9 +1670,9 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Keterampilan wawancara dalam menggali informasi penghasilan calon penerima demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
+        "teks": "Keteguhan menolak kolusi dan menjaga ketepatan sasaran hak masyarakat rentan",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
@@ -1681,7 +1681,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Menolak suap/kolusi dalam penyaluran bantuan sosial melindungi hak warga miskin dan menegakkan integritas pelayanan publik."
   },
   {
@@ -1692,19 +1692,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Perlindungan kedaulatan industri strategis nasional dari persaingan dagang tidak sehat",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
         "teks": "Peningkatan volume transaksi perdagangan logam di pasar konstruksi domestik",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "B",
+        "teks": "Upaya menjaga stabilitas harga bahan bangunan bagi pengembang perumahan",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "C",
-        "teks": "Kepatuhan terhadap jadwal rapat koordinasi antar-kementerian bidang ekonomi",
+        "teks": "Kepatuhan terhadap jadwal rapat koordinasi antar-kementerian bidang ekonomi sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
@@ -1716,12 +1716,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Upaya menjaga stabilitas harga bahan bangunan bagi pengembang perumahan",
-        "benar": false,
-        "poin": 0
+        "teks": "Perlindungan kedaulatan industri strategis nasional dari persaingan dagang tidak sehat",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Melindungi industri strategis nasional dari ancaman ekonomi eksternal melalui keahlian profesi adalah wujud nyata pengabdian bela negara di sektor ekonomi."
   },
   {
@@ -1732,7 +1732,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pelaksanaan fungsi pengawasan akademik terhadap kegiatan organisasi mahasiswa demi menjaga ketertiban",
+        "teks": "Pelaksanaan fungsi pengawasan akademik terhadap kegiatan organisasi mahasiswa",
         "benar": false,
         "poin": 0
       },
@@ -1744,15 +1744,15 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Pembelaan terhadap ideologi Pancasila sebagai konsensus dasar keutuhan negara",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "D",
         "teks": "Kewajiban dosen dalam membimbing mahasiswa menyusun karya tulis ilmiah",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Pembelaan terhadap ideologi Pancasila sebagai konsensus dasar keutuhan negara secara berkelanjutan",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
@@ -1761,7 +1761,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "D",
     "pembahasan": "Keyakinan pada Pancasila sebagai ideologi negara dan kesiapan membentengi generasi muda dari paham yang bertentangan dengan konstitusi adalah inti bela negara."
   },
   {
@@ -1772,36 +1772,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Melindungi kedaulatan ekonomi dan keamanan hayati negara di pintu gerbang perbatasan",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Mencapai target penerimaan negara dari sektor kepabeanan dan cukai tahunan",
+        "teks": "Mencapai target penerimaan negara dari sektor kepabeanan dan cukai tahunan dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
+        "label": "B",
         "teks": "Menjalankan prosedur pemeriksaan fisik barang impor sesuai jadwal operasional pelabuhan",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Menjaga kelancaran arus bongkar muat logistik bagi perusahaan pelayaran resmi sesuai asas tata kelola",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "D",
-        "teks": "Menjaga kelancaran arus bongkar muat logistik bagi perusahaan pelayaran resmi demi menjaga ketertiban",
+        "teks": "Menghindari sanksi disiplin berat akibat kelalaian pemeriksaan dokumen muatan secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Menghindari sanksi disiplin berat akibat kelalaian pemeriksaan dokumen muatan",
-        "benar": false,
-        "poin": 0
+        "teks": "Melindungi kedaulatan ekonomi dan keamanan hayati negara di pintu gerbang perbatasan",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Menjaga gerbang negara dari penyelundupan dan ancaman hayati (biosecurity) adalah bentuk pertahanan kedaulatan ekonomi dan keamanan nasional."
   },
   {
@@ -1812,36 +1812,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Meningkatkan variasi jenis tanaman pangan yang dijual di pasar tradisional",
+        "teks": "Menerapkan metode budidaya pertanian presisi modern sesuai standar penyuluhan teknologi agribisnis berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Menerapkan metode budidaya pertanian modern sesuai panduan dinas pertanian demi menjaga ketertiban",
+        "teks": "Menekan biaya pengadaan sarana produksi benih unggul bagi petani kecil guna menstabilkan pendapatan musiman mereka",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Membangun ketahanan pangan nasional yang menjadi syarat ketangguhan negara",
+        "teks": "Mendorong partisipasi produktif generasi muda pedesaan dalam mengelola koperasi usaha tani berbasis sumber daya lokal",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Membangun ketahanan pangan strategis masyarakat sebagai fondasi ketangguhan dan kemandirian nasional",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mendorong partisipasi pemuda desa untuk aktif bekerja di sektor agraris",
-        "benar": false,
-        "poin": 0
-      },
-      {
         "label": "E",
-        "teks": "Mengurangi biaya pembelian bibit unggul komersial bagi petani setempat",
+        "teks": "Memperluas diversifikasi komoditas hasil pertanian unggulan guna meningkatkan daya saing pasokan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "D",
     "pembahasan": "Ketahanan pangan merupakan komponen vital pertahanan non-militer; menjaga ketersediaan benih lokal memperkuat daya tahan bangsa menghadapi krisis."
   },
   {
@@ -1852,36 +1852,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membangun jejaring relawan pendidikan di berbagai wilayah kabupaten",
+        "teks": "Mengisi waktu luang anggota komunitas dengan aktivitas sosial yang bermanfaat",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Mengisi waktu luang anggota komunitas dengan aktivitas sosial yang bermanfaat demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
         "teks": "Meningkatkan minat kunjungan masyarakat ke taman bacaan di tingkat kelurahan",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "C",
         "teks": "Mencerdaskan kehidupan bangsa guna memperkuat kualitas sumber daya manusia nasional",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Membantu tugas sekolah dasar setempat dalam menyediakan bahan bacaan tambahan sesuai asas tata kelola",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Membantu tugas sekolah dasar setempat dalam menyediakan bahan bacaan tambahan",
+        "teks": "Membangun jejaring relawan pendidikan di berbagai wilayah kabupaten",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "C",
     "pembahasan": "Ancaman kebodohan dan ketertinggalan SDM melemahkan daya saing bangsa. Upaya mencerdaskan anak bangsa adalah bentuk bela negara dalam bidang pendidikan."
   },
   {
@@ -1892,25 +1892,25 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memenuhi imbauan pemerintah daerah tentang larangan membuka lahan dengan api",
+        "teks": "Melindungi lahan perkebunan warga dari kerugian ekonomi akibat kebakaran",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Memanfaatkan peralatan pemadam kebakaran desa secara optimal saat darurat",
+        "teks": "Menjaga kualitas udara agar aktivitas transportasi darat dan udara tetap normal secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Menjaga kualitas udara agar aktivitas transportasi darat dan udara tetap normal",
+        "teks": "Memanfaatkan peralatan pemadam kebakaran desa secara optimal saat darurat",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Melindungi lahan perkebunan warga dari kerugian ekonomi akibat kebakaran",
+        "teks": "Memenuhi imbauan pemerintah daerah tentang larangan membuka lahan dengan api",
         "benar": false,
         "poin": 0
       },
@@ -1938,7 +1938,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Pasal 31 ayat (2) UUD 1945 tentang kewajiban pemerintah membiayai pendidikan dasar demi menjaga ketertiban",
+        "teks": "Pasal 31 ayat (2) UUD 1945 tentang kewajiban pemerintah membiayai pendidikan dasar",
         "benar": false,
         "poin": 0
       },
@@ -1972,36 +1972,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Negara Indonesia ialah negara kesatuan yang berbentuk republik demokratis demi menjaga ketertiban",
+        "teks": "Negara Indonesia ialah negara kesatuan yang berbentuk republik demokratis dalam kerangka aturan bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Indonesia adalah negara hukum (rechtsstaat) yang menyelesaikan sengketa lewat mekanisme konstitusional",
-        "benar": true,
-        "poin": 5
+        "teks": "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil",
+        "teks": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar",
-        "benar": false,
-        "poin": 0
+        "teks": "Indonesia adalah negara hukum (rechtsstaat) yang menyelesaikan sengketa lewat mekanisme konstitusional",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Setiap warga negara berhak atas kebebasan berserikat dan berkumpul secara damai dengan alasan menghemat anggaran daerah",
+        "teks": "Setiap warga negara berhak atas kebebasan berserikat dan berkumpul secara damai secara berkelanjutan dalam kerangka aturan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "D",
     "pembahasan": "Pasal 1 ayat (3) UUD 1945 menyatakan Negara Indonesia adalah negara hukum. Menyelesaikan sengketa pemilu melalui MK (Pasal 24C) adalah kepatuhan terhadap negara hukum."
   },
   {
@@ -2052,36 +2052,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kewajiban warga pendatang untuk beradaptasi dengan adat istiadat masyarakat lokal demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Prinsip musyawarah mufakat dalam menyelesaikan perbedaan pendapat antarwarga",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
-        "teks": "Hak kebebasan bertempat tinggal sesuai Pasal 28E ayat (1) dalam bingkai persatuan NKRI",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "D",
+        "label": "B",
         "teks": "Upaya menjaga pertumbuhan ekonomi sektor jasa sewa hunian di lingkungan desa",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
+        "label": "C",
         "teks": "Kewenangan administratif pemerintah desa dalam mendata penduduk pendatang baru",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Kewajiban warga pendatang untuk beradaptasi dengan adat istiadat masyarakat lokal secara berkelanjutan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Hak kebebasan bertempat tinggal sesuai Pasal 28E ayat (1) dalam bingkai persatuan NKRI",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "C",
+    "kunci": "E",
     "pembahasan": "Pasal 28E ayat (1) UUD 1945 menjamin kebebasan memilih tempat tinggal di wilayah negara dan meninggalkannya serta berhak kembali, selaras dengan persatuan NKRI."
   },
   {
@@ -2092,36 +2092,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Grundnorm atau norma dasar negara yang menjadi batu uji setiap peraturan perundang-undangan",
-        "benar": true,
-        "poin": 5
+        "teks": "Perjanjian luhur para pendiri bangsa saat menyepakati bentuk negara kesatuan",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Cita-cita moral pembangunan jangka panjang yang tercantum dalam rencana pemerintah",
+        "teks": "Pandangan hidup bangsa yang menjadi pedoman etika pergaulan masyarakat sehari-hari dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Perjanjian luhur para pendiri bangsa saat menyepakati bentuk negara kesatuan demi kelancaran kegiatan bersama",
+        "teks": "Cita-cita moral pembangunan jangka panjang yang tercantum dalam rencana pemerintah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kepribadian bangsa yang membedakan karakter Indonesia dengan negara lain di dunia",
-        "benar": false,
-        "poin": 0
+        "teks": "Grundnorm atau norma dasar negara yang menjadi batu uji setiap peraturan perundang-undangan",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Pandangan hidup bangsa yang menjadi pedoman etika pergaulan masyarakat sehari-hari",
+        "teks": "Kepribadian bangsa yang membedakan karakter Indonesia dengan negara lain di dunia",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Sesuai Pembukaan UUD 1945 dan UU Pembentukan Peraturan Perundang-undangan, Pancasila berkedudukan sebagai sumber dari segala sumber hukum negara (dasar negara)."
   },
   {
@@ -2132,27 +2132,27 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membantu tugas pemerintah daerah dalam meningkatkan derajat kesehatan warga kota demi menjaga ketertiban",
+        "teks": "Membantu tugas pemerintah daerah dalam meningkatkan derajat kesehatan warga kota",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
+        "teks": "Mengakui persamaan derajat serta menjunjung tinggi nilai kemanusiaan secara universal",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
         "teks": "Mewujudkan kerukunan antarumat beragama melalui kerja sama kegiatan sosial",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
+        "label": "D",
         "teks": "Menunjukkan rasa cinta tanah air dengan membantu sesama warga di lingkungan sekitar",
         "benar": false,
         "poin": 0
-      },
-      {
-        "label": "D",
-        "teks": "Mengakui persamaan derajat serta menjunjung tinggi nilai kemanusiaan secara universal",
-        "benar": true,
-        "poin": 5
       },
       {
         "label": "E",
@@ -2161,7 +2161,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "B",
     "pembahasan": "Menolong sesama manusia atas dasar martabat kemanusiaan tanpa diskriminasi suku, agama, atau golongan adalah esensi Sila Kedua (Kemanusiaan yang Adil dan Beradab)."
   },
   {
@@ -2172,36 +2172,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Konjungsi \"bahwa\" tidak diperlukan setelah kata kerja aktif transitif dalam kalimat",
-        "benar": false,
-        "poin": 0
+        "teks": "Penggunaan kata depan \"Dari\" di awal kalimat menghilangkan kejelasan fungsi subjek",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Kata \"menunjukkan\" seharusnya diganti dengan kata \"membuktikan\" agar lebih ilmiah",
+        "teks": "Kata \"menunjukkan\" seharusnya diganti dengan kata \"membuktikan\" agar lebih ilmiah bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Frasa \"waktu tunggu layanan\" merupakan istilah tidak baku dalam bahasa Indonesia",
+        "teks": "Kata \"utama\" pada akhir kalimat bermakna ganda sehingga menimbulkan kerancuan secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kata \"utama\" pada akhir kalimat bermakna ganda sehingga menimbulkan kerancuan",
+        "teks": "Frasa \"waktu tunggu layanan\" merupakan istilah tidak baku dalam bahasa Indonesia sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Penggunaan kata depan \"Dari\" di awal kalimat menghilangkan kejelasan fungsi subjek",
-        "benar": true,
-        "poin": 5
+        "teks": "Konjungsi \"bahwa\" tidak diperlukan setelah kata kerja aktif transitif dalam kalimat",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Kata depan (\"dari\", \"di\", \"dalam\", \"pada\") yang diletakkan di depan subjek membuat kalimat kehilangan subjek. Perbaikan: \"Hasil survei kepuasan masyarakat menunjukkan bahwa...\""
   },
   {
@@ -2252,36 +2252,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Peralihan ke kendaraan listrik dinas memerlukan penyesuaian bertahap sesuai kesiapan infrastruktur daya gedung.",
-        "benar": true,
-        "poin": 5
+        "teks": "Seluruh kantor instansi daerah wajib menunda pengadaan kendaraan dinas ramah lingkungan sampai jaringan listrik dibangun ulang",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Seluruh kantor pemerintah daerah dilarang menggunakan kendaraan listrik karena merusak jaringan listrik gedung.",
+        "teks": "Biaya pemeliharaan rutin kendaraan listrik terbukti lebih tinggi daripada anggaran bahan bakar fosil gedung pemerintah lama",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Pemerintah pusat harus segera mengganti seluruh gedung kantor lama dengan bangunan baru ramah lingkungan.",
+        "teks": "Pengadaan stasiun pengisian daya gedung pemerintahan pusat diprioritaskan menggantikan seluruh gedung operasional lama",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Emisi karbon perkantoran pemerintah tidak dapat dikurangi hanya dengan mengganti jenis kendaraan dinas.",
-        "benar": false,
-        "poin": 0
+        "teks": "Konversi kendaraan listrik dinas memerlukan peta jalan bertahap sesuai kesiapan kapasitas daya listrik gedung perkantoran",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Kendaraan listrik terbukti jauh lebih mahal biaya perawatannya dibandingkan kendaraan berbahan bakar fosil.",
+        "teks": "Penerapan kendaraan listrik dinas di seluruh kantor pemerintah daerah mampu menuntaskan target nol emisi pada tahun pertama",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Simpulan yang tepat merangkum hubungan sebab-akibat isi paragraf secara proporsional tanpa melebihi informasi teks."
   },
   {
@@ -2332,7 +2332,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tanda koma tidak boleh digunakan untuk memisahkan anak kalimat dari induk kalimat",
+        "teks": "Kata \"para\" di depan \"petugas loket\" sebaiknya diganti dengan kata bilangan tentu",
         "benar": false,
         "poin": 0
       },
@@ -2344,13 +2344,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Kata \"para\" di depan \"petugas loket\" sebaiknya diganti dengan kata bilangan tentu",
+        "teks": "Kata \"mengguyur\" bersifat terlalu puitis sehingga tidak layak dipakai dalam laporan dinas",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kata \"mengguyur\" bersifat terlalu puitis sehingga tidak layak dipakai dalam laporan dinas",
+        "teks": "Tanda koma tidak boleh digunakan untuk memisahkan anak kalimat dari induk kalimat",
         "benar": false,
         "poin": 0
       },
@@ -2372,36 +2372,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Gabungan kata yang mendapat awalan dan akhiran sekaligus wajib ditulis serangkai",
-        "benar": true,
-        "poin": 5
+        "teks": "Setiap gabungan kata yang terdiri atas dua kata benda selalu ditulis serangkai dalam kerangka aturan",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Setiap gabungan kata yang terdiri atas dua kata benda selalu ditulis serangkai",
+        "teks": "Kata dasar \"garis bawah\" merupakan istilah khusus bidang penyuntingan naskah cetak",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Awalan \"me-\" selalu meleburkan batas spasi antar-kata benda yang mengikutinya",
+        "teks": "Awalan \"me-\" selalu meleburkan batas spasi antar-kata benda yang mengikutinya bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Akhiran \"-i\" berfungsi mengubah kata benda majemuk menjadi kata sifat baku",
-        "benar": false,
-        "poin": 0
+        "teks": "Gabungan kata yang mendapat awalan dan akhiran sekaligus wajib ditulis serangkai",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Kata dasar \"garis bawah\" merupakan istilah khusus bidang penyuntingan naskah cetak",
+        "teks": "Akhiran \"-i\" berfungsi mengubah kata benda majemuk menjadi kata sifat baku sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Sesuai kaidah EYD V, gabungan kata yang mendapat awalan dan akhiran sekaligus (konfiks/simulfiks seperti \"garis bawah\" + \"me-...-i\") ditulis serangkai: \"menggarisbawahi\"."
   },
   {
@@ -2412,27 +2412,27 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Dokumentasi kegiatan sosial instansi untuk publikasi di media resmi pemerintah",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Pemenuhan agenda rutin tahunan instansi sesuai kalender hari besar nasional",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
         "teks": "Penciptaan suasana kerja yang akrab dan santai di antara seluruh pegawai baru",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "B",
         "teks": "Pewarisan nilai keteladanan dan kesadaran historis antar-generasi abdi negara",
         "benar": true,
         "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Pemenuhan agenda rutin tahunan instansi sesuai kalender hari besar nasional",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Dokumentasi kegiatan sosial instansi untuk publikasi di media resmi pemerintah",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
@@ -2441,7 +2441,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "D",
+    "kunci": "B",
     "pembahasan": "Menghubungkan generasi muda ASN dengan pelaku sejarah menanamkan kesadaran bahwa kemerdekaan dan tugas pelayanan publik merupakan amanah perjuangan."
   },
   {
@@ -2458,7 +2458,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Peningkatan nilai jual produk kerajinan agar mampu menembus pasar ekspor",
+        "teks": "Upaya menjaga keaslian desain agar tidak ditiru oleh pesaing usaha sejenis",
         "benar": false,
         "poin": 0
       },
@@ -2470,13 +2470,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Upaya menjaga keaslian desain agar tidak ditiru oleh pesaing usaha sejenis",
+        "teks": "Peningkatan nilai jual produk kerajinan agar mampu menembus pasar ekspor",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Pelestarian teknik membatik tradisional agar tetap diminati oleh kolektor seni sesuai kewenangan yang dimiliki",
+        "teks": "Pelestarian teknik membatik tradisional agar tetap diminati oleh kolektor seni bagi kepentingan umum",
         "benar": false,
         "poin": 0
       }
@@ -2492,36 +2492,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Netralitas tokoh masyarakat dalam menjaga kelancaran tahapan pemilu daerah",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Kesadaran merawat keutuhan persaudaraan sebangsa di atas perbedaan pilihan politik",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Keinginan menciptakan citra daerah yang aman bagi investor dan pelaku usaha",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "C",
-        "teks": "Keinginan menciptakan citra daerah yang aman bagi investor dan pelaku usaha demi menjaga ketertiban",
+        "teks": "Kepatuhan terhadap imbauan aparat keamanan mengenai ketertiban ruang publik sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kepatuhan terhadap imbauan aparat keamanan mengenai ketertiban ruang publik",
+        "teks": "Kemampuan komunikasi lintas komunitas dalam mengelola acara bersama",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Kemampuan komunikasi lintas komunitas dalam mengelola acara bersama",
+        "teks": "Netralitas tokoh masyarakat dalam menjaga kelancaran tahapan pemilu daerah",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "A",
     "pembahasan": "Demokrasi boleh berbeda pilihan, namun persatuan bangsa tidak boleh retak oleh politik identitas/SARA. Menjaga kerukunan adalah inti nasionalisme."
   },
   {
@@ -2532,36 +2532,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Penerapan tanggung jawab sosial perusahaan terhadap komunitas sekitar kantor",
+        "teks": "Strategi promosi perangkat keras agar dikenal luas oleh dinas pertanian daerah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Uji coba kelayakan produk rintisan sebelum dipasarkan secara komersial agar kegiatan tetap berjalan lancar",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Pemanfaatan inovasi teknologi anak bangsa untuk meningkatkan kesejahteraan petani nasional",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "D",
         "teks": "Kolaborasi riset antara pengembang teknologi informasi dan praktisi lapangan",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Uji coba kelayakan produk rintisan sebelum dipasarkan secara komersial",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Pemanfaatan inovasi teknologi anak bangsa untuk meningkatkan kesejahteraan petani nasional",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Strategi promosi perangkat keras agar dikenal luas oleh dinas pertanian daerah",
+        "teks": "Penerapan tanggung jawab sosial perusahaan terhadap komunitas sekitar kantor",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
+    "kunci": "D",
     "pembahasan": "Inovasi ilmu pengetahuan yang diarahkan langsung untuk memecahkan persoalan rakyat dan memperkuat sektor strategis nasional adalah wujud nasionalisme modern."
   },
   {
@@ -2572,13 +2572,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kewajiban penerima beasiswa luar negeri untuk mengirimkan laporan kegiatan",
+        "teks": "Kewajiban penerima beasiswa luar negeri untuk mengirimkan laporan kegiatan dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Partisipasi aktif mahasiswa asing dalam kegiatan ekstrakurikuler di kampus",
+        "teks": "Upaya memperluas jaringan pertemanan internasional selama masa studi sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
@@ -2590,13 +2590,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Upaya memperluas jaringan pertemanan internasional selama masa studi",
+        "teks": "Keterampilan berkomunikasi lintas budaya dalam lingkungan akademik global secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Keterampilan berkomunikasi lintas budaya dalam lingkungan akademik global",
+        "teks": "Partisipasi aktif mahasiswa asing dalam kegiatan ekstrakurikuler di kampus bagi kepentingan umum",
         "benar": false,
         "poin": 0
       }
@@ -2612,27 +2612,27 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mempercepat waktu pengisian berkas administrasi di loket pelayanan terpadu",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Menjamin kesetaraan akses dan martabat setiap warga negara dalam pelayanan negara",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "C",
         "teks": "Menyesuaikan format dokumen layanan dengan pedoman tata naskah dinas",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "B",
+        "teks": "Mempercepat waktu pengisian berkas administrasi di loket pelayanan terpadu bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
         "teks": "Mengurangi jumlah kesalahan input data oleh petugas verifikasi dokumen",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Menjamin kesetaraan akses dan martabat setiap warga negara dalam pelayanan negara",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
@@ -2641,7 +2641,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "D",
     "pembahasan": "Pelayanan publik yang inklusif dan memanusiakan seluruh warga negara tanpa diskriminasi usia maupun wilayah adalah wujud nyata pengamalan semangat kebangsaan."
   },
   {
@@ -2664,7 +2664,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Kedisiplinan guru dalam mengikuti kalender akademik yang berlaku di sekolah",
+        "teks": "Kedisiplinan guru dalam mengikuti kalender akademik yang berlaku di sekolah sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
@@ -2692,19 +2692,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Penghargaan terhadap sistem nomor antrean elektronik yang diterapkan kantor",
+        "teks": "Kepatuhan terhadap tata tertib pengunjung yang berlaku di ruang pelayanan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Upaya mengamati langsung kualitas kecepatan layanan loket bagi warga biasa",
+        "teks": "Penghargaan terhadap sistem nomor antrean elektronik yang diterapkan kantor",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Kepatuhan terhadap tata tertib pengunjung yang berlaku di ruang pelayanan",
+        "teks": "Upaya mengamati langsung kualitas kecepatan layanan loket bagi warga biasa",
         "benar": false,
         "poin": 0
       },
@@ -2716,7 +2716,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kesabaran dalam menunggu giliran pelayanan publik di tengah antrean panjang demi menjaga ketertiban",
+        "teks": "Kesabaran dalam menunggu giliran pelayanan publik di tengah antrean panjang secara berkelanjutan",
         "benar": false,
         "poin": 0
       }
@@ -2732,36 +2732,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari beban kerja tambahan di luar tugas pokok pengelolaan arsip warga",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Menjaga hubungan baik dengan teman tanpa harus melanggar aturan jam kerja",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
-        "teks": "Menerapkan sistem keamanan kata sandi pada komputer pelayanan kependudukan",
+        "label": "B",
+        "teks": "Menghindari beban kerja tambahan di luar tugas pokok pengelolaan arsip warga",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Menjaga amanah kerahasiaan data pribadi warga dari penyalahgunaan komersial dalam kerangka aturan",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Mematuhi prosedur pencadangan basis data agar tidak terjadi kerusakan sistem sesuai kewenangan yang dimiliki",
+        "teks": "Mematuhi prosedur pencadangan basis data agar tidak terjadi kerusakan sistem",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Menjaga amanah kerahasiaan data pribadi warga dari penyalahgunaan komersial",
-        "benar": true,
-        "poin": 5
+        "teks": "Menerapkan sistem keamanan kata sandi pada komputer pelayanan kependudukan",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "C",
     "pembahasan": "Menjaga kerahasiaan data dan tidak memperjualbelikan atau membocorkan informasi negara kepada pihak tidak berwenang adalah bagian krusial integritas ASN."
   },
   {
@@ -2772,19 +2772,19 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Ketelitian dalam memeriksa tanggal pengambilan foto pada arsip dokumentasi demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
         "teks": "Kejujuran pelaporan kinerja yang berorientasi pada fakta dan perbaikan nyata",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Ketelitian dalam memeriksa tanggal pengambilan foto pada arsip dokumentasi dalam kerangka aturan",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "C",
-        "teks": "Kepatuhan terhadap format penyusunan laporan tahunan sesuai pedoman instansi",
+        "teks": "Kepatuhan terhadap format penyusunan laporan tahunan sesuai pedoman instansi bagi kepentingan umum",
         "benar": false,
         "poin": 0
       },
@@ -2801,7 +2801,7 @@ window.DATA_TWK_GRATIS = [
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "A",
     "pembahasan": "Menolak manipulasi bukti kegiatan menjaga integritas pelaporan publik dan memastikan evaluasi organisasi berbasis masalah nyata."
   },
   {
@@ -2812,13 +2812,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kepatuhan terhadap standar penulisan berita acara pemeriksaan lapangan",
+        "teks": "Keinginan melindungi kelestarian lingkungan hidup di sekitar kawasan industri sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kesiapan menghadapi konsekuensi sosial di lingkungan keluarga besarnya",
+        "teks": "Kepatuhan terhadap standar penulisan berita acara pemeriksaan lapangan",
         "benar": false,
         "poin": 0
       },
@@ -2830,13 +2830,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Ketegasan sikap dalam berkomunikasi dengan pelaku usaha yang melanggar izin demi menjaga ketertiban",
+        "teks": "Ketegasan sikap dalam berkomunikasi dengan pelaku usaha yang melanggar izin",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Keinginan melindungi kelestarian lingkungan hidup di sekitar kawasan industri",
+        "teks": "Kesiapan menghadapi konsekuensi sosial di lingkungan keluarga besarnya",
         "benar": false,
         "poin": 0
       }
@@ -2852,36 +2852,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Keteguhan moral menjaga amanah keuangan negara dari praktik penyimpangan bersama",
-        "benar": true,
-        "poin": 5
+        "teks": "Kepatuhan terhadap batas pagu anggaran rapat yang ditetapkan awal tahun",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Kemampuan mengelola arus kas keluar agar saldo akhir bulan tetap seimbang",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Kehati-hatian bendahara agar tidak mendapat teguran dari pejabat pembuat komitmen sesuai kewenangan yang dimiliki",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "D",
         "teks": "Kecermatan memeriksa kelengkapan tanda tangan pada berkas pengajuan dana",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Kemampuan mengelola arus kas keluar agar saldo akhir bulan tetap seimbang",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Keteguhan moral menjaga amanah keuangan negara dari praktik penyimpangan bersama",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Kepatuhan terhadap batas pagu anggaran rapat yang ditetapkan awal tahun",
+        "teks": "Kehati-hatian bendahara agar tidak mendapat teguran dari pejabat pembuat komitmen",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Integritas keuangan menuntut keberanian menolak kolusi anggaran fiktif meskipun ada iming-iming keuntungan kolektif."
   },
   {
@@ -2892,36 +2892,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Keinginan meraih bonus prestasi yang telah dijanjikan oleh pemerintah",
+        "teks": "Strategi tim pelatih dalam memaksimalkan potensi atlet utama pada laga final",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
+        "teks": "Profesionalisme atlet dalam memenuhi kontrak pembinaan dengan federasi olahraga dalam kerangka aturan",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
         "teks": "Kerelaan berjuang dan berkorban mengharumkan nama bangsa di kancah internasional",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Strategi tim pelatih dalam memaksimalkan potensi atlet utama pada laga final demi menjaga ketertiban",
-        "benar": false,
-        "poin": 0
-      },
-      {
         "label": "D",
-        "teks": "Kesiapan fisik hasil latihan intensif selama masa pemusatan latihan nasional",
+        "teks": "Keinginan meraih bonus prestasi yang telah dijanjikan oleh pemerintah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Profesionalisme atlet dalam memenuhi kontrak pembinaan dengan federasi olahraga",
+        "teks": "Kesiapan fisik hasil latihan intensif selama masa pemusatan latihan nasional",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
+    "kunci": "C",
     "pembahasan": "Pengabdian melalui prestasi olahraga untuk mengangkat martabat Indonesia di mata dunia mencerminkan cinta tanah air dan rela berkorban dalam bela negara."
   },
   {
@@ -2972,36 +2972,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
+        "teks": "Upaya meningkatkan kualitas liputan mendalam pada media massa tempat bekerja bagi kepentingan umum",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "B",
         "teks": "Keberanian melindungi hak asasi dan martabat warga negara dari kejahatan transnasional",
         "benar": true,
         "poin": 5
       },
       {
-        "label": "B",
-        "teks": "Kewajiban peliputan isu sosial kemasyarakatan yang menjadi perhatian publik",
-        "benar": false,
-        "poin": 0
-      },
-      {
         "label": "C",
-        "teks": "Upaya meningkatkan kualitas liputan mendalam pada media massa tempat bekerja",
+        "teks": "Kerja sama informasi antara kalangan pers dan lembaga perlindungan saksi sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Kerja sama informasi antara kalangan pers dan lembaga perlindungan saksi",
+        "teks": "Kewajiban peliputan isu sosial kemasyarakatan yang menjadi perhatian publik dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Penerapan kode etik jurnalistik dalam menyusun berita investigasi yang akurat demi menjaga ketertiban",
+        "teks": "Penerapan kode etik jurnalistik dalam menyusun berita investigasi yang akurat secara berkelanjutan",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "B",
     "pembahasan": "Melawan kejahatan transnasional seperti perdagangan orang untuk melindungi warga negara adalah bentuk nyata pembelaan terhadap kedaulatan dan keselamatan bangsa."
   },
   {
@@ -3012,36 +3012,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjaga kedaulatan mata uang rupiah dan menggerakkan ketahanan ekonomi domestik",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Memudahkan proses pencatatan akuntansi harian pada usaha jasa perjalanan demi menjaga ketertiban",
+        "teks": "Memudahkan proses pencatatan akuntansi harian pada usaha jasa perjalanan",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
+        "label": "B",
         "teks": "Mematuhi ketentuan pemasangan label harga resmi di kawasan destinasi wisata",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
-        "teks": "Menghindari kerugian selisih kurs saat melakukan pembayaran kepada mitra lokal",
+        "label": "C",
+        "teks": "Menarik minat wisatawan nusantara dengan menawarkan paket perjalanan terjangkau secara berkelanjutan",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "D",
+        "teks": "Menjaga kedaulatan mata uang rupiah dan menggerakkan ketahanan ekonomi domestik",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menarik minat wisatawan nusantara dengan menawarkan paket perjalanan terjangkau",
+        "teks": "Menghindari kerugian selisih kurs saat melakukan pembayaran kepada mitra lokal",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
+    "kunci": "D",
     "pembahasan": "Menggunakan rupiah sebagai simbol kedaulatan ekonomi dan mendorong perputaran ekonomi dalam negeri memperkuat ketahanan nasional."
   },
   {
@@ -3052,36 +3052,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Kehati-hatian warga desa terhadap dampak sosial masuknya investasi skala besar",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "B",
-        "teks": "Kepatuhan terhadap peta kawasan lindung yang ditetapkan oleh pemerintah pusat",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
         "teks": "Penghormatan terhadap hukum adat yang diwariskan oleh leluhur masyarakat setempat",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "B",
+        "teks": "Kesadaran menjaga ruang hidup dan keberlanjutan sumber daya alam bangsa",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "C",
         "teks": "Upaya mempertahankan sumber mata pencaharian tradisional berbasis hasil hutan",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "D",
+        "teks": "Kehati-hatian warga desa terhadap dampak sosial masuknya investasi skala besar",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "E",
-        "teks": "Kesadaran menjaga ruang hidup dan keberlanjutan sumber daya alam bangsa",
-        "benar": true,
-        "poin": 5
+        "teks": "Kepatuhan terhadap peta kawasan lindung yang ditetapkan oleh",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "B",
     "pembahasan": "Menjaga keberlanjutan ekologi dan sumber air bagi hajat hidup masyarakat luas merupakan bentuk bela negara menjaga kelangsungan hidup bangsa."
   },
   {
@@ -3098,13 +3098,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Memperluas portofolio pengembangan aplikasi layanan publik berbasis peta digital demi menjaga ketertiban",
+        "teks": "Menunjukkan kemajuan literasi pemrograman di kalangan generasi muda daerah",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Menunjukkan kemajuan literasi pemrograman di kalangan generasi muda daerah",
+        "teks": "Mengurangi beban anggaran pengadaan perangkat lunak di pemerintah kabupaten",
         "benar": false,
         "poin": 0
       },
@@ -3116,7 +3116,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengurangi beban anggaran pengadaan perangkat lunak di pemerintah kabupaten",
+        "teks": "Memperluas portofolio pengembangan aplikasi layanan publik berbasis peta digital bagi kepentingan umum",
         "benar": false,
         "poin": 0
       }
@@ -3132,36 +3132,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Pasal 14 ayat (1) yang membatasi hak prerogatif Presiden dengan pertimbangan yudikatif",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Pasal 11 ayat (1) mengenai persetujuan DPR dalam pembuatan perjanjian internasional",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
         "teks": "Pasal 14 ayat (2) yang mewajibkan Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "B",
+        "teks": "Pasal 24A ayat (1) mengenai kewenangan Mahkamah Agung mengadili pada tingkat kasasi",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "C",
         "teks": "Pasal 22 ayat (1) tentang kewenangan Presiden menetapkan peraturan pemerintah pengganti UU",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
-        "teks": "Pasal 24A ayat (1) mengenai kewenangan Mahkamah Agung mengadili pada tingkat kasasi",
+        "label": "D",
+        "teks": "Pasal 11 ayat (1) mengenai persetujuan DPR dalam pembuatan perjanjian internasional",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Pasal 14 ayat (1) yang membatasi hak prerogatif Presiden dengan pertimbangan yudikatif sesuai asas tata kelola",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Pasal 14 ayat (1) UUD 1945 mengatur Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung (sedangkan amnesti & abolisi memperhatikan DPR pada ayat 2)."
   },
   {
@@ -3172,36 +3172,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
+        "teks": "Mahkamah Konstitusi sesuai Pasal 24C ayat (1) UUD 1945",
+        "benar": true,
+        "poin": 5
+      },
+      {
+        "label": "B",
         "teks": "Dewan Perwakilan Rakyat melalui fungsi pengawasan terhadap lembaga eksekutif",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "B",
+        "label": "C",
         "teks": "Majelis Permusyawaratan Rakyat melalui sidang paripurna lembaga tinggi negara",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "C",
+        "label": "D",
         "teks": "Komisi Yudisial sebagai lembaga pengawas perilaku dan kehormatan hakim negara",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "D",
+        "label": "E",
         "teks": "Mahkamah Agung melalui mekanisme uji materiil peraturan di bawah undang-undang",
         "benar": false,
         "poin": 0
-      },
-      {
-        "label": "E",
-        "teks": "Mahkamah Konstitusi sesuai Pasal 24C ayat (1) UUD 1945",
-        "benar": true,
-        "poin": 5
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Pasal 24C ayat (1) UUD 1945 secara khusus memberikan kewenangan kepada Mahkamah Konstitusi untuk memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD."
   },
   {
@@ -3212,13 +3212,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Dekonsentrasi administratif di mana seluruh keputusan diambil langsung oleh pusat",
-        "benar": false,
-        "poin": 0
+        "teks": "Desentralisasi asimetris dalam bingkai Negara Kesatuan Republik Indonesia",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Otonomi mutlak yang membebaskan daerah mengatur hubungan luar negerinya sendiri",
+        "teks": "Otonomi mutlak yang membebaskan daerah mengatur hubungan luar",
         "benar": false,
         "poin": 0
       },
@@ -3230,18 +3230,18 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Konfederasi wilayah otonom yang terikat hanya pada perjanjian pertahanan bersama",
+        "teks": "Dekonsentrasi administratif di mana seluruh keputusan diambil langsung oleh pusat",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Desentralisasi asimetris dalam bingkai Negara Kesatuan Republik Indonesia",
-        "benar": true,
-        "poin": 5
+        "teks": "Konfederasi wilayah otonom yang terikat hanya pada perjanjian pertahanan bersama",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "A",
     "pembahasan": "Dalam NKRI (Pasal 18 dan 18B UUD 1945), pemerintah daerah memiliki otonomi (termasuk otonomi khusus), namun urusan absolut seperti pertahanan, moneter, dan yustisi tetap di tangan pemerintah pusat."
   },
   {
@@ -3252,36 +3252,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Efektivitas kepemimpinan partisipatif untuk meningkatkan motivasi kerja anggota tim demi menjaga ketertiban",
+        "teks": "Penghormatan terhadap hak kebebasan berpendapat setiap pegawai dalam forum internal bagi kepentingan umum dalam kerangka aturan",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Penghormatan terhadap hak kebebasan berpendapat setiap pegawai dalam forum internal",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Pengambilan keputusan berlandaskan hikmat kebijaksanaan dan kebenaran argumentasi, bukan sekadar suara terbanyak",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "D",
         "teks": "Kepatuhan terhadap prosedur penyusunan risalah rapat yang mencatat seluruh masukan",
         "benar": false,
         "poin": 0
       },
       {
-        "label": "E",
-        "teks": "Upaya mencegah terjadinya perpecahan pendapat di antara pegawai senior dan junior sebagai wujud ketegasan sikap aparatur",
+        "label": "C",
+        "teks": "Upaya mencegah terjadinya perpecahan pendapat di antara pegawai senior dan junior",
         "benar": false,
         "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "Efektivitas kepemimpinan partisipatif untuk meningkatkan motivasi kerja anggota tim",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "Pengambilan keputusan berlandaskan hikmat kebijaksanaan dan kebenaran argumentasi, bukan sekadar suara terbanyak",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "C",
+    "kunci": "E",
     "pembahasan": "Sila Keempat menekankan \"hikmat kebijaksanaan\" — keputusan terbaik lahir dari pertimbangan akal sehat dan kemaslahatan, bukan semata-mata dominasi mayoritas."
   },
   {
@@ -3292,7 +3292,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Dewan Perwakilan Daerah memiliki hak veto terhadap seluruh rancangan undang-undang",
+        "teks": "Pemilihan Presiden dan Wakil Presiden kembali dilakukan melalui sidang umum MPR",
         "benar": false,
         "poin": 0
       },
@@ -3304,19 +3304,19 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Presiden tidak lagi bertanggung jawab secara hukum apabila melanggar konstitusi negara",
+        "teks": "MPR kehilangan seluruh kewenangan untuk mengubah dan menetapkan Undang-Undang Dasar",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "MPR kehilangan seluruh kewenangan untuk mengubah dan menetapkan Undang-Undang Dasar demi menjaga ketertiban",
+        "teks": "Dewan Perwakilan Daerah memiliki hak veto terhadap seluruh rancangan undang-undang",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Pemilihan Presiden dan Wakil Presiden kembali dilakukan melalui sidang umum MPR",
+        "teks": "Presiden tidak lagi bertanggung jawab secara hukum apabila melanggar konstitusi negara sesuai asas tata kelola",
         "benar": false,
         "poin": 0
       }
@@ -3332,13 +3332,13 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Penggalangan dana sosial secara kreatif melalui penyelenggaraan acara hiburan publik",
+        "teks": "Pelestarian alat musik tradisional agar tidak punah di tengah arus musik modern",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Penciptaan inovasi pertunjukan seni kolaboratif yang menarik perhatian penonton muda",
+        "teks": "Promosi keragaman seni daerah kepada wisatawan yang berkunjung saat hari kemerdekaan",
         "benar": false,
         "poin": 0
       },
@@ -3350,13 +3350,13 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Pelestarian alat musik tradisional agar tidak punah di tengah arus musik modern sesuai kewenangan yang dimiliki",
+        "teks": "Penggalangan dana sosial secara kreatif melalui penyelenggaraan acara hiburan publik",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Promosi keragaman seni daerah kepada wisatawan yang berkunjung saat hari kemerdekaan",
+        "teks": "Penciptaan inovasi pertunjukan seni kolaboratif yang menarik perhatian penonton muda",
         "benar": false,
         "poin": 0
       }
@@ -3412,21 +3412,21 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tangan terbuka yang siap menerima berbagai masukan dan kritik dari masyarakat",
+        "teks": "Tangan dingin yang mampu menyelesaikan seluruh konflik kerja",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Tangan dingin yang mampu menyelesaikan seluruh konflik kerja dengan cepat",
+        "teks": "Tangan terbuka yang siap menerima berbagai masukan dan kritik dari masyarakat",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Tangan panjang yang menjangkau seluruh lapisan masyarakat di wilayah terpencil",
-        "benar": false,
-        "poin": 0
+        "teks": "Tangan bersih dan berhati baja dalam memegang amanah publik secara berkelanjutan",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
@@ -3436,12 +3436,12 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Tangan bersih dan berhati baja dalam memegang amanah publik",
-        "benar": true,
-        "poin": 5
+        "teks": "Tangan panjang yang menjangkau seluruh lapisan masyarakat di wilayah terpencil dalam kerangka aturan",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
+    "kunci": "C",
     "pembahasan": "Ungkapan \"tangan bersih\" bermakna jujur dan bebas dari praktik suap/korupsi, sesuai konteks integritas."
   },
   {
@@ -3532,36 +3532,36 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Hubungan sebab-akibat berantai dari fenomena ekologis ke dampak ekonomi masyarakat",
-        "benar": true,
-        "poin": 5
+        "teks": "Hubungan perbandingan kondisi ekosistem terumbu karang di kawasan perairan timur dibandingkan dengan perairan barat Indonesia",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Hubungan penjumlahan dua masalah terpisah di wilayah pesisir timur Indonesia",
+        "teks": "Hubungan perincian dua faktor terpisah penyebab menurunnya pendapatan nelayan pesisir serta perubahan suhu air laut musiman",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Hubungan pertentangan antara pelestarian terumbu karang dan aktivitas nelayan",
+        "teks": "Hubungan kronologis urutan waktu pergeseran musim hujan dan pola migrasi ikan karang di kawasan kepulauan timur Indonesia",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Hubungan kronologis urutan waktu terjadinya badai laut di musim penghujan",
+        "teks": "Hubungan pertentangan antara kebijakan konservasi kelestarian terumbu karang dan aktivitas penangkapan ikan nelayan tradisional",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Hubungan perbandingan antara kondisi perairan timur dan perairan barat Indonesia",
-        "benar": false,
-        "poin": 0
+        "teks": "Hubungan sebab-akibat berantai mulai dari kenaikan suhu laut terhadap kerusakan ekologis hingga penurunan ekonomi nelayan dalam kerangka aturan",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
+    "kunci": "E",
     "pembahasan": "Kalimat kedua diawali konjungsi \"Akibatnya\" yang menandai hubungan kausalitas (sebab-akibat) dari kerusakan ekosistem laut menuju penurunan ekonomi nelayan."
   },
   {

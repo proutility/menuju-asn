@@ -5,164 +5,164 @@ window.DATA_TIU_GRATIS = [
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Seorang petugas mencatat pola waktu pemrosesan modul pelatihan di tiga loket berbeda:\n• Loket 1: memproses 5 modul pelatihan membutuhkan 20 menit.\n• Loket 2: memproses 14 modul pelatihan membutuhkan 47 menit.\n• Loket 3: memproses 19 modul pelatihan membutuhkan 62 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 26 modul pelatihan?",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan modul pelatihan di tiga loket berbeda:\n• Loket 1: memproses 9 modul pelatihan membutuhkan 26 menit.\n• Loket 2: memproses 11 modul pelatihan membutuhkan 30 menit.\n• Loket 3: memproses 22 modul pelatihan membutuhkan 52 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 28 modul pelatihan?",
     "opsi": [
       {
         "label": "A",
-        "teks": "88 menit",
+        "teks": "66 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "80 menit",
+        "teks": "72 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "86 menit",
+        "teks": "56 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "78 menit",
+        "teks": "62 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "83 menit",
+        "teks": "64 menit",
         "benar": true,
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah modul pelatihan antara Loket 1→2 adalah (47 − 20) ÷ (14 − 5) = 3 menit per modul pelatihan.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 20 − (3 × 5) = +5 menit persiapan. Jadi aturan umum: (3 × jumlah) + 5.\nUji & Prediksi:: Loket 3: (3 × 19) + 5 = 62 menit (cocok). Untuk 26: (3 × 26) + 5 = 83 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi E (83 menit)."
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah modul pelatihan antara Loket 1→2 adalah (30 − 26) ÷ (11 − 9) = 2 menit per modul pelatihan.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 26 − (2 × 9) = +8 menit persiapan. Jadi aturan umum: (2 × jumlah) + 8.\nUji & Prediksi:: Loket 3: (2 × 22) + 8 = 52 menit (cocok). Untuk 28: (2 × 28) + 8 = 64 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi E (64 menit)."
   },
   {
     "id": "tiu_gratis_002",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"LOBU\" dikodekan menjadi \"OREX\"\n• \"FICE\" dikodekan menjadi \"ILFH\"\n• \"DATE\" dikodekan menjadi \"GDWH\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"LEBU\" adalah...",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"CUKA\" dikodekan menjadi \"GYOE\"\n• \"HAKA\" dikodekan menjadi \"LEOE\"\n• \"BAPA\" dikodekan menjadi \"FETE\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"JOLO\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "PIFY",
+        "teks": "MROR",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "NGDW",
+        "teks": "NTQT",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "OIFY",
+        "teks": "SPSN",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "XEHO",
-        "benar": false,
-        "poin": 0
+        "teks": "NSPS",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "OHEX",
-        "benar": true,
-        "poin": 5
+        "teks": "OTQT",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (L→O, F→I, D→G).\nTarik Pola Induktif:: Setiap huruf digeser maju +3 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"LEBU\" digeser +3 menjadi \"OHEX\".\nKesimpulan:: Jawaban yang tepat adalah opsi E (OHEX)."
+    "kunci": "D",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (C→G, H→L, B→F).\nTarik Pola Induktif:: Setiap huruf digeser maju +4 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"JOLO\" digeser +4 menjadi \"NSPS\".\nKesimpulan:: Jawaban yang tepat adalah opsi D (NSPS)."
   },
   {
     "id": "tiu_gratis_003",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan layanan perizinan berbasis aplikasi daring, waktu tunggu rata-rata warga di Kabupaten Klaten tercatat menurun 32%.\n(2) Di Kota Bengkulu, kebijakan layanan perizinan berbasis aplikasi daring membuat waktu tunggu rata-rata warga menurun 38%.\n(3) Pemantauan di Kota Banjarmasin juga mencatat waktu tunggu rata-rata warga menurun 43% pasca pelaksanaan layanan perizinan berbasis aplikasi daring.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan layanan perizinan berbasis aplikasi daring, waktu tunggu rata-rata warga di Kabupaten Klaten tercatat menurun 29%.\n(2) Di Kota Bengkulu, kebijakan layanan perizinan berbasis aplikasi daring membuat waktu tunggu rata-rata warga menurun 39%.\n(3) Pemantauan di Kota Banjarmasin juga mencatat waktu tunggu rata-rata warga menurun 42% pasca pelaksanaan layanan perizinan berbasis aplikasi daring.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian waktu tunggu rata-rata warga.",
+        "teks": "Data pengamatan membuktikan pelayanan publik berbasis digital meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Klaten secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "teks": "Kebijakan serupa di Kabupaten Klaten otomatis menjamin capaian persis seperti di Kota Bengkulu.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Penerapan pelayanan publik berbasis digital cenderung efektif untuk memangkas waktu antrean masyarakat secara nyata di wilayah pengamatan.",
+        "teks": "Penerapan pelayanan publik berbasis digital berpotensi mendukung memangkas waktu antrean masyarakat secara nyata secara bertahap.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Jika tidak menerapkan layanan perizinan berbasis aplikasi daring, waktu tunggu rata-rata warga di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "teks": "Penerapan pelayanan publik berbasis digital berlaku seragam bagi memangkas waktu antrean masyarakat secara nyata di seluruh wilayah.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kota Bengkulu.",
+        "teks": "Tanpa layanan perizinan berbasis aplikasi daring, capaian waktu tunggu rata-rata warga di seluruh daerah pasti merosot tajam.",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Klaten, Kota Bengkulu, Kota Banjarmasin) sama-sama menunjukkan dampak positif setelah menerapkan layanan perizinan berbasis aplikasi daring.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi C."
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kabupaten Klaten, Kota Bengkulu, Kota Banjarmasin) menunjukkan perbaikan waktu tunggu rata-rata warga sejalan dengan pelaksanaan layanan perizinan berbasis aplikasi daring.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi C."
   },
   {
     "id": "tiu_gratis_004",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program pendampingan kemasan dan pemasaran digital UMKM, omzet bulanan perajin lokal di Kota Ternate tercatat meningkat 25%.\n(2) Di Kabupaten Sukabumi, kebijakan program pendampingan kemasan dan pemasaran digital UMKM membuat omzet bulanan perajin lokal meningkat 40%.\n(3) Pemantauan di Kabupaten Purworejo juga mencatat omzet bulanan perajin lokal meningkat 36% pasca pelaksanaan program pendampingan kemasan dan pemasaran digital UMKM.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program pendampingan kemasan dan pemasaran digital UMKM, omzet bulanan perajin lokal di Kota Ternate tercatat meningkat 39%.\n(2) Di Kabupaten Sukabumi, kebijakan program pendampingan kemasan dan pemasaran digital UMKM membuat omzet bulanan perajin lokal meningkat 39%.\n(3) Pemantauan di Kabupaten Purworejo juga mencatat omzet bulanan perajin lokal meningkat 32% pasca pelaksanaan program pendampingan kemasan dan pemasaran digital UMKM.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Jika tidak menerapkan program pendampingan kemasan dan pemasaran digital UMKM, omzet bulanan perajin lokal di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "teks": "Kebijakan serupa di Kota Ternate otomatis menjamin capaian persis seperti di Kabupaten Sukabumi.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Ternate secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "teks": "Tanpa program pendampingan kemasan dan pemasaran digital UMKM, capaian omzet bulanan perajin lokal di seluruh daerah pasti merosot tajam.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Hanya Kota Ternate, Kabupaten Sukabumi, dan Kabupaten Purworejo yang mampu menjalankan pendampingan terpadu usaha mikro secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "teks": "Data pengamatan membuktikan pendampingan terpadu usaha mikro meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Berdasarkan fakta pengamatan, pendampingan terpadu usaha mikro berpotensi membantu mendorong kenaikan pendapatan pelaku usaha lokal secara bertahap.",
+        "teks": "Berdasarkan data lapangan, pendampingan terpadu usaha mikro cenderung efektif bagi upaya mendorong kenaikan pendapatan pelaku usaha lokal di lokasi teramati.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian omzet bulanan perajin lokal.",
+        "teks": "Penerapan pendampingan terpadu usaha mikro berlaku seragam bagi mendorong kenaikan pendapatan pelaku usaha lokal di seluruh wilayah.",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "D",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Ternate, Kabupaten Sukabumi, Kabupaten Purworejo) sama-sama menunjukkan dampak positif setelah menerapkan program pendampingan kemasan dan pemasaran digital UMKM.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi D."
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kota Ternate, Kabupaten Sukabumi, Kabupaten Purworejo) menunjukkan perbaikan omzet bulanan perajin lokal sejalan dengan pelaksanaan program pendampingan kemasan dan pemasaran digital UMKM.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi D."
   },
   {
     "kategori": "TIU",
@@ -186,7 +186,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Sebagian pelamar di ruang tunggu bukan peserta seleksi CPNS.",
+        "teks": "Maka menurut kaidah premis sah, sebagian pelamar di ruang tunggu bukan peserta seleksi CPNS.",
         "benar": true
       },
       {
@@ -207,7 +207,7 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Rapat pimpinan selesai tepat pukul 15.00.",
+        "teks": "Rapat pimpinan selesai tepat pukul 15.00 menurut kaidah logika.",
         "benar": false
       },
       {
@@ -217,7 +217,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Rapat pimpinan dibatalkan oleh sekretariat.",
+        "teks": "Rapat pimpinan dibatalkan oleh sekretariat menurut kaidah logika.",
         "benar": false
       },
       {
@@ -387,32 +387,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Harga sepeda lipat di toko olahraga lokal mengalami kenaikan selama dua bulan terakhir.",
-        "benar": false
+        "teks": "Survei kota lain mencatat tingkat kepemilikan sepeda lipat naik 20% akibat tren olahraga akhir pekan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Survei menunjukkan 62% pekerja jarak dekat bersedia beralih bersepeda bila tersedia jalur terproteksi yang aman.",
-        "benar": true
+        "teks": "Sebagian ruas jalan protokol telah memiliki trotoar selebar tiga meter khusus bagi pejalan kaki.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sebagian besar jalan protokol di kota tersebut memiliki trotoar lebar untuk pejalan kaki.",
-        "benar": false
+        "teks": "Anggaran markah jalan tahun ini difokuskan pada pengecatan ulang zona penyeberangan depan sekolah.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Jumlah kendaraan roda dua di kota tetangga meningkat lebih cepat daripada kota tersebut.",
-        "benar": false
+        "teks": "Survei pekerja jarak dekat menunjukkan 62% bersedia bersepeda jika tersedia jalur terproteksi.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Pembangunan jalur sepeda membutuhkan pengecatan marka jalan baru di beberapa persimpangan.",
-        "benar": false
+        "teks": "Pembangunan jalur terproteksi justru memaksa mobil pribadi memakai satu lajur tersisa hingga macet.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Data survei bahwa 62% pekerja jarak dekat bersedia beralih bersepeda jika ada jalur aman langsung mendukung tujuan kebijakan mengurangi kendaraan pribadi/kemacetan.",
+    "kunci": "D",
+    "pembahasan": "Pernyataan benar mengonfirmasi preferensi pengguna komuter bahwa faktor pengaman jalur benar-benar memicu peralihan dari kendaraan pribadi. Opsi lain membahas melemahnya kemacetan akibat penyempitan lajur, trotoar, tren olahraga rekreasi, atau aspek anggaran teknis. Jawaban yang tepat adalah opsi D.",
     "id": "tiu_gratis_011",
     "mode": "baru"
   },
@@ -423,32 +428,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Perpustakaan sekolah menambah 200 judul buku fiksi populer pada awal semester.",
-        "benar": false
+        "teks": "Perpustakaan sekolah menambah dua ratus koleksi buku fiksi remaja dan biografi.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sekolah lain di kabupaten yang sama berencana meniru program membaca 15 menit.",
-        "benar": false
+        "teks": "Sekolah lain di kabupaten yang sama berencana meniru jadwal literasi pagi mulai semester depan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sebagian besar siswa menyukai kegiatan membaca cerita rakyat pada pagi hari.",
-        "benar": false
+        "teks": "Survei akhir semester mencatat siswa yang rutin membaca 15 menit lebih cepat memahami teks berita.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Guru Bahasa Indonesia rutin mencatat daftar buku yang dibaca oleh setiap siswa.",
-        "benar": false
+        "teks": "Guru Bahasa Indonesia mewajibkan siswa menulis ringkasan satu paragraf setiap usai sesi membaca.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Pada semester yang sama, sekolah juga mengganti standar soal ujian menjadi jauh lebih mudah dan menambah jam bimbingan intensif.",
-        "benar": true
+        "teks": "Pada semester sama, sekolah menurunkan standar soal ujian dan menambah bimbingan intensif.",
+        "benar": true,
+        "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Adanya faktor perancu kuat (soal ujian lebih mudah dan tambahan jam bimbingan intensif di semester yang sama) melemahkan klaim kausalitas tunggal program membaca 15 menit.",
+    "pembahasan": "Kesimpulan melemah drastis bila ada variabel perancu (confounding factor) di waktu bersamaan—yakni penurunan kesulitan ujian dan tambahan bimbel—yang bisa menjelaskan kenaikan nilai 12 poin tanpa program membaca. Jawaban yang tepat adalah opsi E.",
     "id": "tiu_gratis_012",
     "mode": "baru"
   },
@@ -531,27 +541,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": false
       },
       {
         "label": "C",
-        "teks": "P = 2Q",
+        "teks": "Nilai P setara dengan dua kali Q (P = 2Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": true
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],
@@ -567,27 +577,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": true
       },
       {
         "label": "C",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P = Q + 2",
+        "teks": "Nilai P berselisih dua lebih dari Q (P = Q+2)",
         "benar": false
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],
@@ -1300,164 +1310,164 @@ window.DATA_TIU_GRATIS = [
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Seorang petugas mencatat pola waktu pemrosesan arsip digital di tiga loket berbeda:\n• Loket 1: memproses 9 arsip digital membutuhkan 27 menit.\n• Loket 2: memproses 14 arsip digital membutuhkan 37 menit.\n• Loket 3: memproses 18 arsip digital membutuhkan 45 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 24 arsip digital?",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan arsip digital di tiga loket berbeda:\n• Loket 1: memproses 3 arsip digital membutuhkan 20 menit.\n• Loket 2: memproses 10 arsip digital membutuhkan 34 menit.\n• Loket 3: memproses 20 arsip digital membutuhkan 54 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 26 arsip digital?",
     "opsi": [
       {
         "label": "A",
-        "teks": "55 menit",
+        "teks": "68 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "48 menit",
+        "teks": "80 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "57 menit",
+        "teks": "66 menit",
         "benar": true,
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "59 menit",
+        "teks": "52 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "66 menit",
+        "teks": "64 menit",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah arsip digital antara Loket 1→2 adalah (37 − 27) ÷ (14 − 9) = 2 menit per arsip digital.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 27 − (2 × 9) = +9 menit persiapan. Jadi aturan umum: (2 × jumlah) + 9.\nUji & Prediksi:: Loket 3: (2 × 18) + 9 = 45 menit (cocok). Untuk 24: (2 × 24) + 9 = 57 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi C (57 menit)."
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah arsip digital antara Loket 1→2 adalah (34 − 20) ÷ (10 − 3) = 2 menit per arsip digital.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 20 − (2 × 3) = +14 menit persiapan. Jadi aturan umum: (2 × jumlah) + 14.\nUji & Prediksi:: Loket 3: (2 × 20) + 14 = 54 menit (cocok). Untuk 26: (2 × 26) + 14 = 66 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi C (66 menit)."
   },
   {
     "id": "tiu_gratis_037",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"FUBI\" dikodekan menjadi \"GVCJ\"\n• \"KAHO\" dikodekan menjadi \"LBIP\"\n• \"SEJU\" dikodekan menjadi \"TFKV\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"HUBA\" adalah...",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"NEDA\" dikodekan menjadi \"PGFC\"\n• \"MISA\" dikodekan menjadi \"OKUC\"\n• \"KULO\" dikodekan menjadi \"MWNQ\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"LOBA\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "JWDC",
+        "teks": "MPCB",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "IVCB",
-        "benar": true,
-        "poin": 5
+        "teks": "NRED",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "PCJI",
+        "teks": "CDQN",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "BCVI",
+        "teks": "ORED",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "IWDC",
-        "benar": false,
-        "poin": 0
+        "teks": "NQDC",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (F→G, K→L, S→T).\nTarik Pola Induktif:: Setiap huruf digeser maju +1 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"HUBA\" digeser +1 menjadi \"IVCB\".\nKesimpulan:: Jawaban yang tepat adalah opsi B (IVCB)."
+    "kunci": "E",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (N→P, M→O, K→M).\nTarik Pola Induktif:: Setiap huruf digeser maju +2 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"LOBA\" digeser +2 menjadi \"NQDC\".\nKesimpulan:: Jawaban yang tepat adalah opsi E (NQDC)."
   },
   {
     "id": "tiu_gratis_038",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi, tinggi genangan pasang rob di permukiman di Kabupaten Pacitan tercatat berkurang 19%.\n(2) Di Kota Cirebon, kebijakan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi membuat tinggi genangan pasang rob di permukiman berkurang 41%.\n(3) Pemantauan di Kota Makassar juga mencatat tinggi genangan pasang rob di permukiman berkurang 29% pasca pelaksanaan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi, tinggi genangan pasang rob di permukiman di Kabupaten Pacitan tercatat berkurang 33%.\n(2) Di Kota Cirebon, kebijakan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi membuat tinggi genangan pasang rob di permukiman berkurang 25%.\n(3) Pemantauan di Kota Makassar juga mencatat tinggi genangan pasang rob di permukiman berkurang 41% pasca pelaksanaan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Penerapan rehabilitasi ekosistem pesisir alami cenderung efektif untuk membantu meredam dampak genangan rob di wilayah pantai di wilayah pengamatan.",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Jika tidak menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi, tinggi genangan pasang rob di permukiman di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "teks": "Penerapan rehabilitasi ekosistem pesisir alami berlaku seragam bagi membantu meredam dampak genangan rob di wilayah pantai di seluruh wilayah.",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "B",
+        "teks": "Penerapan rehabilitasi ekosistem pesisir alami berpotensi mendukung membantu meredam dampak genangan rob di wilayah pantai secara bertahap.",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kota Cirebon.",
+        "teks": "Hanya Kabupaten Pacitan, Kota Cirebon, dan Kota Makassar yang memenuhi syarat bagi rehabilitasi ekosistem pesisir alami tahun ini.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Pacitan secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "teks": "Kebijakan serupa di Kabupaten Pacitan otomatis menjamin capaian persis seperti di Kota Cirebon.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Hanya Kabupaten Pacitan, Kota Cirebon, dan Kota Makassar yang mampu menjalankan rehabilitasi ekosistem pesisir alami secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "teks": "Data pengamatan membuktikan rehabilitasi ekosistem pesisir alami meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Pacitan, Kota Cirebon, Kota Makassar) sama-sama menunjukkan dampak positif setelah menerapkan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
+    "kunci": "B",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kabupaten Pacitan, Kota Cirebon, Kota Makassar) menunjukkan perbaikan tinggi genangan pasang rob di permukiman sejalan dengan pelaksanaan penanaman vegetasi mangrove di sepanjang pesisir rawan abrasi.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi B."
   },
   {
     "id": "tiu_gratis_039",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan pelatihan pembukuan digital untuk koperasi tani desa, ketepatan laporan keuangan tahunan koperasi di Kota Banjarmasin tercatat meningkat 34%.\n(2) Di Kabupaten Kebumen, kebijakan pelatihan pembukuan digital untuk koperasi tani desa membuat ketepatan laporan keuangan tahunan koperasi meningkat 38%.\n(3) Pemantauan di Kabupaten Nganjuk juga mencatat ketepatan laporan keuangan tahunan koperasi meningkat 30% pasca pelaksanaan pelatihan pembukuan digital untuk koperasi tani desa.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan pelatihan pembukuan digital untuk koperasi tani desa, ketepatan laporan keuangan tahunan koperasi di Kota Banjarmasin tercatat meningkat 38%.\n(2) Di Kabupaten Kebumen, kebijakan pelatihan pembukuan digital untuk koperasi tani desa membuat ketepatan laporan keuangan tahunan koperasi meningkat 40%.\n(3) Pemantauan di Kabupaten Nganjuk juga mencatat ketepatan laporan keuangan tahunan koperasi meningkat 28% pasca pelaksanaan pelatihan pembukuan digital untuk koperasi tani desa.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Hanya Kota Banjarmasin, Kabupaten Kebumen, dan Kabupaten Nganjuk yang mampu menjalankan penguatan tata kelola akuntansi koperasi secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "teks": "Data pengamatan membuktikan penguatan tata kelola akuntansi koperasi meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Banjarmasin secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "teks": "Tanpa pelatihan pembukuan digital untuk koperasi tani desa, capaian ketepatan laporan keuangan tahunan koperasi di seluruh daerah pasti merosot tajam di semua wilayah pengamatan saat ini.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Jika tidak menerapkan pelatihan pembukuan digital untuk koperasi tani desa, ketepatan laporan keuangan tahunan koperasi di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "teks": "Kebijakan serupa di Kota Banjarmasin otomatis menjamin capaian persis seperti di Kabupaten Kebumen.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kabupaten Kebumen.",
-        "benar": false,
-        "poin": 0
+        "teks": "Berdasarkan data lapangan, penguatan tata kelola akuntansi koperasi cenderung efektif bagi upaya memperbaiki akuntabilitas pelaporan keuangan desa di lokasi teramati.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Berdasarkan fakta pengamatan, penguatan tata kelola akuntansi koperasi berpotensi membantu memperbaiki akuntabilitas pelaporan keuangan desa secara bertahap.",
-        "benar": true,
-        "poin": 5
+        "teks": "Penerapan penguatan tata kelola akuntansi koperasi berlaku seragam bagi memperbaiki akuntabilitas pelaporan keuangan desa di seluruh wilayah.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Banjarmasin, Kabupaten Kebumen, Kabupaten Nganjuk) sama-sama menunjukkan dampak positif setelah menerapkan pelatihan pembukuan digital untuk koperasi tani desa.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi E."
+    "kunci": "D",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kota Banjarmasin, Kabupaten Kebumen, Kabupaten Nganjuk) menunjukkan perbaikan ketepatan laporan keuangan tahunan koperasi sejalan dengan pelaksanaan pelatihan pembukuan digital untuk koperasi tani desa.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi D."
   },
   {
     "kategori": "TIU",
@@ -1481,7 +1491,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Sebagian pegawai di bagian pengadaan belum tentu menolak gratifikasi.",
+        "teks": "Maka menurut kaidah premis sah, sebagian pegawai di bagian pengadaan belum tentu menolak gratifikasi.",
         "benar": true
       },
       {
@@ -1502,7 +1512,7 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Jaksa menunda pelimpahan berkas perkara.",
+        "teks": "Jaksa menunda pelimpahan berkas perkara menurut kaidah logika.",
         "benar": false
       },
       {
@@ -1512,17 +1522,17 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Berkas perkara dikembalikan kepada penyidik.",
+        "teks": "Berkas perkara dikembalikan kepada penyidik menurut kaidah logika.",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "Pengadilan menolak menerima berkas perkara tersebut.",
+        "teks": "Pengadilan menolak menerima berkas perkara tersebut menurut kaidah logika.",
         "benar": false
       },
       {
         "label": "E",
-        "teks": "Penyidik mencari saksi ahli pengganti.",
+        "teks": "Penyidik mencari saksi ahli pengganti menurut kaidah logika.",
         "benar": false
       }
     ],
@@ -1682,32 +1692,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Warna tampilan antarmuka aplikasi pendaftaran puskesmas menggunakan warna hijau dan biru muda.",
-        "benar": false
+        "teks": "Jumlah dokter jaga tetap sama selama 3 bulan itu sementara jumlah pasien harian justru naik 15%.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Jumlah dokter umum yang bertugas di puskesmas selama 3 bulan tersebut tetap sama dan jumlah pasien harian justru meningkat 15%.",
-        "benar": true
+        "teks": "Aplikasi pendaftaran daring tersebut terhubung otomatis dengan sistem BPJS dan antarmuka responsif.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Puskesmas menyediakan dua buah televisi baru di ruang tunggu pasien rawat jalan.",
-        "benar": false
+        "teks": "Waktu tunggu rata-rata turun paling tajam hanya pada jam praktik siang ketika kunjungan pasien sepi.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sebagian pasien memilih datang ke puskesmas menggunakan angkutan umum daerah.",
-        "benar": false
+        "teks": "Pemasangan mesin panggil antrean layar sentuh membuat pasien lansia membutuhkan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Dinas kesehatan berencana memperpanjang masa kontrak server aplikasi hingga akhir tahun.",
-        "benar": false
+        "teks": "Dinas kesehatan menambah kontrak pemeliharaan server dan pelatihan operator untuk enam bulan ke depan.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Waktu tunggu turun drastis meskipun jumlah dokter tetap dan jumlah pasien justru naik 15% menyingkirkan faktor penurunan pasien sebagai penyebab, sehingga memperkuat efektivitas aplikasi.",
+    "kunci": "A",
+    "pembahasan": "Klaim efektivitas aplikasi makin kuat jika variabel saingan disingkirkan: bukan karena jumlah dokter bertambah atau pasien menyusut, melainkan beban naik 15% dengan dokter tetap tetapi antrean justru terpangkas. Jawaban yang tepat adalah opsi A.",
     "id": "tiu_gratis_046",
     "mode": "baru"
   },
@@ -1718,32 +1733,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Aplikasi rapat daring kini dilengkapi fitur rekaman otomatis dan transkrip teks.",
-        "benar": false
+        "teks": "Sebagian karyawan memakai fitur transkrip otomatis rapat untuk menyusun notula kerja secara cepat.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Rapat tatap muka sebelumnya sering menyediakan konsumsi ringan bagi peserta.",
-        "benar": false
+        "teks": "Rapat daring memudahkan staf lintas cabang bergabung tanpa memakan waktu tempuh transportasi.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Biaya langganan paket internet kantor mengalami penyesuaian tarif tahunan.",
-        "benar": false
+        "teks": "Riset internal menunjukkan frekuensi rapat daring naik 3x lipat hingga total jam rapat bertambah.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Sebagian karyawan menggunakan latar belakang virtual saat menyalakan kamera rapat.",
-        "benar": false
+        "teks": "Biaya langganan platform konferensi video jauh lebih murah daripada anggaran sewa ruang pertemuan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Riset internal menunjukkan frekuensi rapat daring melonjak tiga kali lipat sehingga total durasi rapat mingguan karyawan justru bertambah.",
-        "benar": true
+        "teks": "Hanya tim proyek teknis yang mencatat pengurangan durasi diskusi per sesi rapat sebesar 25 menit.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Jika frekuensi rapat daring melonjak 3× lipat hingga total durasi rapat mingguan bertambah, maka klaim bahwa rapat daring selalu menghemat waktu kerja menjadi lemah.",
+    "kunci": "C",
+    "pembahasan": "Klaim \"menghemat 40% waktu kerja karyawan\" lemah jika rapat per sesi memangkas waktu tetapi jumlah rapat justru melonjak tiga kali lipat sehingga total waktu terpakai makin besar. Jawaban yang tepat adalah opsi C.",
     "id": "tiu_gratis_047",
     "mode": "baru"
   },
@@ -1826,27 +1846,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P = 2Q",
+        "teks": "Nilai P setara dengan dua kali Q (P = 2Q)",
         "benar": false
       },
       {
         "label": "C",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": true
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],
@@ -1862,27 +1882,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": true
       },
       {
         "label": "C",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P + Q = 2",
+        "teks": "Jumlah nilai P dan Q sama dengan dua (P+Q = 2)",
         "benar": false
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],
@@ -2595,164 +2615,164 @@ window.DATA_TIU_GRATIS = [
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Seorang petugas mencatat pola waktu pemrosesan berkas di tiga loket berbeda:\n• Loket 1: memproses 8 berkas membutuhkan 45 menit.\n• Loket 2: memproses 13 berkas membutuhkan 70 menit.\n• Loket 3: memproses 21 berkas membutuhkan 110 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 26 berkas?",
+    "soal": "Seorang petugas mencatat pola waktu pemrosesan berkas di tiga loket berbeda:\n• Loket 1: memproses 4 berkas membutuhkan 17 menit.\n• Loket 2: memproses 12 berkas membutuhkan 33 menit.\n• Loket 3: memproses 17 berkas membutuhkan 43 menit.\nDengan menyimpulkan aturan induktif dari ketiga pengamatan tersebut, berapa menit waktu untuk memproses 28 berkas?",
     "opsi": [
       {
         "label": "A",
-        "teks": "130 menit",
-        "benar": false,
-        "poin": 0
+        "teks": "65 menit",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "156 menit",
+        "teks": "74 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "135 menit",
-        "benar": true,
-        "poin": 5
+        "teks": "67 menit",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "138 menit",
+        "teks": "56 menit",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "140 menit",
+        "teks": "63 menit",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah berkas antara Loket 1→2 adalah (70 − 45) ÷ (13 − 8) = 5 menit per berkas.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 45 − (5 × 8) = +5 menit persiapan. Jadi aturan umum: (5 × jumlah) + 5.\nUji & Prediksi:: Loket 3: (5 × 21) + 5 = 110 menit (cocok). Untuk 26: (5 × 26) + 5 = 135 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi C (135 menit)."
+    "kunci": "A",
+    "pembahasan": "Amati Data Khusus:: Selisih perubahan waktu terhadap jumlah berkas antara Loket 1→2 adalah (33 − 17) ÷ (12 − 4) = 2 menit per berkas.\nTemukan Aturan Induktif:: Cek sisa tetap pada Loket 1: 17 − (2 × 4) = +9 menit persiapan. Jadi aturan umum: (2 × jumlah) + 9.\nUji & Prediksi:: Loket 3: (2 × 17) + 9 = 43 menit (cocok). Untuk 28: (2 × 28) + 9 = 65 menit.\nKesimpulan:: Jawaban yang tepat adalah opsi A (65 menit)."
   },
   {
     "id": "tiu_gratis_072",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"FEJA\" dikodekan menjadi \"MLQH\"\n• \"TUDU\" dikodekan menjadi \"ABKB\"\n• \"CUKA\" dikodekan menjadi \"JBRH\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"HAKA\" adalah...",
+    "soal": "Dalam sistem pelabelan sandi arsip digital, ditemukan tiga pasangan data berikut:\n• \"GINE\" dikodekan menjadi \"IKPG\"\n• \"POKU\" dikodekan menjadi \"RQMW\"\n• \"LANO\" dikodekan menjadi \"NCPQ\"\nBerdasarkan pola induktif dari ketiga contoh tersebut, kode untuk label \"FODO\" adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "PISI",
+        "teks": "GPEP",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "OISI",
+        "teks": "HRGR",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "NGQG",
+        "teks": "IRGR",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "HRHO",
-        "benar": false,
-        "poin": 0
+        "teks": "HQFQ",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "OHRH",
-        "benar": true,
-        "poin": 5
+        "teks": "QFQH",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (F→M, T→A, C→J).\nTarik Pola Induktif:: Setiap huruf digeser maju +7 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"HAKA\" digeser +7 menjadi \"OHRH\".\nKesimpulan:: Jawaban yang tepat adalah opsi E (OHRH)."
+    "kunci": "D",
+    "pembahasan": "Amati Contoh Khusus:: Bandingkan huruf pertama tiap label dengan kodenya (G→I, P→R, L→N).\nTarik Pola Induktif:: Setiap huruf digeser maju +2 posisi dalam urutan abjad A–Z.\nTerapkan ke Kasus Baru:: \"FODO\" digeser +2 menjadi \"HQFQ\".\nKesimpulan:: Jawaban yang tepat adalah opsi D (HQFQ)."
   },
   {
     "id": "tiu_gratis_073",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program irigasi tetes hemat air di lahan hortikultura kering, hasil panen petani pada musim kemarau di Kabupaten Tuban tercatat meningkat 24%.\n(2) Di Kota Palembang, kebijakan program irigasi tetes hemat air di lahan hortikultura kering membuat hasil panen petani pada musim kemarau meningkat 39%.\n(3) Pemantauan di Kabupaten Garut juga mencatat hasil panen petani pada musim kemarau meningkat 37% pasca pelaksanaan program irigasi tetes hemat air di lahan hortikultura kering.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan program irigasi tetes hemat air di lahan hortikultura kering, hasil panen petani pada musim kemarau di Kabupaten Tuban tercatat meningkat 32%.\n(2) Di Kota Palembang, kebijakan program irigasi tetes hemat air di lahan hortikultura kering membuat hasil panen petani pada musim kemarau meningkat 28%.\n(3) Pemantauan di Kabupaten Garut juga mencatat hasil panen petani pada musim kemarau meningkat 30% pasca pelaksanaan program irigasi tetes hemat air di lahan hortikultura kering.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Penerapan teknologi pengairan presisi pertanian cenderung efektif untuk membantu menjaga produktivitas panen saat pasokan air terbatas di wilayah pengamatan.",
-        "benar": true,
-        "poin": 5
+        "teks": "Tanpa program irigasi tetes hemat air di lahan hortikultura kering, capaian hasil panen petani pada musim kemarau di seluruh daerah pasti merosot tajam.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Hanya Kabupaten Tuban, Kota Palembang, dan Kabupaten Garut yang mampu menjalankan teknologi pengairan presisi pertanian secara konsisten sepanjang periode tahun anggaran berjalan.",
+        "teks": "Kebijakan serupa di Kabupaten Tuban otomatis menjamin capaian persis seperti di Kota Palembang.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kabupaten Tuban secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
+        "teks": "Keberhasilan hasil panen petani pada musim kemarau tersebut lebih ditentukan faktor lokasi daripada program irigasi tetes hemat air di lahan hortikultura kering.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Jika tidak menerapkan program irigasi tetes hemat air di lahan hortikultura kering, hasil panen petani pada musim kemarau di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
-        "benar": false,
-        "poin": 0
+        "teks": "Penerapan teknologi pengairan presisi pertanian berpotensi mendukung membantu menjaga produktivitas panen saat pasokan air terbatas secara bertahap.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian hasil panen petani pada musim kemarau.",
+        "teks": "Data pengamatan membuktikan teknologi pengairan presisi pertanian meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kabupaten Tuban, Kota Palembang, Kabupaten Garut) sama-sama menunjukkan dampak positif setelah menerapkan program irigasi tetes hemat air di lahan hortikultura kering.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
+    "kunci": "D",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kabupaten Tuban, Kota Palembang, Kabupaten Garut) menunjukkan perbaikan hasil panen petani pada musim kemarau sejalan dengan pelaksanaan program irigasi tetes hemat air di lahan hortikultura kering.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi D."
   },
   {
     "id": "tiu_gratis_074",
     "kategori": "TIU",
     "subKategori": "Verbal - Penalaran Induktif",
     "mode": "baru",
-    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN, insiden kebocoran akun portal kepegawaian di Kota Makassar tercatat menurun 34%.\n(2) Di Kabupaten Cilacap, kebijakan audit berkala keamanan kata sandi dan autentikasi ganda ASN membuat insiden kebocoran akun portal kepegawaian menurun 40%.\n(3) Pemantauan di Kabupaten Sleman juga mencatat insiden kebocoran akun portal kepegawaian menurun 43% pasca pelaksanaan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
+    "soal": "Cermati tiga fakta pengamatan berikut:\n(1) Setelah menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN, insiden kebocoran akun portal kepegawaian di Kota Makassar tercatat menurun 27%.\n(2) Di Kabupaten Cilacap, kebijakan audit berkala keamanan kata sandi dan autentikasi ganda ASN membuat insiden kebocoran akun portal kepegawaian menurun 44%.\n(3) Pemantauan di Kabupaten Sleman juga mencatat insiden kebocoran akun portal kepegawaian menurun 37% pasca pelaksanaan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nBerdasarkan penalaran induktif yang tepat dan tidak berlebihan, kesimpulan umum yang paling didukung ketiga fakta tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdasarkan fakta pengamatan, penguatan disiplin keamanan akses internal berpotensi membantu memperkecil risiko peretasan sistem layanan pemerintahan secara bertahap.",
-        "benar": true,
-        "poin": 5
+        "teks": "Penerapan penguatan disiplin keamanan akses internal berlaku seragam bagi memperkecil risiko peretasan sistem layanan pemerintahan di seluruh wilayah.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Jika tidak menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN, insiden kebocoran akun portal kepegawaian di seluruh daerah dipastikan memburuk lebih dari separuhnya.",
+        "teks": "Keberhasilan insiden kebocoran akun portal kepegawaian tersebut lebih ditentukan faktor lokasi daripada audit berkala keamanan kata sandi dan autentikasi ganda ASN di semua wilayah pengamatan saat ini.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Keberhasilan di ketiga lokasi tersebut membuktikan tidak ada faktor lain yang pernah memengaruhi capaian insiden kebocoran akun portal kepegawaian.",
+        "teks": "Data pengamatan membuktikan penguatan disiplin keamanan akses internal meniadakan seluruh pengaruh luar lainnya.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Setiap wilayah dengan karakteristik berbeda pasti memperoleh persentase hasil identik seperti di Kabupaten Cilacap.",
+        "teks": "Tanpa audit berkala keamanan kata sandi dan autentikasi ganda ASN, capaian insiden kebocoran akun portal kepegawaian di seluruh daerah pasti merosot tajam.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Seluruh pemerintah daerah wajib meniru langkah Kota Makassar secara persis tanpa penyesuaian kondisi wilayah masing-masing.",
-        "benar": false,
-        "poin": 0
+        "teks": "Berdasarkan data lapangan, penguatan disiplin keamanan akses internal cenderung efektif bagi upaya memperkecil risiko peretasan sistem layanan pemerintahan di lokasi teramati.",
+        "benar": true,
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Amati Fakta Khusus:: Ketiga kota (Kota Makassar, Kabupaten Cilacap, Kabupaten Sleman) sama-sama menunjukkan dampak positif setelah menerapkan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nPola Induktif:: Penalaran induktif menarik generalisasi proporsional (\"cenderung efektif...\") sesuai lingkup data tanpa klaim mutlak.\nEvaluasi Pengecoh:: Opsi yang memakai kata mutlak (\"seluruh\", \"dipastikan\", \"hanya\", \"tidak ada faktor lain\") merupakan cacat overgeneralisasi induktif.\nKesimpulan:: Jawaban paling akurat adalah opsi A."
+    "kunci": "E",
+    "pembahasan": "Amati Fakta Khusus:: Ketiga wilayah (Kota Makassar, Kabupaten Cilacap, Kabupaten Sleman) menunjukkan perbaikan insiden kebocoran akun portal kepegawaian sejalan dengan pelaksanaan audit berkala keamanan kata sandi dan autentikasi ganda ASN.\nPola Induktif:: Generalisasi induktif yang sah bersifat probabilistik dan proporsional terhadap bukti observasi, bukan klaim mutlak atau faktor tunggal.\nEvaluasi Pengecoh:: Pengecoh melakukan cacat overgeneralisasi (berlaku seragam/faktor tunggal), deterministik mutlak (otomatis menjamin/dipastikan), pembatasan sempit (hanya 3 daerah), atau membalik arah bukti lapangan.\nKesimpulan:: Jawaban paling akurat adalah opsi E."
   },
   {
     "kategori": "TIU",
@@ -2776,7 +2796,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Sebagian pejabat pengadilan memiliki integritas tinggi.",
+        "teks": "Maka menurut kaidah premis sah, sebagian pejabat pengadilan memiliki integritas tinggi.",
         "benar": true
       },
       {
@@ -2797,7 +2817,7 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Peserta ujian CAT terlambat datang ke lokasi.",
+        "teks": "Peserta ujian CAT terlambat datang ke lokasi menurut kaidah logika.",
         "benar": false
       },
       {
@@ -2812,12 +2832,12 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Panitia membatalkan ujian CAT secara permanen.",
+        "teks": "Panitia membatalkan ujian CAT secara permanen menurut kaidah logika.",
         "benar": false
       },
       {
         "label": "E",
-        "teks": "Sebagian komputer peserta mengalami kerusakan.",
+        "teks": "Sebagian komputer peserta mengalami kerusakan menurut kaidah logika.",
         "benar": false
       }
     ],
@@ -2853,7 +2873,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Kantor Imigrasi X wajib bebas dari pungutan liar.",
+        "teks": "Kantor Imigrasi X wajib bebas dari pungutan liar sesuai premis.",
         "benar": true
       }
     ],
@@ -2920,7 +2940,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Sebagian peserta diklat kepemimpinan absen lebih dari dua kali.",
+        "teks": "Sebagian peserta diklat kepemimpinan absen lebih dari dua kali menurut simpulan itu.",
         "benar": false
       },
       {
@@ -2977,32 +2997,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Beberapa minimarket mulai menjual tas belanja kain bermotif batik daerah di dekat meja kasir.",
-        "benar": false
+        "teks": "Pemerintah daerah berencana mengevaluasi perluasan larangan plastik ke pasar tradisional tahun depan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Data bank sampah daerah mencatat volume sampah kantong plastik sekali pakai turun 55% dalam enam bulan sejak kebijakan diterapkan.",
-        "benar": true
+        "teks": "Data bank sampah mencatat volume limbah kantong plastik rumah tangga turun 55% dalam enam bulan sesuai evaluasi bukti lapangan.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Jumlah gerai minimarket baru di jalan protokol bertambah dua unit pada awal tahun ini.",
-        "benar": false
+        "teks": "Mayoritas pembeli tetap berbelanja kebutuhan harian di minimarket pada akhir pekan seperti biasa.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Masyarakat tetap berbelanja kebutuhan harian di minimarket pada akhir pekan seperti biasa.",
-        "benar": false
+        "teks": "Sejumlah minimarket mulai menjual kantong plastik tebal berbayar Rp500 per lembar di meja kasir.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Harga bahan baku plastik industri di pasar internasional mengalami fluktuasi sepanjang tahun.",
-        "benar": false
+        "teks": "Gerai ritel besar telah menyediakan tas kain pakai ulang bermotif lokal dekat pintu keluar kasir.",
+        "benar": false,
+        "poin": 0
       }
     ],
     "kunci": "B",
-    "pembahasan": "Penurunan nyata volume sampah kantong plastik sebesar 55% setelah kebijakan berlaku langsung memperkuat bukti efektivitas kebijakan tersebut.",
+    "pembahasan": "Efektivitas kebijakan langsung terkonfirmasi oleh indikator hasil (outcome) penurunan nyata limbah kantong plastik di bank sampah daerah sebesar 55%, bukan sekadar penjualan kantong berbayar atau rencana evaluasi. Jawaban yang tepat adalah opsi B.",
     "id": "tiu_gratis_081",
     "mode": "baru"
   },
@@ -3013,32 +3038,37 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Instansi X memiliki kantor perwakilan di seluruh ibu kota provinsi di Indonesia.",
-        "benar": false
+        "teks": "Besaran tunjangan kinerja instansi X dipublikasikan terbuka dan lebih tinggi 35% dari instansi lain.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Informasi besaran tunjangan kinerja instansi X dapat diakses secara terbuka di situs resmi kementerian.",
-        "benar": false
+        "teks": "Instansi X memiliki unit kerja perwakilan di seluruh ibu kota provinsi yang diminati pelamar daerah.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "C",
-        "teks": "Proses pendaftaran seleksi CPNS pada instansi X dilakukan secara daring melalui portal SSCASN.",
-        "benar": false
+        "teks": "Mayoritas pelamar instansi X berasal dari lulusan perguruan tinggi terakreditasi unggul tahun ini.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sebagian pelamar pada instansi X berasal dari lulusan perguruan tinggi negeri dan swasta terakreditasi.",
-        "benar": false
+        "teks": "Instansi X membuka kuota terbanyak nasional dan menerima semua jurusan tanpa syarat pengalaman.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Instansi X membuka jumlah formasi terbanyak secara nasional dan menerima hampir seluruh jurusan pendidikan tanpa syarat pengalaman kerja.",
-        "benar": true
+        "teks": "Proses pendaftaran seleksi pada portal SSCASN instansi X dilengkapi panduan video interaktif resmi.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Adanya alasan kuat lain (jumlah formasi terbanyak nasional dan terbuka bagi hampir semua jurusan tanpa syarat pengalaman) melemahkan klaim bahwa pelamar ramai 'semata-mata' karena tunjangan kinerja.",
+    "kunci": "D",
+    "pembahasan": "Klaim sebab tunggal (\"semata-mata karena tunjangan kinerja\") dilemahkan oleh faktor alternatif dominan: jumlah formasi terbanyak serta persyaratan jurusan dan pengalaman yang terbuka luas. Jawaban yang tepat adalah opsi D.",
     "id": "tiu_gratis_082",
     "mode": "baru"
   },
@@ -3121,27 +3151,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": false
       },
       {
         "label": "C",
-        "teks": "P = 3Q",
+        "teks": "Nilai P setara dengan tiga kali Q (P = 3Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": true
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],
@@ -3157,27 +3187,27 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "P < Q",
+        "teks": "Kuantitas P lebih kecil daripada Q (P < Q)",
         "benar": false
       },
       {
         "label": "B",
-        "teks": "P > Q",
+        "teks": "Kuantitas P lebih besar daripada Q (P > Q)",
         "benar": true
       },
       {
         "label": "C",
-        "teks": "P = Q",
+        "teks": "Kuantitas P bernilai sama dengan Q (P = Q)",
         "benar": false
       },
       {
         "label": "D",
-        "teks": "P = 2Q",
+        "teks": "Nilai P setara dengan dua kali Q (P = 2Q)",
         "benar": false
       },
       {
         "label": "E",
-        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "teks": "Informasi belum cukup menentukan nilai P dan Q",
         "benar": false
       }
     ],

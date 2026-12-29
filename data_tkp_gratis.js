@@ -12,7 +12,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menolak berkasnya secara singkat dan memintanya datang lagi minggu depan setelah seluruh dokumen lengkap sempurna agar situasi tetap kondusif.",
+        "teks": "Menolak berkasnya secara singkat dan memintanya datang lagi minggu depan setelah seluruh dokumen lengkap sempurna",
         "poin": 2
       },
       {
@@ -62,7 +62,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengarahkan penelepon agar menanyakan langsung kepada pengacara tersangka karena kantor tidak melayani telepon pribadi sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mengarahkan penelepon agar menanyakan langsung kepada pengacara tersangka karena kantor tidak melayani telepon pribadi dalam kerangka tugas.",
         "poin": 3
       }
     ],
@@ -97,7 +97,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengalihkan pemohon yang berkasnya sudah siap ke pencatatan manual sementara agar sebagian proses tetap berjalan sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mengalihkan pemohon yang berkasnya sudah siap ke pencatatan manual sementara agar sebagian proses tetap berjalan pada unit layanan.",
         "poin": 4
       }
     ],
@@ -117,7 +117,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Melayani dengan sabar menggunakan komunikasi tertulis atau visual yang jelas serta memprioritaskan kenyamanannya.",
+        "teks": "Melayani dengan sabar menggunakan komunikasi tertulis atau visual yang jelas serta memprioritaskan kenyamanannya secara profesional.",
         "poin": 5
       },
       {
@@ -132,7 +132,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyerahkan formulir permohonan kosong terlebih dahulu agar ia mengisi sendiri data yang ingin diperbarui sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menyerahkan formulir permohonan kosong terlebih dahulu agar ia mengisi sendiri data yang ingin diperbarui",
         "poin": 4
       }
     ],
@@ -147,22 +147,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tetap memintanya mengantre di barisan reguler agar seluruh pengunjung merasa diperlakukan sama tanpa pengecualian.",
+        "teks": "Tetap memintanya mengantre di barisan reguler agar seluruh pengunjung merasa diperlakukan sama tanpa pengecualian sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Meminta pengunjung lain di barisan depan memberikan tempat duduk teduh sementara sambil menunggu nomor antrean biasa agar situasi tetap kondusif.",
+        "teks": "Meminta pengunjung lain di barisan depan memberikan tempat duduk teduh sementara sambil menunggu nomor antrean biasa dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Meloloskan barang bawaan dan izin masuknya tanpa pemeriksaan keamanan supaya bayinya tidak terlalu lama kepanasan.",
+        "teks": "Meloloskan barang bawaan dan izin masuknya tanpa pemeriksaan keamanan supaya bayinya tidak terlalu lama kepanasan pada unit layanan.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menyarankannya datang kembali di hari lain saat jam besuk lebih sepi agar tidak perlu mengantre bersama bayi.",
+        "teks": "Menyarankannya datang kembali di hari lain saat jam besuk lebih sepi agar tidak perlu mengantre bersama bayi secara profesional.",
         "poin": 3
       },
       {
@@ -222,12 +222,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Membalas dengan nada tegas agar keluarga pasien tahu bahwa semua aturan alur tersebut dibuat demi ketertiban umum.",
+        "teks": "Membalas dengan nada tegas agar keluarga pasien tahu bahwa semua aturan alur tersebut dibuat demi ketertiban umum pada unit layanan.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Membiarkannya marah di depan loket sambil terus memanggil nomor antrean berikutnya supaya pelayanan tidak terhenti sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mempertahankan ketenangan kerja di meja loket sambil terus memanggil nomor antrean berikutnya",
         "poin": 2
       },
       {
@@ -257,7 +257,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menjawab pertanyaannya sambil berkemas merapikan tas agar ia sadar bahwa waktu layanan pagi sudah hampir habis sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menjawab pertanyaannya sambil berkemas merapikan tas agar ia sadar bahwa waktu layanan pagi sudah hampir habis",
         "poin": 2
       },
       {
@@ -272,7 +272,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Memberinya brosur ringkas pendaftaran merek untuk dibaca selama jam istirahat lalu berjanji menemuinya setelahnya.",
+        "teks": "Memberinya brosur ringkas pendaftaran merek untuk dibaca selama jam istirahat lalu berjanji menemuinya setelahnya secara profesional.",
         "poin": 4
       }
     ],
@@ -287,7 +287,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memaksa petugas kejaksaan dan kepolisian mengubah seluruh sistem pencatatan mereka mengikuti format pengadilan agar situasi tetap kondusif.",
+        "teks": "Mengusulkan penyeragaman seluruh sistem pencatatan lintas instansi agar mengikuti format baku internal unit pengadilan",
         "poin": 2
       },
       {
@@ -337,7 +337,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Memasang pengumuman lowongan kerja umum di papan mading ruang tunggu kantor Bapas setiap awal bulan.",
+        "teks": "Memasang pengumuman lowongan kerja umum di papan mading ruang tunggu kantor Bapas setiap awal bulan secara profesional.",
         "poin": 3
       },
       {
@@ -357,7 +357,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memaksakan lokasi pilihan instansi Anda dengan alasan kejaksaan memegang kendali penegakan hukum di daerah tersebut.",
+        "teks": "Menegaskan usulan titik lokasi kajian instansi Anda dengan alasan kejaksaan memegang kendali penegakan hukum di daerah tersebut.",
         "poin": 1
       },
       {
@@ -372,7 +372,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Membiarkan setiap instansi turun ke lokasi pilihannya masing-masing pada hari yang sama tanpa koordinasi rute agar situasi tetap kondusif.",
+        "teks": "Membiarkan setiap instansi turun ke lokasi pilihannya masing-masing pada hari yang sama tanpa koordinasi rute",
         "poin": 3
       },
       {
@@ -397,7 +397,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menghapus instansi tersebut dari daftar undangan rapat berikutnya karena dianggap tidak berkomitmen pada tugas tim sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menghapus instansi tersebut dari daftar undangan rapat berikutnya karena dianggap tidak berkomitmen pada tugas tim",
         "poin": 1
       },
       {
@@ -407,7 +407,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Membiarkan saja ketidakhadirannya karena masih ada perwakilan instansi lain yang hadir dalam rapat koordinasi.",
+        "teks": "Menjalankan rapat sesuai agenda bersama anggota yang hadir karena masih ada perwakilan instansi lain yang hadir dalam rapat koordinasi.",
         "poin": 3
       },
       {
@@ -427,7 +427,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tetap memulai penggalian sesuai jadwal kontraktor agar target serapan anggaran triwulan tidak mengalami keterlambatan sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Tetap memulai penggalian sesuai jadwal kontraktor agar target serapan anggaran triwulan tidak mengalami keterlambatan sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
@@ -472,7 +472,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Mengunggah pernyataan klarifikasi sendiri di media sosial tanpa verifikasi data dari bidang teknis maupun unit pengaduan agar situasi tetap kondusif.",
+        "teks": "Mengunggah pernyataan klarifikasi sendiri di media sosial tanpa verifikasi data dari bidang teknis maupun unit pengaduan",
         "poin": 1
       },
       {
@@ -497,22 +497,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengembalikan mahasiswa magang ke kampus asalnya karena dianggap belum siap beradaptasi dengan ritme kerja kantor.",
+        "teks": "Mengembalikan mahasiswa magang ke kampus asalnya karena dianggap belum siap beradaptasi dengan ritme kerja kantor sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Meminta mahasiswa magang berinisiatif sendiri menanyakan pekerjaan kosong kepada pegawai di tiap ruang bagian.",
+        "teks": "Meminta mahasiswa magang berinisiatif sendiri menanyakan pekerjaan kosong kepada pegawai di tiap ruang bagian dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Membiarkan setiap bagian memberi tugas seadanya seperti menyusun arsip fotokopi agar mahasiswa tetap ada kegiatan.",
+        "teks": "Membiarkan setiap bagian memberi tugas seadanya seperti menyusun arsip fotokopi agar mahasiswa tetap ada kegiatan pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menyusun jadwal rotasi sepihak tanpa berkonsultasi dengan kepala bagian maupun pihak perguruan tinggi mitra.",
+        "teks": "Menyusun jadwal rotasi sepihak tanpa berkonsultasi dengan kepala bagian maupun pihak perguruan tinggi mitra secara profesional.",
         "poin": 3
       },
       {
@@ -537,7 +537,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Memaksa pihak ritel modern menerima produk apa adanya sebagai bentuk kewajiban sosial perusahaan terhadap warga desa agar situasi tetap kondusif.",
+        "teks": "Mendorong pihak ritel modern tetap memprioritaskan penerimaan produk lokal sebagai bentuk dukungan kemitraan desa terhadap warga desa",
         "poin": 1
       },
       {
@@ -572,7 +572,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menarik diri dan memilih selalu makan siang sendirian di ruang kerja supaya tidak merasa canggung di tengah mereka.",
+        "teks": "Menarik diri dan memilih selalu makan siang sendirian di ruang kerja supaya tidak merasa canggung di tengah mereka sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
@@ -612,7 +612,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Membagikan buku ringkasan undang-undang waris nasional kepada kepala desa tanpa melakukan dialog langsung dengan warga agar situasi tetap kondusif.",
+        "teks": "Membagikan buku ringkasan undang-undang waris nasional kepada kepala desa tanpa melakukan dialog langsung dengan warga",
         "poin": 3
       },
       {
@@ -642,7 +642,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Memfasilitasi ruang ibadah yang aman dan berkoordinasi dengan penyuluh agama terkait sesuai hak pembinaan kepribadian.",
+        "teks": "Memfasilitasi ruang ibadah yang aman dan berkoordinasi dengan penyuluh agama terkait sesuai hak pembinaan kepribadian pada unit layanan.",
         "poin": 5
       },
       {
@@ -652,7 +652,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Mengizinkan ibadah digelar di aula utama dengan syarat seluruh warga binaan hanya duduk diam tanpa perlengkapan ritual agar situasi tetap kondusif.",
+        "teks": "Mengizinkan ibadah digelar di aula utama dengan syarat seluruh warga binaan hanya duduk diam tanpa perlengkapan ritual",
         "poin": 3
       },
       {
@@ -672,22 +672,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menertawakan kepercayaan warga tersebut dan menegaskan bahwa mitos leluhur menjadi penyebab utama anak kurang gizi agar situasi tetap kondusif.",
+        "teks": "Menertawakan kepercayaan warga tersebut dan menegaskan bahwa mitos leluhur menjadi penyebab utama anak kurang gizi sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Membiarkan pantangan tersebut tanpa memberi alternatif sumber gizi lain agar tidak memicu perdebatan dengan tetua desa.",
+        "teks": "Membiarkan pantangan tersebut tanpa memberi alternatif sumber gizi lain agar tidak memicu perdebatan dengan tetua desa dalam kerangka tugas.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Membagikan suplemen vitamin kemasan saja sebagai pengganti seluruh kebutuhan protein harian ibu hamil di desa.",
+        "teks": "Membagikan suplemen vitamin kemasan saja sebagai pengganti seluruh kebutuhan protein harian ibu hamil di desa pada unit layanan.",
         "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mewajibkan ibu hamil tetap memakan jenis ikan yang dipantangkan tersebut di posyandu agar gizinya cepat terpenuhi.",
+        "teks": "Mewajibkan ibu hamil tetap memakan jenis ikan yang dipantangkan tersebut di posyandu agar gizinya cepat terpenuhi secara profesional.",
         "poin": 3
       },
       {
@@ -707,12 +707,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memaksanya menyumbang sesuai nominal rata-rata pegawai lain agar tidak dianggap pelit dan kurang peduli sosial.",
+        "teks": "Mengingatkan kembali kesepakatan besaran rata-rata partisipasi iuran sosial pegawai sesuai tradisi kantor.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menyindir namanya di grup percakapan kantor sebagai satu-satunya pegawai yang belum menyetor iuran duka bulan ini.",
+        "teks": "Mengirimkan rekapitulasi daftar penyetor dana sosial rutin secara terbuka di grup kerja sebagai pengingat bagi seluruh anggota.",
         "poin": 2
       },
       {
@@ -722,12 +722,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Mencoret namanya dari daftar solidaritas sosial kantor sehingga kelak ia tidak perlu menerima bantuan serupa juga.",
+        "teks": "Mencatat keikutsertaan sukarela sesuai daftar penyetor aktif agar pendataan kas sosial unit berjalan tertib.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Membayarkan iurannya secara diam-diam tanpa memberitahunya terlebih dahulu supaya daftar nama terlihat penuh terisi sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membayarkan iurannya secara diam-diam tanpa memberitahunya terlebih dahulu supaya daftar nama terlihat penuh terisi",
         "poin": 4
       }
     ],
@@ -762,7 +762,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengajak rekan tersebut keluar ruangan sebentar untuk minum kopi agar perhatiannya teralihkan dari pasangan pemohon.",
+        "teks": "Mengajak rekan tersebut keluar ruangan sebentar untuk minum kopi agar perhatiannya teralihkan dari pasangan pemohon dalam kerangka tugas.",
         "poin": 4
       }
     ],
@@ -777,7 +777,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mewajibkan warga klaster perumahan membayar denda uang kebersihan saja agar tidak perlu turun bersama warga lama sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mewajibkan warga klaster perumahan membayar denda uang kebersihan saja agar tidak perlu turun bersama warga lama",
         "poin": 2
       },
       {
@@ -817,7 +817,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menjelaskan kepada rekan bahwa intonasi keras adalah karakter budaya tutur daerahnya, bukan niat marah atau kasar.",
+        "teks": "Menjelaskan kepada rekan bahwa intonasi keras adalah karakter budaya tutur daerahnya, bukan niat marah atau kasar secara profesional.",
         "poin": 5
       },
       {
@@ -847,12 +847,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membiarkan rekan senior tetap memakai cara manual sepenuhnya agar tidak terjadi perdebatan di ruang kepaniteraan.",
+        "teks": "Membiarkan rekan senior tetap memakai cara manual sepenuhnya agar tidak terjadi perdebatan di ruang kepaniteraan sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengirimkan tautan video tutorial resmi berdurasi panjang ke grup kantor agar mereka tonton sendiri di rumah.",
+        "teks": "Mengirimkan tautan video tutorial resmi berdurasi panjang ke grup kantor agar mereka tonton sendiri di rumah dalam kerangka tugas.",
         "poin": 4
       },
       {
@@ -862,7 +862,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Mengambil alih seluruh penginputan berkas rekan senior setiap hari tanpa mengajarkan cara menggunakan fiturnya agar situasi tetap kondusif.",
+        "teks": "Mengambil alih seluruh penginputan berkas rekan senior setiap hari tanpa mengajarkan cara menggunakan fiturnya secara profesional.",
         "poin": 3
       },
       {
@@ -882,7 +882,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Langsung mengirimkannya melalui aplikasi pesan pribadi agar rapat koordinasi tidak tertunda dan rekan merasa terbantu.",
+        "teks": "Langsung mengirimkannya melalui aplikasi pesan pribadi agar rapat koordinasi tidak tertunda dan rekan merasa terbantu dalam kerangka tugas.",
         "poin": 1
       },
       {
@@ -902,7 +902,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengirimkan tangkapan layar sebagian data saja lewat pesan pribadi agar tidak seluruh isi berkas tersebar di chat sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mengirimkan tangkapan layar sebagian data saja lewat pesan pribadi agar tidak seluruh isi berkas tersebar di chat",
         "poin": 4
       }
     ],
@@ -922,7 +922,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mengimbau masyarakat untuk wajib membuka aplikasi layanan menggunakan laptop atau komputer warnet saja agar rapi.",
+        "teks": "Mengimbau masyarakat untuk wajib membuka aplikasi layanan menggunakan laptop atau komputer warnet saja agar rapi pada unit layanan.",
         "poin": 2
       },
       {
@@ -932,7 +932,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Mencatat keluhan tersebut dalam laporan bulanan tanpa menindaklanjuti perbaikan antarmuka aplikasi kepada tim IT supaya pekerjaan tetap berjalan.",
+        "teks": "Mencatat keluhan tersebut dalam laporan bulanan tanpa menindaklanjuti perbaikan antarmuka aplikasi kepada tim IT",
         "poin": 3
       },
       {
@@ -957,7 +957,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Meneruskan email tersebut ke beberapa grup lain sambil menanyakan apakah ada pegawai yang sudah berhasil mengisi datanya.",
+        "teks": "Meneruskan email tersebut ke beberapa grup lain sambil menanyakan apakah ada pegawai yang sudah berhasil mengisi datanya secara profesional.",
         "poin": 2
       },
       {
@@ -992,12 +992,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Merancang templat data terstandar di platform kolaborasi resmi instansi agar pembaruan otomatis terhubung ke dasbor.",
+        "teks": "Merancang templat data terstandar di platform kolaborasi resmi instansi agar pembaruan otomatis terhubung ke dasbor sesuai ketentuan berlaku.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Meminta satu orang staf mengetik ulang seluruh file dari lima bidang setiap hari ke dalam satu dokumen presentasi agar situasi tetap kondusif.",
+        "teks": "Meminta satu orang staf mengetik ulang seluruh file dari lima bidang setiap hari ke dalam satu dokumen presentasi",
         "poin": 1
       },
       {
@@ -1027,17 +1027,17 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mengelompokkan file berdasarkan tahun terbit dokumen saja tanpa mencantumkan kata kunci topik maupun judul arsip.",
+        "teks": "Mengelompokkan file berdasarkan tahun terbit dokumen saja tanpa mencantumkan kata kunci topik maupun judul arsip dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menyimpan seluruh hasil pindaian dalam satu folder besar dan meminta peneliti membuka file satu per satu saat mencari agar situasi tetap kondusif.",
+        "teks": "Menyimpan seluruh hasil pindaian dalam satu folder besar dan meminta peneliti membuka file satu per satu saat mencari pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menunda proses digitalisasi sampai tersedia anggaran khusus untuk menyewa tenaga ahli indeks arsip dari luar kota.",
+        "teks": "Menunda proses digitalisasi sampai tersedia anggaran khusus untuk menyewa tenaga ahli indeks arsip dari luar kota secara profesional.",
         "poin": 3
       },
       {
@@ -1062,7 +1062,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Membiarkan ruang rapat hening selama lima belas menit menunggu narasumber berhasil masuk kembali ke dalam panggilan video agar situasi tetap kondusif.",
+        "teks": "Membiarkan ruang rapat hening selama lima belas menit menunggu narasumber berhasil masuk kembali ke dalam panggilan video pada unit layanan.",
         "poin": 2
       },
       {
@@ -1127,7 +1127,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendiamkannya saja dengan harapan kepala seksi tidak teliti memeriksa angka lampiran di halaman belakang berkas agar situasi tetap kondusif.",
+        "teks": "Mendiamkannya saja dengan harapan kepala seksi tidak teliti memeriksa angka lampiran di halaman belakang berkas",
         "poin": 1
       },
       {
@@ -1137,7 +1137,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menyalahkan staf pengolah data awal apabila di kemudian hari kesalahan perhitungan tersebut ditemukan oleh pimpinan.",
+        "teks": "Menyalahkan staf pengolah data awal apabila di kemudian hari kesalahan perhitungan tersebut ditemukan oleh pimpinan sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
@@ -1167,7 +1167,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menolaknya dengan tegas namun santun serta menjelaskan bahwa seluruh layanan pemasyarakatan bebas pungutan biaya.",
+        "teks": "Menolaknya dengan tegas namun santun serta menjelaskan bahwa seluruh layanan pemasyarakatan bebas pungutan biaya dalam kerangka tugas.",
         "poin": 5
       },
       {
@@ -1197,22 +1197,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan lama di kantor saja supaya tidak dianggap sok tahu oleh rekan-rekan yang lebih senior sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mengikuti kebiasaan lama di kantor saja supaya tidak dianggap sok tahu oleh rekan-rekan yang lebih senior sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menerapkan aturan baru hanya untuk berkas yang Anda kerjakan sendiri tanpa memberi tahu rekan satu tim lainnya.",
+        "teks": "Menerapkan aturan baru hanya untuk berkas yang Anda kerjakan sendiri tanpa memberi tahu rekan satu tim lainnya dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Mengkritik keras kepala subbagian di depan rapat karena lalai memperbarui pedoman kerja unit selama ini.",
+        "teks": "Mengkritik keras kepala subbagian di depan rapat karena lalai memperbarui pedoman kerja unit selama ini pada unit layanan.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menyimpan modul bimbingan teknis tersebut di laci meja kerja sebagai arsip pribadi bila sewaktu-waktu ditanya.",
+        "teks": "Menyimpan modul bimbingan teknis tersebut di laci meja kerja sebagai arsip pribadi bila sewaktu-waktu ditanya secara profesional.",
         "poin": 3
       },
       {
@@ -1237,7 +1237,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menyarankan rekan menunda sebagian kecil kuitansi saja agar penyimpangan tanggal pencatatan tidak terlalu mencolok sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menyarankan rekan menunda sebagian kecil kuitansi saja agar penyimpangan tanggal pencatatan tidak terlalu mencolok",
         "poin": 2
       },
       {
@@ -1252,7 +1252,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengingatkan rekan tentang risiko temuan audit lalu menyerahkan keputusan akhir pencatatan kepada bendahara utama.",
+        "teks": "Mengingatkan rekan tentang risiko temuan audit lalu menyerahkan keputusan akhir pencatatan kepada bendahara utama secara profesional.",
         "poin": 4
       }
     ],
@@ -1272,7 +1272,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mengerjakan tugas yang lebih disukai terlebih dahulu lalu membiarkan tugas lainnya melewati tenggat waktu yang ditetapkan.",
+        "teks": "Mengerjakan tugas yang lebih disukai terlebih dahulu lalu membiarkan tugas lainnya melewati tenggat waktu yang ditetapkan sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
@@ -1302,12 +1302,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Meloloskan penerbitan paspornya dengan memilih salah satu tanggal lahir agar pemohon tidak ketinggalan jadwal berobat.",
+        "teks": "Meloloskan penerbitan paspornya dengan memilih salah satu tanggal lahir agar pemohon tidak ketinggalan jadwal berobat dalam kerangka tugas.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menolak permohonan secara singkat tanpa memberi tahu cara mengurus surat keterangan atau perbaikan data di Dukcapil agar situasi tetap kondusif.",
+        "teks": "Menolak permohonan secara singkat tanpa memberi tahu cara mengurus surat keterangan atau perbaikan data di Dukcapil",
         "poin": 3
       },
       {
@@ -1357,7 +1357,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menghubungi pengirim artikel secara pribadi untuk menasihatinya agar berhati-hati mengunggah konten sensitif di grup sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menghubungi pengirim artikel secara pribadi untuk menasihatinya agar berhati-hati mengunggah konten sensitif di grup",
         "poin": 4
       }
     ],
@@ -1377,17 +1377,17 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Membenarkan tindakan kekerasan terbatas apabila pelaku penghinaan tidak segera meminta maaf kepada kelompok tersebut.",
+        "teks": "Membenarkan tindakan kekerasan terbatas apabila pelaku penghinaan tidak segera meminta maaf kepada kelompok tersebut dalam kerangka tugas.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mengalihkan pertanyaan siswa tersebut ke topik bahaya narkotika karena isu kekerasan berbasis keyakinan terlalu sensitif.",
+        "teks": "Mengalihkan pertanyaan siswa tersebut ke topik bahaya narkotika karena isu kekerasan berbasis keyakinan terlalu sensitif pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menjawab singkat bahwa hal itu bergantung pada situasi di lapangan dan menyerahkan penilaiannya kepada tokoh setempat.",
+        "teks": "Menjawab singkat bahwa hal itu bergantung pada situasi di lapangan dan menyerahkan penilaiannya kepada tokoh setempat secara profesional.",
         "poin": 3
       },
       {
@@ -1422,7 +1422,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Membiarkan rekan bersikap acuh tak acuh selama tidak terjadi pelanggaran keamanan fisik di dalam blok hunian supaya pekerjaan tetap berjalan.",
+        "teks": "Membiarkan rekan Memilih tetap fokus menjalankan tugas rutin unit selama tidak terjadi pelanggaran keamanan fisik di dalam blok hunian",
         "poin": 2
       },
       {
@@ -1457,12 +1457,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Membiarkan kegiatan itu berjalan karena berlangsung di luar jam dinas dan bukan di dalam gedung kantor pemerintah sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membiarkan kegiatan itu berjalan karena berlangsung di luar jam dinas dan bukan di dalam gedung kantor pemerintah",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengajak rekan tersebut berdiskusi empat mata mengenai wawasan kebangsaan tanpa melaporkan temuan materi ke unit pengawas.",
+        "teks": "Mengajak rekan tersebut berdiskusi empat mata mengenai wawasan kebangsaan tanpa melaporkan temuan materi ke unit pengawas dalam kerangka tugas.",
         "poin": 4
       }
     ],
@@ -1477,7 +1477,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengabaikan unggahan tersebut karena akun anonim di media sosial dianggap tidak mewakili suara resmi masyarakat daerah.",
+        "teks": "Menunda respons terhadap unggahan tersebut karena akun anonim di media sosial dianggap tidak mewakili suara resmi masyarakat daerah.",
         "poin": 2
       },
       {
@@ -1497,7 +1497,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyimpan tangkapan layar unggahan tersebut dalam laporan mingguan tanpa berkoordinasi cepat dengan FKUB maupun aparat agar situasi tetap kondusif.",
+        "teks": "Menyimpan tangkapan layar unggahan tersebut dalam laporan mingguan tanpa berkoordinasi cepat dengan FKUB maupun aparat",
         "poin": 4
       }
     ],
@@ -1517,12 +1517,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Melakukan verifikasi objektif rekam jejak digital sesuai ketentuan seleksi serta melaporkannya ke tim penilai berwenang.",
+        "teks": "Melakukan verifikasi objektif rekam jejak digital sesuai ketentuan seleksi serta melaporkannya ke tim penilai berwenang secara profesional.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Langsung menyebarkan tangkapan layar akun media sosial pelamar tersebut ke grup publik untuk memberi efek jera sosial agar situasi tetap kondusif.",
+        "teks": "Langsung menyebarkan tangkapan layar akun media sosial pelamar tersebut ke grup publik untuk memberi efek jera sosial",
         "poin": 2
       },
       {
@@ -1547,22 +1547,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membiarkan imbauan tersebut agar tidak memicu ketegangan dengan tokoh kelompok itu menjelang hari kemerdekaan.",
+        "teks": "Membiarkan imbauan tersebut agar tidak memicu ketegangan dengan tokoh kelompok itu menjelang hari kemerdekaan sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengirimkan surat edaran pemasangan bendera dari camat melalui ketua RT tanpa melakukan pendekatan dialog langsung.",
+        "teks": "Mengirimkan surat edaran pemasangan bendera dari camat melalui ketua RT tanpa melakukan pendekatan dialog langsung dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Memarahi warga RT yang belum memasang bendera di depan umum dan menuduh mereka sebagai pengkhianat bangsa supaya pekerjaan tetap berjalan.",
+        "teks": "Memarahi warga RT yang belum memasang bendera di depan umum dan menuduh mereka sebagai pengkhianat bangsa pada unit layanan secara profesional.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Memasang bendera sendiri di jalan utama kecamatan saja tanpa mengedukasi warga di lingkungan RT tersebut.",
+        "teks": "Memasang bendera sendiri di jalan utama kecamatan saja tanpa mengedukasi warga di lingkungan RT tersebut secara profesional sesuai ketentuan berlaku.",
         "poin": 3
       },
       {
@@ -1582,12 +1582,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memintanya mundur dari antrean dan menyuruhnya mencari orang lain di luar gedung untuk menuliskan formulirnya agar situasi tetap kondusif.",
+        "teks": "Memintanya mundur dari antrean dan menyuruhnya mencari orang lain di luar gedung untuk menuliskan formulirnya",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengisinya sendiri secara acak tanpa menanyakan detail fakta kepadanya supaya berkas cepat masuk ke nomor antrean.",
+        "teks": "Mengisinya sendiri secara acak tanpa menanyakan detail fakta kepadanya supaya berkas cepat masuk ke nomor antrean dalam kerangka tugas.",
         "poin": 1
       },
       {
@@ -1627,7 +1627,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Memarahi pelanggar yang menyelak dengan suara keras di depan umum agar menjadi pelajaran bagi pengunjung lainnya sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Memarahi pelanggar yang menyelak dengan suara keras di depan umum agar menjadi pelajaran bagi pengunjung lainnya",
         "poin": 2
       },
       {
@@ -1637,7 +1637,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta petugas keamanan mengusir pelanggar yang memaksa maju tanpa memberi penjelasan mengenai estimasi waktu tunggu.",
+        "teks": "Meminta petugas keamanan mengusir pelanggar yang memaksa maju tanpa memberi penjelasan mengenai estimasi waktu tunggu pada unit layanan.",
         "poin": 4
       }
     ],
@@ -1672,7 +1672,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyuruhnya pergi ke kantor imigrasi cabang yang dipilihnya di aplikasi tanpa mengecek apakah masih sempat terlayani agar situasi tetap kondusif.",
+        "teks": "Menyuruhnya pergi ke kantor imigrasi cabang yang dipilihnya di aplikasi tanpa mengecek apakah masih sempat terlayani secara profesional.",
         "poin": 4
       }
     ],
@@ -1687,12 +1687,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghentikan seluruh pendaftaran pasien hari itu hingga aliran listrik PLN menyala kembali tanpa batas waktu pasti agar situasi tetap kondusif.",
+        "teks": "Menghentikan seluruh pendaftaran pasien hari itu hingga aliran listrik PLN menyala kembali tanpa batas waktu pasti",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Segera beralih ke pencatatan antrean manual berurutan sambil memanggil pasien dengan pengeras suara secara tertib.",
+        "teks": "Segera beralih ke pencatatan antrean manual berurutan sambil memanggil pasien dengan pengeras suara secara tertib sesuai ketentuan berlaku.",
         "poin": 5
       },
       {
@@ -1722,22 +1722,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengatakan bahwa hal itu bukan urusan kantor Anda dan menyuruh warga mencari sendiri alamat kantor dinas provinsi.",
+        "teks": "Mengatakan bahwa hal itu bukan urusan kantor Anda dan menyuruh warga mencari sendiri alamat kantor dinas provinsi sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Memberikan nomor telepon umum kantor dinas provinsi kepada warga tanpa mencatat laporan maupun membantu penerusan.",
+        "teks": "Memberikan nomor telepon umum kantor dinas provinsi kepada warga tanpa mencatat laporan maupun membantu penerusan dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menjanjikan bahwa dinas kabupaten akan langsung menambal jalan tersebut besok pagi agar warga merasa puas dan pulang.",
+        "teks": "Menjanjikan bahwa dinas kabupaten akan langsung menambal jalan tersebut besok pagi agar warga merasa puas dan pulang pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menyarankan warga menulis keluhannya di media sosial agar cepat viral dan mendapat perhatian pejabat provinsi terkait sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menyarankan warga menulis keluhannya di media sosial agar cepat viral dan mendapat perhatian pejabat provinsi terkait secara profesional.",
         "poin": 3
       },
       {
@@ -1757,12 +1757,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyalahkan petugas ukur lapangan di hadapan warga tersebut supaya warga tidak memarahi Anda di loket penyerahan sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menyalahkan petugas ukur lapangan di hadapan warga tersebut supaya warga tidak memarahi Anda di loket penyerahan",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menyarankan warga untuk bersabar saja tanpa mengecek status berkas di sistem karena antrean sertifikat memang banyak.",
+        "teks": "Menyarankan warga untuk bersabar saja tanpa mengecek status berkas di sistem karena antrean sertifikat memang banyak pada unit layanan.",
         "poin": 2
       },
       {
@@ -1802,7 +1802,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menyerahkan bundel peraturan menteri setebal puluhan halaman agar ia membaca sendiri seluruh ketentuan pendirian yayasan.",
+        "teks": "Menyerahkan bundel peraturan menteri setebal puluhan halaman agar ia membaca sendiri seluruh ketentuan pendirian yayasan secara profesional.",
         "poin": 1
       },
       {
@@ -1812,7 +1812,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyarankannya melihat contoh format berkas yayasan lain yang sudah disetujui tanpa menjelaskan perbedaannya agar situasi tetap kondusif.",
+        "teks": "Menyarankannya melihat contoh format berkas yayasan lain yang sudah disetujui tanpa menjelaskan perbedaannya",
         "poin": 4
       }
     ],
@@ -1837,7 +1837,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Langsung mengeluarkan surat pindah tanpa mengecek status perpustakaan agar orang tua tersebut cepat meninggalkan ruang TU.",
+        "teks": "Langsung mengeluarkan surat pindah tanpa mengecek status perpustakaan agar orang tua tersebut cepat meninggalkan ruang TU sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
@@ -1847,7 +1847,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyuruh siswa yang bersangkutan saja mengurus pengembalian buku sementara orang tua menunggu lama di luar ruang TU agar situasi tetap kondusif.",
+        "teks": "Menyuruh siswa yang bersangkutan saja mengurus pengembalian buku sementara orang tua menunggu lama di luar ruang TU",
         "poin": 4
       }
     ],
@@ -1877,7 +1877,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menegur petugas instansi mitra di depan warga yang sedang menunggu agar mereka merasa jera dan disiplin di lain waktu sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menegur petugas instansi mitra di depan warga yang sedang menunggu agar mereka merasa jera dan disiplin di lain waktu",
         "poin": 3
       },
       {
@@ -1897,12 +1897,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memilih angka hitungan yang paling besar saja tanpa mengundang kedua tim ahli untuk menyelaraskan metodologinya.",
+        "teks": "Memilih angka hitungan yang paling besar saja tanpa mengundang kedua tim ahli untuk menyelaraskan metodologinya sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengikuti saja angka hitungan awal penyidik supaya berkas perkara bisa segera dilimpahkan ke pengadilan bulan ini.",
+        "teks": "Mengikuti saja angka hitungan awal penyidik supaya berkas perkara bisa segera dilimpahkan ke pengadilan bulan ini dalam kerangka tugas.",
         "poin": 4
       },
       {
@@ -1912,7 +1912,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Meminta auditor dan penyidik menyelesaikan sendiri perbedaan hitungannya sebelum menghubungi pihak kejaksaan lagi.",
+        "teks": "Meminta auditor dan penyidik menyelesaikan sendiri perbedaan hitungannya sebelum menghubungi pihak kejaksaan lagi secara profesional.",
         "poin": 3
       },
       {
@@ -1937,7 +1937,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mempersingkat waktu konsultasi tiap UMKM menjadi dua menit saja meskipun materi pendaftaran belum dipahami peserta agar situasi tetap kondusif.",
+        "teks": "Mempersingkat waktu konsultasi tiap UMKM menjadi dua menit saja meskipun materi pendaftaran belum dipahami peserta",
         "poin": 3
       },
       {
@@ -1987,7 +1987,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyerahkan surat tugas pengawasan kepada satpam pabrik dan meminta perusahaan mengirimkan sendiri sampel airnya nanti.",
+        "teks": "Menyerahkan surat tugas pengawasan kepada satpam pabrik dan meminta perusahaan mengirimkan sendiri sampel airnya nanti sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -2022,7 +2022,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengirimkan email pengingat setiap dua minggu sekali tanpa menyepakati pembagian tenggat waktu tiap bab modul agar situasi tetap kondusif.",
+        "teks": "Mengirimkan email pengingat setiap dua minggu sekali tanpa menyepakati pembagian tenggat waktu tiap bab modul",
         "poin": 4
       }
     ],
@@ -2077,17 +2077,17 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mematikan lampu hias stan kabupaten lain secara diam-diam saat mereka sedang meninggalkan area pameran.",
+        "teks": "Mematikan lampu hias stan kabupaten lain secara diam-diam saat mereka sedang meninggalkan area pameran dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Membiarkan petugas stan kabupaten lain berdebat dengan pengelola gedung sementara Anda fokus menata produk sendiri.",
+        "teks": "Membiarkan petugas stan kabupaten lain berdebat dengan pengelola gedung sementara Anda fokus menata produk sendiri pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Melaporkan panitia penyelenggara provinsi ke pimpinan daerah karena dianggap gagal menyediakan fasilitas pameran.",
+        "teks": "Melaporkan panitia penyelenggara provinsi ke pimpinan daerah karena dianggap gagal menyediakan fasilitas pameran secara profesional.",
         "poin": 3
       },
       {
@@ -2122,12 +2122,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Meminta penyedia lokal belajar sendiri dari video di internet tanpa menyediakan panduan khusus dari unit pengadaan agar situasi tetap kondusif.",
+        "teks": "Meminta penyedia lokal belajar sendiri dari video di internet tanpa menyediakan panduan khusus dari unit pengadaan",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Memilih bekerja sama dengan penyedia dari luar daerah saja pada tahun anggaran berikutnya agar administrasi lebih mudah.",
+        "teks": "Memilih bekerja sama dengan penyedia dari luar daerah saja pada tahun anggaran berikutnya agar administrasi lebih mudah sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -2177,12 +2177,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membiarkan saja kondisinya karena dalam dunia kerja siapa yang berani berbicara keras itulah yang idenya didengar.",
+        "teks": "Menghargai perbedaan gaya komunikasi kerja tersebut karena dalam dunia kerja siapa yang berani berbicara keras itulah yang idenya didengar.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menertawakan suara pelannya bersama rekan lain secara santai supaya ia terdorong untuk berbicara lebih lantang sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menertawakan suara pelannya bersama rekan lain secara santai supaya ia terdorong untuk berbicara lebih lantang",
         "poin": 3
       },
       {
@@ -2222,7 +2222,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Membiarkan tetua menjawab seluruh pertanyaan untuk semua anggota rombongan supaya proses wawancara berlangsung lebih cepat sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membiarkan tetua menjawab seluruh pertanyaan untuk semua anggota rombongan supaya proses wawancara berlangsung lebih cepat",
         "poin": 2
       },
       {
@@ -2247,22 +2247,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Langsung memindahkan kelompok warga binaan pendatang ke sel isolasi agar tidak memicu keributan dengan kelompok lama.",
+        "teks": "Langsung memindahkan kelompok warga binaan pendatang ke sel isolasi agar tidak memicu keributan dengan kelompok lama sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Memberikan sanksi menyapu halaman kepada seluruh penghuni kamar tersebut tanpa mencari tahu akar persoalan kebiasaannya.",
+        "teks": "Memberikan sanksi menyapu halaman kepada seluruh penghuni kamar tersebut tanpa mencari tahu akar persoalan kebiasaannya dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Membiarkan mereka menyelesaikan perselisihan kebersihan kamar sendiri asalkan tidak terjadi perkelahian fisik agar situasi tetap kondusif.",
+        "teks": "Membiarkan mereka menyelesaikan perselisihan kebersihan kamar sendiri asalkan tidak terjadi perkelahian fisik pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Mengelompokkan kamar hunian secara ketat berdasarkan kesamaan suku dan daerah asal saja agar tidak pernah bergesekan.",
+        "teks": "Mengelompokkan kamar hunian secara ketat berdasarkan kesamaan suku dan daerah asal saja agar tidak pernah bergesekan secara profesional.",
         "poin": 3
       },
       {
@@ -2302,7 +2302,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menawarkan lokasi panggung pinggir yang lebih kecil sebagai kompromi cepat tanpa membahas konsep pelestarian seninya agar situasi tetap kondusif.",
+        "teks": "Menawarkan lokasi panggung pinggir yang lebih kecil sebagai kompromi cepat tanpa membahas konsep pelestarian seninya",
         "poin": 4
       }
     ],
@@ -2327,7 +2327,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menyarankan rekan penyandang disabilitas tersebut tidak usah ikut datang dan cukup dibawakan nasi kotak ke rumah supaya pekerjaan tetap berjalan.",
+        "teks": "Menyarankan rekan penyandang disabilitas tersebut tidak usah ikut datang dan cukup dibawakan nasi kotak ke rumah",
         "poin": 2
       },
       {
@@ -2337,7 +2337,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menanyakan terlebih dahulu apakah rekan tersebut berencana hadir sebelum panitia memutuskan jadi tidaknya pindah lokasi.",
+        "teks": "Menanyakan terlebih dahulu apakah rekan tersebut berencana hadir sebelum panitia memutuskan jadi tidaknya pindah lokasi pada unit layanan.",
         "poin": 4
       }
     ],
@@ -2372,7 +2372,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menjelaskan kriteria penerima bantuan secara singkat lalu membiarkan perangkat dusun mengatur sendiri urutan panggilnya agar situasi tetap kondusif.",
+        "teks": "Menjelaskan kriteria penerima bantuan secara singkat lalu membiarkan perangkat dusun mengatur sendiri urutan panggilnya secara profesional.",
         "poin": 4
       }
     ],
@@ -2392,12 +2392,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menyediakan loket bantuan registrasi cepat di lobi sekaligus infografis visual besar yang mudah dibaca pengunjung.",
+        "teks": "Menyediakan loket bantuan registrasi cepat di lobi sekaligus infografis visual besar yang mudah dibaca pengunjung sesuai ketentuan berlaku.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Menghapus penggunaan aplikasi antrean daring karena dianggap belum cocok diterapkan bagi masyarakat umum di daerah sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menghapus penggunaan aplikasi antrean daring karena dianggap belum cocok diterapkan bagi masyarakat umum di daerah",
         "poin": 2
       },
       {
@@ -2422,22 +2422,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membalas komentar tersebut dengan kata-kata emosional dan menyindir balik pengguna akun agar tidak berani berkomentar lagi.",
+        "teks": "Menanggapi komentar kritis tersebut dengan jawaban tegas bernada formal guna menjaga wibawa akun resmi instansi sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menghapus komentar tersebut diam-diam setiap malam tanpa melaporkan pola serangan informasi itu kepada pimpinan.",
+        "teks": "Menghapus komentar tersebut diam-diam setiap malam tanpa melaporkan pola serangan informasi itu kepada pimpinan dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Langsung menutup seluruh kolom komentar di semua unggahan media sosial kejaksaan supaya tidak ada yang bisa mengkritik.",
+        "teks": "Langsung menutup seluruh kolom komentar di semua unggahan media sosial kejaksaan supaya tidak ada yang bisa mengkritik pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Membiarkan komentar hoaks tersebut menumpuk tanpa klarifikasi apa pun karena menganggap warganet akan lupa sendiri.",
+        "teks": "Membiarkan komentar hoaks tersebut menumpuk tanpa klarifikasi apa pun karena menganggap warganet akan lupa sendiri secara profesional.",
         "poin": 3
       },
       {
@@ -2477,7 +2477,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menunggu ia kembali dari makan siang lalu menyindirnya soal kelalaian menjaga keamanan akun sistem keimigrasian agar situasi tetap kondusif.",
+        "teks": "Menunggu ia kembali dari makan siang lalu menyindirnya soal kelalaian menjaga keamanan akun sistem keimigrasian",
         "poin": 4
       }
     ],
@@ -2497,7 +2497,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Meminta pejabat penandatangan menyerahkan PIN serta token TTE miliknya kepada staf operator agar bisa dicetak kapan saja sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Meminta pejabat penandatangan menyerahkan PIN serta token TTE miliknya kepada staf operator agar bisa dicetak kapan saja secara profesional.",
         "poin": 1
       },
       {
@@ -2537,7 +2537,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Membuat situs web interaktif berat penuh animasi tiga dimensi meskipun akses sinyal internet di desa masih terbatas.",
+        "teks": "Membuat situs web interaktif berat penuh animasi tiga dimensi meskipun akses sinyal internet di desa masih terbatas sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
@@ -2577,7 +2577,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Membiarkan kebiasaan boros kertas tersebut berlanjut selama persediaan kertas di gudang bagian umum masih mencukupi agar situasi tetap kondusif.",
+        "teks": "Membiarkan kebiasaan boros kertas tersebut berlanjut selama persediaan kertas di gudang bagian umum masih mencukupi",
         "poin": 3
       },
       {
@@ -2597,7 +2597,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendiamkan temuan celah tersebut dengan harapan jumlah jam lembur pegawai termasuk Anda terlihat lebih tinggi di sistem agar situasi tetap kondusif.",
+        "teks": "Mendiamkan temuan celah tersebut dengan harapan jumlah jam lembur pegawai termasuk Anda terlihat lebih tinggi di sistem sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
@@ -2607,12 +2607,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menunggu hingga sistem resmi diluncurkan ke seluruh kantor baru kemudian ikut mengeluh bersama pegawai lain di grup.",
+        "teks": "Menunggu hingga sistem resmi diluncurkan ke seluruh kantor baru kemudian ikut mengeluh bersama pegawai lain di grup pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Mengirim pesan singkat tanpa detail teknis yang hanya bertuliskan bahwa aplikasi masih rusak dan tidak bisa dipakai.",
+        "teks": "Mengirim pesan singkat tanpa detail teknis yang hanya bertuliskan bahwa aplikasi masih rusak dan tidak bisa dipakai secara profesional.",
         "poin": 3
       },
       {
@@ -2637,7 +2637,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Meminta rekan di kantor mengirimkan semua file rahasia tersebut ke akun email pribadi gratis agar mudah dibuka di hotel.",
+        "teks": "Meminta rekan di kantor mengirimkan semua file rahasia tersebut ke akun email pribadi gratis agar mudah dibuka di hotel secara profesional.",
         "poin": 2
       },
       {
@@ -2687,7 +2687,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menjawab bahwa Anda tidak tahu-menahu soal perkara itu lalu menyarankannya bertanya langsung kepada panitera sidang agar situasi tetap kondusif.",
+        "teks": "Menjawab bahwa Anda tidak tahu-menahu soal perkara itu lalu menyarankannya bertanya langsung kepada panitera sidang sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -2702,12 +2702,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menumpuk barang bukti elektronik di lorong koridor luar gudang agar ruang penyimpanan utama terlihat lebih longgar sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menumpuk barang bukti elektronik di lorong koridor luar gudang agar ruang penyimpanan utama terlihat lebih longgar",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Memindahkan sebagian barang bukti ke bagasi mobil dinas sementara waktu tanpa membuat berita acara pemindahan resmi.",
+        "teks": "Memindahkan sebagian barang bukti ke bagasi mobil dinas sementara waktu tanpa membuat berita acara pemindahan resmi dalam kerangka tugas.",
         "poin": 3
       },
       {
@@ -2772,22 +2772,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajukan surat keberatan mutasi kepada pimpinan karena merasa keahlian Anda tidak cocok di bidang pengawasan.",
+        "teks": "Mengajukan surat keberatan mutasi kepada pimpinan karena merasa keahlian Anda tidak cocok di bidang pengawasan sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menunggu jadwal diklat pengawasan dari pusat tahun depan baru mulai aktif menangani berkas pemeriksaan di unit baru.",
+        "teks": "Menunggu jadwal diklat pengawasan dari pusat tahun depan baru mulai aktif menangani berkas pemeriksaan di unit baru dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menunda penyelesaian seluruh berkas pemeriksaan awal dengan alasan masih dalam masa penyesuaian pegawai baru.",
+        "teks": "Menunda penyelesaian seluruh berkas pemeriksaan awal dengan alasan masih dalam masa penyesuaian pegawai baru pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Mengerjakan pemeriksaan secara asal-asalan mengikuti pola kerja bidang perencanaan lama tanpa mengecek aturan baru agar situasi tetap kondusif.",
+        "teks": "Mengerjakan pemeriksaan secara asal-asalan mengikuti pola kerja bidang perencanaan lama tanpa mengecek aturan baru secara profesional.",
         "poin": 3
       },
       {
@@ -2807,7 +2807,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membela diri dengan menyalahkan instansi penyedia data yang terlambat merilis angka terbaru tahun ini agar situasi tetap kondusif.",
+        "teks": "Membela diri dengan menyalahkan instansi penyedia data yang terlambat merilis angka terbaru tahun ini",
         "poin": 2
       },
       {
@@ -2827,7 +2827,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengangguk setuju di ruang rapat namun tetap mempertahankan data lama saat menyerahkan draf revisi akhir nanti.",
+        "teks": "Mengangguk setuju di ruang rapat namun tetap mempertahankan data lama saat menyerahkan draf revisi akhir nanti sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -2847,7 +2847,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menyetujui usulan rekan tim agar kekompakan terjaga dan seluruh pagu anggaran terserap seratus persen di laporan.",
+        "teks": "Menyetujui usulan rekan tim agar kekompakan terjaga dan seluruh pagu anggaran terserap seratus persen di laporan dalam kerangka tugas.",
         "poin": 1
       },
       {
@@ -2862,7 +2862,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta rekan lain yang menjadi bendahara pengeluaran pembantu untuk memutuskan sendiri nasib sisa uang tersebut agar situasi tetap kondusif.",
+        "teks": "Meminta rekan lain yang menjadi bendahara pengeluaran pembantu untuk memutuskan sendiri nasib sisa uang tersebut",
         "poin": 4
       }
     ],
@@ -2882,7 +2882,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mengerjakan bagian tugas Anda sendiri terlebih dahulu tanpa memedulikan apakah berkas mendesak rekan terbengkalai.",
+        "teks": "Mengerjakan bagian tugas Anda sendiri terlebih dahulu tanpa memedulikan apakah berkas mendesak rekan terbengkalai pada unit layanan.",
         "poin": 3
       },
       {
@@ -2897,7 +2897,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menghubungi rekan yang sedang berduka setiap hari untuk menanyakan perkembangan berkas yang belum diselesaikannya agar situasi tetap kondusif.",
+        "teks": "Menghubungi rekan yang sedang berduka setiap hari untuk menanyakan perkembangan berkas yang belum diselesaikannya",
         "poin": 4
       }
     ],
@@ -2927,7 +2927,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Memintanya datang kembali minggu depan tanpa mencatat indikasi kecurigaan tersebut dalam sistem pengawasan agar situasi tetap kondusif.",
+        "teks": "Memintanya datang kembali minggu depan tanpa mencatat indikasi kecurigaan tersebut dalam sistem pengawasan",
         "poin": 3
       },
       {
@@ -2947,22 +2947,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membiarkan buku tersebut tetap dipajang di rak perpustakaan sebagai bagian dari kebebasan sumber bacaan siswa.",
+        "teks": "Membiarkan buku tersebut tetap dipajang di rak perpustakaan sebagai bagian dari kebebasan sumber bacaan siswa sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menunggu sampai ada orang tua siswa yang mengajukan protes keras baru mengambil tindakan penarikan buku.",
+        "teks": "Menunggu sampai ada orang tua siswa yang mengajukan protes keras baru mengambil tindakan penarikan buku dalam kerangka tugas pada unit layanan.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Langsung membakar seluruh koleksi buku perpustakaan sekolah tersebut di halaman tanpa melakukan verifikasi isi terlebih dulu agar situasi tetap kondusif.",
+        "teks": "Langsung membakar seluruh koleksi buku perpustakaan sekolah tersebut di halaman tanpa melakukan verifikasi isi terlebih dulu pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Meminta kepala sekolah menyembunyikan buku itu di gudang tanpa melaporkannya kepada dinas maupun pengawas sekolah.",
+        "teks": "Meminta kepala sekolah menyembunyikan buku itu di gudang tanpa melaporkannya kepada dinas maupun pengawas sekolah secara profesional.",
         "poin": 3
       },
       {
@@ -2987,7 +2987,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Membiarkan perilaku eksklusif tersebut berkembang karena menganggap urusan mendidik anak adalah hak mutlak orang tua sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membiarkan perilaku eksklusif tersebut berkembang karena menganggap urusan mendidik anak adalah hak mutlak orang tua dalam kerangka tugas.",
         "poin": 2
       },
       {
@@ -3027,7 +3027,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Ikut membalas dengan candaan di grup supaya suasana tidak kaku meskipun isi videonya jelas merendahkan negara sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Ikut membalas dengan candaan di grup supaya suasana tidak kaku meskipun isi videonya jelas merendahkan negara",
         "poin": 1
       },
       {
@@ -3037,7 +3037,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menghubunginya secara pribadi untuk memintanya tidak mengirim video serupa di grup resmi karena ada pimpinan di dalamnya.",
+        "teks": "Menghubunginya secara pribadi untuk memintanya tidak mengirim video serupa di grup resmi karena ada pimpinan di dalamnya pada unit layanan.",
         "poin": 4
       }
     ],
@@ -3052,7 +3052,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari menjawab pertanyaan tersebut dengan alasan topik ideologi negara terlalu berat dibahas di tingkat desa agar situasi tetap kondusif.",
+        "teks": "Menghindari menjawab pertanyaan tersebut dengan alasan topik ideologi negara terlalu berat dibahas di tingkat desa",
         "poin": 3
       },
       {
@@ -3072,7 +3072,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta peserta membaca sendiri teks pembukaan UUD 1945 di buku tata negara tanpa menjelaskan relevansinya bagi persatuan.",
+        "teks": "Meminta peserta membaca sendiri teks pembukaan UUD 1945 di buku tata negara tanpa menjelaskan relevansinya bagi persatuan secara profesional.",
         "poin": 4
       }
     ],
@@ -3092,7 +3092,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Berkoordinasi cepat dengan FKUB, tokoh lintas agama, dan aparat keamanan untuk klarifikasi serta pengamanan kondusif.",
+        "teks": "Berkoordinasi cepat dengan FKUB, tokoh lintas agama, dan aparat keamanan untuk klarifikasi serta pengamanan kondusif sesuai ketentuan berlaku.",
         "poin": 5
       },
       {
@@ -3107,7 +3107,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mencatat temuan selebaran gelap tersebut sebagai bahan laporan evaluasi kerukunan triwulan di kantor minggu depan agar situasi tetap kondusif.",
+        "teks": "Mencatat temuan selebaran gelap tersebut sebagai bahan laporan evaluasi kerukunan triwulan di kantor minggu depan",
         "poin": 4
       }
     ],
@@ -3122,22 +3122,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Tetap mengundangnya sebagai pembicara selama topik yang dibahas nanti hanya seputar manajemen waktu dan motivasi kerja.",
+        "teks": "Tetap mengundangnya sebagai pembicara selama topik yang dibahas nanti hanya seputar manajemen waktu dan motivasi kerja sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Tetap mengundangnya namun meminta ia menandatangani surat perjanjian tidak menyinggung soal negara saat berbicara nanti.",
+        "teks": "Tetap mengundangnya namun meminta ia menandatangani surat perjanjian tidak menyinggung soal negara saat berbicara nanti dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Membatalkan seluruh acara seminar pegawai tahun ini karena khawatir muncul isu politik yang merepotkan panitia.",
+        "teks": "Membatalkan seluruh acara seminar pegawai tahun ini karena khawatir muncul isu politik yang merepotkan panitia pada unit layanan secara profesional.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Membiarkan panitia lain memutuskan tanpa menyampaikan temuan rekam jejak digital tersebut dalam rapat persiapan supaya pekerjaan tetap berjalan.",
+        "teks": "Membiarkan panitia lain memutuskan tanpa menyampaikan temuan rekam jejak digital tersebut dalam rapat persiapan secara profesional sesuai ketentuan berlaku.",
         "poin": 3
       },
       {
@@ -3172,7 +3172,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Mengarahkannya membuka situs web pengadilan melalui ponsel pribadinya sendiri di ruang tunggu tanpa pendampingan agar situasi tetap kondusif.",
+        "teks": "Mengarahkannya membuka situs web pengadilan melalui ponsel pribadinya sendiri di ruang tunggu tanpa pendampingan",
         "poin": 3
       },
       {
@@ -3212,7 +3212,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta warga memblokir nomor penelepon tersebut saja tanpa mencatat nomor pelaku untuk ditindaklanjuti tim pengawas.",
+        "teks": "Meminta warga memblokir nomor penelepon tersebut saja tanpa mencatat nomor pelaku.",
         "poin": 4
       }
     ],
@@ -3247,7 +3247,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyerahkan formulir surat kuasa kosong lalu menyuruhnya mengurus sendiri tanda tangan anaknya dan kembali di hari lain agar situasi tetap kondusif.",
+        "teks": "Menyerahkan formulir surat kuasa kosong lalu menyuruhnya mengurus sendiri tanda tangan anaknya dan kembali di hari lain sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -3262,7 +3262,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Ikut mematikan komputer tepat saat jam tutup dan meminta kesepuluh wajib pajak tersebut datang lagi besok pagi agar situasi tetap kondusif.",
+        "teks": "Ikut mematikan komputer tepat saat jam tutup dan meminta kesepuluh wajib pajak tersebut datang lagi besok pagi",
         "poin": 1
       },
       {
@@ -3297,22 +3297,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyebutkan arah belokan secara cepat dengan istilah medis ruangan sambil terus berjalan menuju meja kerja Anda.",
+        "teks": "Menyebutkan arah belokan secara cepat dengan istilah medis ruangan sambil terus berjalan menuju meja kerja Anda sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menjelaskan letak kedua ruangan tersebut secara lisan di meja informasi tanpa mengecek kebutuhan rambu sementara koridor.",
+        "teks": "Menjelaskan letak kedua ruangan tersebut secara lisan di meja informasi tanpa mengecek kebutuhan rambu sementara koridor dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Memintanya bertanya langsung kepada petugas kebersihan atau satpam yang kebetulan melintas di sekitar koridor gedung.",
+        "teks": "Memintanya bertanya langsung kepada petugas kebersihan atau satpam yang kebetulan melintas di sekitar koridor gedung pada unit layanan.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengabaikannya karena urusan pemasangan papan petunjuk ruangan merupakan tanggung jawab bagian pemeliharaan sarana.",
+        "teks": "Mengabaikannya karena urusan pemasangan papan petunjuk ruangan merupakan tanggung jawab bagian pemeliharaan sarana secara profesional.",
         "poin": 1
       },
       {
@@ -3332,12 +3332,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menolaknya mentah-mentah dan menyuruhnya pulang mengambil fotokopi terlebih dahulu meskipun kantor hampir tutup agar situasi tetap kondusif.",
+        "teks": "Menolaknya mentah-mentah dan menyuruhnya pulang mengambil fotokopi terlebih dahulu meskipun kantor hampir tutup",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mencetak kartu pencari kerjanya tanpa memeriksa maupun menyimpan arsip salinan ijazah sebagai bukti kelengkapan berkas.",
+        "teks": "Mencetak kartu pencari kerjanya tanpa memeriksa maupun menyimpan arsip salinan ijazah sebagai bukti kelengkapan berkas secara profesional.",
         "poin": 1
       },
       {
@@ -3372,7 +3372,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menunda pemrosesan berkas selama tujuh hari penuh sesuai standar waktu maksimal tanpa mempertimbangkan kondisi darurat agar situasi tetap kondusif.",
+        "teks": "Menunda pemrosesan berkas selama tujuh hari penuh sesuai standar waktu maksimal tanpa mempertimbangkan kondisi darurat",
         "poin": 2
       },
       {
@@ -3387,7 +3387,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta klien menunggu kepastian izin sampai sore hari sambil Anda menyelesaikan seluruh pekerjaan rutin lainnya dulu.",
+        "teks": "Meminta klien menunggu kepastian izin sampai sore hari sambil Anda menyelesaikan seluruh pekerjaan rutin lainnya dulu sesuai ketentuan berlaku.",
         "poin": 4
       }
     ],
@@ -3407,7 +3407,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menyerahkan sepenuhnya urusan pencarian lokasi pengganti kepada pihak kecamatan tanpa ikut memastikan kesiapan ruang sidang.",
+        "teks": "Menyerahkan sepenuhnya urusan pencarian lokasi pengganti kepada pihak kecamatan tanpa ikut memastikan kesiapan ruang sidang dalam kerangka tugas.",
         "poin": 3
       },
       {
@@ -3442,7 +3442,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Mengajak anggota forum merujuk peraturan bersama dan membedah kronologi kasus secara objektif untuk kesepahaman tugas.",
+        "teks": "Mengajak anggota forum merujuk peraturan bersama dan membedah kronologi kasus secara objektif untuk kesepahaman tugas pada unit layanan.",
         "poin": 5
       },
       {
@@ -3472,22 +3472,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Langsung menjatuhkan denda keterlambatan maksimal tanpa berupaya memperbaiki alur informasi bersama pihak universitas.",
+        "teks": "Langsung menjatuhkan denda keterlambatan maksimal tanpa berupaya memperbaiki alur informasi bersama pihak universitas sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menyarankan pihak kampus mewajibkan seluruh mahasiswa asing datang sendiri ke kantor imigrasi setiap awal bulan agar situasi tetap kondusif.",
+        "teks": "Menyarankan pihak kampus mewajibkan seluruh mahasiswa asing datang sendiri ke kantor imigrasi setiap awal bulan dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menyalahkan staf universitas di depan mahasiswa asing karena dianggap lalai mengurus dokumen kependudukan tamunya.",
+        "teks": "Menyalahkan staf universitas di depan mahasiswa asing karena dianggap lalai mengurus dokumen kependudukan tamunya pada unit layanan.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Mengirimkan buku undang-undang keimigrasian berbahasa Indonesia kepada rektorat agar diterjemahkan sendiri oleh kampus.",
+        "teks": "Mengirimkan buku undang-undang keimigrasian berbahasa Indonesia kepada rektorat agar diterjemahkan sendiri oleh kampus secara profesional.",
         "poin": 3
       },
       {
@@ -3507,12 +3507,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengembalikan seluruh proposal kelompok tani begitu saja dan membatalkan program perluasan irigasi pada tahun anggaran ini.",
+        "teks": "Mengembalikan seluruh proposal kelompok tani begitu saja dan membatalkan program perluasan irigasi pada tahun anggaran ini sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menunggu kelompok tani belajar sendiri memperbaiki proposalnya tanpa arahan teknis dari dinas maupun penyuluh supaya pekerjaan tetap berjalan.",
+        "teks": "Menunggu kelompok tani belajar sendiri memperbaiki proposalnya tanpa arahan teknis dari dinas maupun penyuluh",
         "poin": 2
       },
       {
@@ -3547,7 +3547,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menutup sesi telepon pendengar saat itu juga dan menghentikan kerja sama siaran radio karena topiknya dianggap melenceng sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menutup sesi telepon pendengar saat itu juga dan menghentikan kerja sama siaran radio karena topiknya dianggap melenceng",
         "poin": 1
       },
       {
@@ -3577,7 +3577,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu pengadaan gedung cabang perpustakaan baru dari anggaran daerah tahun depan baru mulai melayani wilayah pinggiran.",
+        "teks": "Menunggu pengadaan gedung cabang perpustakaan baru dari anggaran daerah tahun depan baru mulai melayani wilayah pinggiran pada unit layanan.",
         "poin": 2
       },
       {
@@ -3597,7 +3597,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengajak satu sekolah favorit di tengah kota mengadakan lomba menulis esai bertema manfaat membaca bagi pelajar agar situasi tetap kondusif.",
+        "teks": "Mengajak satu sekolah favorit di tengah kota mengadakan lomba menulis esai bertema manfaat membaca bagi pelajar",
         "poin": 4
       }
     ],
@@ -3612,7 +3612,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memulangkan seluruh relawan dan tim lapangan hari itu juga tanpa menyusun penyesuaian pekerjaan yang bisa dilakukan dulu agar situasi tetap kondusif.",
+        "teks": "Memulangkan seluruh relawan dan tim lapangan hari itu juga tanpa menyusun penyesuaian pekerjaan yang bisa dilakukan dulu",
         "poin": 1
       },
       {
@@ -3647,12 +3647,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memaksa pemohon perempuan tersebut tetap berbicara langsung di meja petugas pria dengan alasan kantor negara bebas aturan adat.",
+        "teks": "Menjelaskan bahwa tata cara loket pengadilan berlaku seragam bagi seluruh pemohon guna menjaga kesamaan standar layanan sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Tetap melayaninya di meja tertutup berdua saja sambil meminta pemohon tidak perlu merasa canggung selama bertanya.",
+        "teks": "Tetap melayaninya di meja tertutup berdua saja sambil meminta pemohon tidak perlu merasa canggung selama bertanya dalam kerangka tugas.",
         "poin": 4
       },
       {
@@ -3662,7 +3662,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menyerahkan formulir tertulis saja tanpa memberikan penjelasan lisan supaya tidak terjadi percakapan canggung di loket.",
+        "teks": "Menyerahkan formulir tertulis saja tanpa memberikan penjelasan lisan supaya tidak terjadi percakapan canggung di loket secara profesional.",
         "poin": 3
       },
       {
@@ -3727,7 +3727,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menghubungi rekan yang sedang berduka untuk memaksanya segera kembali bekerja keesokan hari setelah pemakaman selesai.",
+        "teks": "Menghubungi rekan yang sedang berduka guna menanyakan kesiapannya kembali bertugas secepatnya mengingat tingginya beban kerja unit.",
         "poin": 2
       },
       {
@@ -3757,7 +3757,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Memintanya meniru persis produk kerajinan dari daerah lain yang lebih ramai pembeli tanpa mempertahankan ciri khas lokal agar situasi tetap kondusif.",
+        "teks": "Memintanya meniru persis produk kerajinan dari daerah lain yang lebih ramai pembeli tanpa mempertahankan ciri khas lokal",
         "poin": 3
       },
       {
@@ -3787,7 +3787,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Memarahinya di depan panitia lain dan melaporkannya kepada atasan sebagai pegawai yang sombong serta malas membantu.",
+        "teks": "Menegurnya secara langsung di lokasi persiapan agar bersedia turut membantu tugas teknis panitia lain.",
         "poin": 1
       },
       {
@@ -3832,7 +3832,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Menghapus seluruh kegiatan seni warga binaan saat hari kemerdekaan demi menghindari potensi keramaian di lapangan sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menghapus seluruh kegiatan seni warga binaan saat hari kemerdekaan demi menghindari potensi keramaian di lapangan pada unit layanan.",
         "poin": 2
       },
       {
@@ -3877,7 +3877,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Membiarkan saja tanpa menyapanya lagi supaya tidak terjadi perdebatan panjang mengenai kewajiban pajak dan iuran warga sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membiarkan saja tanpa menyapanya lagi supaya tidak terjadi perdebatan panjang mengenai kewajiban pajak dan iuran warga pada unit layanan.",
         "poin": 4
       }
     ],
@@ -3907,12 +3907,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menegur rekan-rekan Anda dengan suara keras tepat di hadapan tamu daerah sehingga suasana penyambutan menjadi tegang sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menegur rekan-rekan Anda dengan suara keras tepat di hadapan tamu daerah sehingga suasana penyambutan menjadi tegang",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Segera mengajak tamu masuk ke ruang rapat lebih awal supaya mereka tidak berlama-lama berinteraksi dengan rekan Anda.",
+        "teks": "Segera mengajak tamu masuk ke ruang rapat lebih awal supaya mereka tidak berlama-lama berinteraksi dengan rekan Anda secara profesional.",
         "poin": 4
       }
     ],
@@ -3937,7 +3937,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Membuang berkas perkara lama yang kertasnya sudah rapuh ke tempat daur ulang supaya tidak merepotkan tim pemindai sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Membuang berkas perkara lama yang kertasnya sudah rapuh ke tempat daur ulang supaya tidak merepotkan tim pemindai sesuai ketentuan berlaku.",
         "poin": 2
       },
       {
@@ -3997,22 +3997,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuatkan satu alamat email pribadi milik Anda untuk dipakai mendaftarkan ratusan pemohon lansia berbeda.",
+        "teks": "Membuatkan satu alamat email pribadi milik Anda untuk dipakai mendaftarkan ratusan pemohon lansia berbeda sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mencatat nama pemohon lansia di buku tulis tanpa memasukkannya ke sistem antrean sehingga data tidak terpantau pusat sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mencatat nama pemohon lansia di buku tulis tanpa memasukkannya ke sistem antrean sehingga data tidak terpantau pusat dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menolak seluruh pemohon lansia yang tidak memiliki email dan menyuruh mereka belajar membuat akun di warnet dulu.",
+        "teks": "Menolak seluruh pemohon lansia yang tidak memiliki email dan menyuruh mereka belajar membuat akun di warnet dulu pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Meminta satpam pintu depan meminjamkan ponsel pribadinya untuk mendaftarkan setiap pemohon lansia yang datang.",
+        "teks": "Meminta satpam pintu depan meminjamkan ponsel pribadinya untuk mendaftarkan setiap pemohon lansia yang datang secara profesional.",
         "poin": 3
       },
       {
@@ -4052,7 +4052,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Menyarankan guru mencoba login terus-menerus pada tengah malam saja tanpa ada koordinasi peningkatan kapasitas server.",
+        "teks": "Menyarankan guru mencoba login terus-menerus pada tengah malam saja tanpa ada koordinasi peningkatan kapasitas server secara profesional.",
         "poin": 4
       }
     ],
@@ -4072,7 +4072,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Membiarkan saja infografis tersebut penuh istilah teknis supaya laporan instansi terlihat ilmiah dan berbobot tinggi.",
+        "teks": "Tetap menjalankan tugas sesuai alur biasa infografis tersebut penuh istilah teknis supaya laporan instansi terlihat ilmiah dan berbobot tinggi.",
         "poin": 2
       },
       {
@@ -4102,7 +4102,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Ikut meneruskan tautan tersebut ke grup teman sekantor untuk menanyakan apakah ada yang mengenal panitia jalur khusus itu.",
+        "teks": "Ikut meneruskan tautan tersebut ke grup teman sekantor untuk menanyakan apakah ada yang mengenal panitia jalur khusus itu dalam kerangka tugas.",
         "poin": 1
       },
       {
@@ -4122,7 +4122,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Memperingatkan satu kerabat yang paling dekat saja lewat pesan pribadi tanpa meluruskan hoaks di grup keluarga agar situasi tetap kondusif.",
+        "teks": "Memperingatkan satu kerabat yang paling dekat saja lewat pesan pribadi tanpa meluruskan hoaks di grup keluarga",
         "poin": 4
       }
     ],
@@ -4142,12 +4142,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menggunakan fungsi standardisasi teks dan validasi unik berbasis NIK lalu melakukan verifikasi silang sebelum finalisasi.",
+        "teks": "Menggunakan fungsi standardisasi teks dan validasi unik berbasis NIK lalu melakukan verifikasi silang sebelum finalisasi pada unit layanan secara profesional.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Membiarkan saja data ganda tersebut masuk ke daftar pencairan karena mengecek ratusan baris memakan waktu terlalu lama.",
+        "teks": "Tetap menjalankan tugas sesuai alur biasa data ganda tersebut masuk ke daftar pencairan karena mengecek ratusan baris memakan waktu terlalu lama.",
         "poin": 2
       },
       {
@@ -4172,22 +4172,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Langsung pulang ke kantor dan menulis laporan bahwa pihak berperkara tidak ditemukan di alamat yang dituju.",
+        "teks": "Langsung pulang ke kantor dan menulis laporan bahwa pihak berperkara tidak ditemukan di alamat yang dituju sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menelepon kepala desa untuk membacakan isi surat panggilan saja lalu menganggap panggilan hukum telah dilaksanakan.",
+        "teks": "Menelepon kepala desa untuk membacakan isi surat panggilan saja lalu menganggap panggilan hukum telah dilaksanakan dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menitipkan surat panggilan resmi tersebut kepada pemilik warung di pinggir dermaga tanpa berita acara penyerahan sah agar situasi tetap kondusif.",
+        "teks": "Menitipkan surat panggilan resmi tersebut kepada pemilik warung di pinggir dermaga tanpa berita acara penyerahan sah pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menunda pengiriman panggilan hingga pekan depan tanpa melapor kepada panitera sehingga jadwal sidang menjadi kacau.",
+        "teks": "Menunda pengiriman panggilan hingga pekan depan tanpa melapor kepada panitera sehingga jadwal sidang menjadi kacau secara profesional.",
         "poin": 3
       },
       {
@@ -4222,7 +4222,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menerima makan malamnya saja tetapi berjanji tidak akan membocorkan informasi berkas perkara sedikit pun saat bertemu.",
+        "teks": "Menerima makan malamnya saja tetapi berjanji tidak akan membocorkan informasi berkas perkara sedikit pun saat bertemu sesuai ketentuan berlaku.",
         "poin": 3
       },
       {
@@ -4257,12 +4257,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menelepon anak tersebut selama dua menit saja lalu menggunakan sebagian besar paragraf analisis dari laporan sebelumnya agar situasi tetap kondusif.",
+        "teks": "Menelepon anak tersebut selama dua menit saja lalu menggunakan sebagian besar paragraf analisis dari laporan sebelumnya",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Meminta perpanjangan waktu sidang kepada hakim tanpa berupaya mengatur ulang jadwal kunjungan lapangan Anda lebih efisien.",
+        "teks": "Meminta perpanjangan waktu sidang kepada hakim tanpa berupaya mengatur ulang jadwal kunjungan lapangan Anda lebih efisien dalam kerangka tugas.",
         "poin": 4
       }
     ],
@@ -4277,12 +4277,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mempertimbangkan tawaran tersebut sepanjang kualitas barang yang dikirim vendor nantinya masih cukup layak dipakai kantor.",
+        "teks": "Mempertimbangkan tawaran tersebut sepanjang kualitas barang yang dikirim vendor nantinya masih cukup layak dipakai kantor pada unit layanan.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Diam saja dan tetap memasukkan perusahaan tersebut dalam penilaian normal tanpa melaporkan percobaan suap ke atasan agar situasi tetap kondusif.",
+        "teks": "Diam saja dan tetap memasukkan perusahaan tersebut dalam penilaian normal tanpa melaporkan percobaan suap ke atasan",
         "poin": 3
       },
       {
@@ -4322,7 +4322,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Mengeluh setiap hari kepada rekan kerja lain bahwa sistem kerja di subbagian ini sangat kuno dan tidak masuk akal agar situasi tetap kondusif.",
+        "teks": "Mengeluh setiap hari kepada rekan kerja lain bahwa sistem kerja di subbagian ini sangat kuno dan tidak masuk akal",
         "poin": 1
       },
       {
@@ -4347,22 +4347,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti perintah atasan sepenuhnya dengan melewatkan uji lapangan agar karier Anda di dinas tetap aman dan lancar.",
+        "teks": "Mengikuti perintah atasan sepenuhnya dengan melewatkan uji lapangan agar karier Anda di dinas tetap aman dan lancar sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menunda penyelesaian berkas proyek tersebut selama berbulan-bulan tanpa menjelaskan alasan teknisnya kepada atasan.",
+        "teks": "Menunda penyelesaian berkas proyek tersebut selama berbulan-bulan tanpa menjelaskan alasan teknisnya kepada atasan dalam kerangka tugas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Meminta atasan menandatangani sendiri seluruh berita acara verifikasi sementara Anda menolak mencantumkan nama di tim.",
+        "teks": "Meminta atasan menandatangani sendiri seluruh berita acara verifikasi sementara Anda menolak mencantumkan nama di tim pada unit layanan.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengisi formulir hasil uji lapangan secara fiktif di meja kantor seolah-olah tim sudah turun memeriksa lokasi proyek.",
+        "teks": "Mengisi formulir hasil uji lapangan secara fiktif di meja kantor seolah-olah tim sudah turun memeriksa lokasi proyek secara profesional.",
         "poin": 2
       },
       {
@@ -4387,7 +4387,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Menjawab permintaan atasan bahwa bahan klarifikasi baru bisa disiapkan hari Senin pagi saat jam kerja reguler dimulai.",
+        "teks": "Menjawab permintaan atasan bahwa bahan klarifikasi baru bisa disiapkan hari Senin pagi saat jam kerja reguler dimulai dalam kerangka tugas.",
         "poin": 2
       },
       {
@@ -4402,7 +4402,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Meminta rekan humas yang rumahnya paling dekat dengan kantor cabang saja yang menangani krisis komunikasi tersebut agar situasi tetap kondusif.",
+        "teks": "Meminta rekan humas yang rumahnya paling dekat dengan kantor cabang saja yang menangani krisis komunikasi tersebut",
         "poin": 4
       }
     ],
@@ -4422,7 +4422,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Memberikan nilai sempurna kepadanya demi menjaga persahabatan dan menghindari rasa tidak enak saat bertemu di kantor sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Memberikan nilai sempurna kepadanya demi menjaga persahabatan dan menghindari rasa tidak enak saat bertemu di kantor",
         "poin": 1
       },
       {
@@ -4437,7 +4437,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Memberinya nilai tinggi namun menulis catatan keluhan tentang keterlambatannya di balik lembar terpisah untuk atasan.",
+        "teks": "Memberinya nilai tinggi namun menulis catatan keluhan tentang keterlambatannya di balik lembar terpisah untuk atasan pada unit layanan.",
         "poin": 4
       }
     ],
@@ -4462,7 +4462,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Membaca selebaran tersebut lalu ikut mendiskusikan isinya secara terbuka dengan para pengunjung sidang di ruang tunggu agar situasi tetap kondusif.",
+        "teks": "Membaca selebaran tersebut lalu ikut mendiskusikan isinya secara terbuka dengan para pengunjung sidang di ruang tunggu",
         "poin": 1
       },
       {
@@ -4522,22 +4522,22 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengembalikan buku catatan itu ke bawah bantal karena menganggap gambar simbol tersebut hanya coretan iseng belaka.",
+        "teks": "Mengembalikan buku catatan itu ke bawah bantal karena menganggap gambar simbol tersebut hanya coretan iseng belaka sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menyimpan buku catatan tersebut di loker pribadi Anda sambil menunggu jadwal razia gabungan bulan depan demi menjaga suasana kerja yang nyaman.",
+        "teks": "Menyimpan buku catatan tersebut di loker pribadi Anda sambil menunggu jadwal razia gabungan bulan depan dalam kerangka tugas pada unit layanan.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Membuang buku catatan ke tempat sampah tanpa melakukan pemeriksaan lanjutan tentang dari mana ajaran itu berasal.",
+        "teks": "Membuang buku catatan ke tempat sampah tanpa melakukan pemeriksaan lanjutan tentang dari mana ajaran itu berasal pada unit layanan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menanyakan langsung kepada warga binaan sambil memarahinya di depan penghuni kamar lain tanpa melapor ke atasan.",
+        "teks": "Menanyakan langsung kepada warga binaan sambil memarahinya di depan penghuni kamar lain tanpa melapor ke atasan secara profesional.",
         "poin": 3
       },
       {
@@ -4572,7 +4572,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Merekam sikapnya secara diam-diam lalu menyebarkan videonya ke media sosial agar segera viral dan dipecat publik.",
+        "teks": "Merekam sikapnya secara diam-diam lalu menyebarkan videonya ke media sosial agar segera viral dan dipecat publik pada unit layanan.",
         "poin": 3
       },
       {
@@ -4597,7 +4597,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Tetap mencairkan dana hibah karena kelompok tersebut memiliki massa besar di daerah dan dekat dengan beberapa tokoh lokal.",
+        "teks": "Tetap mencairkan dana hibah karena kelompok tersebut memiliki massa besar di daerah dan dekat dengan beberapa tokoh lokal secara profesional.",
         "poin": 1
       },
       {
@@ -4612,7 +4612,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Mengurangi nominal dana hibah yang diajukan menjadi setengahnya saja supaya risikonya dianggap tidak terlalu besar sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Mengurangi nominal dana hibah yang diajukan menjadi setengahnya saja supaya risikonya dianggap tidak terlalu besar",
         "poin": 4
       }
     ],
@@ -4632,12 +4632,12 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "B",
-        "teks": "Langsung memutus hubungan pertemanan dengan tetangga tersebut tanpa berupaya memberi pemahaman hukum yang benar agar situasi tetap kondusif.",
+        "teks": "Langsung memutus hubungan pertemanan dengan tetangga tersebut tanpa berupaya memberi pemahaman hukum yang benar",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Ikut mendukung ajakan aksi anarkis tersebut supaya dianggap sebagai aparatur yang paling membela kepentingan rakyat kecil.",
+        "teks": "Ikut mendukung ajakan aksi anarkis tersebut supaya dianggap sebagai aparatur yang paling membela kepentingan rakyat kecil sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
@@ -4662,7 +4662,7 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghiraukannya karena penggalangan dana tersebut memakai label kemanusiaan sehingga niatnya pasti baik sebagai bentuk kehati-hatian dalam menjalankan tugas.",
+        "teks": "Menghiraukannya karena penggalangan dana tersebut memakai label kemanusiaan sehingga niatnya pasti baik",
         "poin": 1
       },
       {
@@ -4697,12 +4697,12 @@ window.DATA_TKP_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Membiarkan materi diskriminatif tersebut berlalu tanpa pelurusan supaya tamu pembicara tidak merasa tersinggung.",
+        "teks": "Membiarkan materi diskriminatif tersebut berlalu tanpa pelurusan supaya tamu pembicara tidak merasa tersinggung sesuai ketentuan berlaku.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mencatat ucapan pembina tamu tersebut dalam notulen tanpa pernah mengklarifikasi kekeliruannya di hadapan peserta.",
+        "teks": "Mencatat ucapan pembina tamu tersebut dalam notulen tanpa pernah mengklarifikasi kekeliruannya di hadapan peserta dalam kerangka tugas.",
         "poin": 4
       },
       {
@@ -4712,7 +4712,7 @@ window.DATA_TKP_GRATIS = [
       },
       {
         "label": "D",
-        "teks": "Menyampaikan ketidaksetujuan Anda hanya kepada dua orang siswa setelah acara selesai di luar ruang pertemuan.",
+        "teks": "Menyampaikan ketidaksetujuan Anda hanya kepada dua orang siswa setelah acara selesai di luar ruang pertemuan secara profesional.",
         "poin": 3
       },
       {
