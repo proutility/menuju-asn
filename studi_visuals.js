@@ -75,7 +75,7 @@ window.getStudiVisualHtml = function (topicId) {
                 <rect x="14" y="12" width="612" height="191" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
                 <!-- Perisai Tengah + Lambang Garuda Pancasila -->
                 <path d="M320 22 L380 42 L370 118 C365 148 342 168 320 179 C298 168 275 148 270 118 L260 42 Z" fill="#0f2847" stroke="#f59e0b" stroke-width="3" class="studi-pulse"/>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="292" y="38" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
+                <image href="./assets/studi/garuda_pancasila.svg" x="292" y="38" width="56" height="56" preserveAspectRatio="xMidYMid meet"/>
                 <text x="320" y="114" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">BELA NEGARA</text>
                 <text x="320" y="132" text-anchor="middle" fill="#93c5fd" font-size="10" font-weight="700">Pasal 27 (3)</text>
 
@@ -112,15 +112,15 @@ window.getStudiVisualHtml = function (topicId) {
                     <clipPath id="clipSoekarno"><circle cx="525" cy="96" r="24"/></clipPath>
                 </defs>
                 <rect x="14" y="12" width="612" height="206" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="48" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
+                <image href="./assets/studi/garuda_pancasila.svg" x="48" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
                 <text x="320" y="39" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">TIMELINE PERUMUSAN PANCASILA (BPUPKI SIDANG I • 1945)</text>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/National_emblem_of_Indonesia_Garuda_Pancasila.svg" x="564" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
+                <image href="./assets/studi/garuda_pancasila.svg" x="564" y="20" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>
 
                 <line x1="70" y1="96" x2="570" y2="96" stroke="#d97706" stroke-width="4" stroke-dasharray="8 4" class="studi-dash-flow"/>
 
                 <!-- Moh. Yamin -->
                 <circle cx="115" cy="96" r="26" fill="#0f2847" stroke="#f59e0b" stroke-width="2.5"/>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Yamin_(1954).jpg?width=200" x="91" y="72" width="48" height="48" clip-path="url(#clipYamin)" preserveAspectRatio="xMidYMid slice"/>
+                <image href="./assets/studi/moh_yamin.jpg" x="91" y="72" width="48" height="48" clip-path="url(#clipYamin)" preserveAspectRatio="xMidYMid slice"/>
                 <rect x="78" y="54" width="74" height="16" rx="8" fill="#0f2847"/><text x="115" y="65" text-anchor="middle" fill="#fde047" font-size="9" font-weight="800">29 MEI 1945</text>
                 <rect x="30" y="130" width="170" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
                 <text x="115" y="150" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Moh. Yamin</text>
@@ -129,7 +129,7 @@ window.getStudiVisualHtml = function (topicId) {
 
                 <!-- Prof. Soepomo -->
                 <circle cx="320" cy="96" r="26" fill="#0f2847" stroke="#f59e0b" stroke-width="2.5"/>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Soepomo.jpg?width=200" x="296" y="72" width="48" height="48" clip-path="url(#clipSoepomo)" preserveAspectRatio="xMidYMid slice"/>
+                <image href="./assets/studi/soepomo.jpg" x="296" y="72" width="48" height="48" clip-path="url(#clipSoepomo)" preserveAspectRatio="xMidYMid slice"/>
                 <rect x="283" y="54" width="74" height="16" rx="8" fill="#0f2847"/><text x="320" y="65" text-anchor="middle" fill="#fde047" font-size="9" font-weight="800">31 MEI 1945</text>
                 <rect x="235" y="130" width="170" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
                 <text x="320" y="150" text-anchor="middle" fill="#0f2847" font-size="11" font-weight="800">Prof. Soepomo</text>
@@ -138,7 +138,7 @@ window.getStudiVisualHtml = function (topicId) {
 
                 <!-- Ir. Soekarno -->
                 <circle cx="525" cy="96" r="27" fill="#d97706" stroke="#0f2847" stroke-width="2.5" class="studi-pulse"/>
-                <image href="https://commons.wikimedia.org/wiki/Special:FilePath/Presiden_Sukarno_(3x4_cropped).jpg?width=200" x="501" y="72" width="48" height="48" clip-path="url(#clipSoekarno)" preserveAspectRatio="xMidYMid slice"/>
+                <image href="./assets/studi/soekarno.jpg" x="501" y="72" width="48" height="48" clip-path="url(#clipSoekarno)" preserveAspectRatio="xMidYMid slice"/>
                 <rect x="488" y="54" width="74" height="16" rx="8" fill="#d97706"/><text x="525" y="65" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="900">1 JUNI 1945</text>
                 <rect x="440" y="130" width="170" height="72" rx="10" fill="#0f2847" stroke="#f59e0b"/>
                 <text x="525" y="150" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Ir. Soekarno</text>

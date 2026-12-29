@@ -324,15 +324,7 @@ function updateAuthUI(user) {
         if (typeof window.maybeStartFirstLoginTour === 'function') {
             window.maybeStartFirstLoginTour(user);
         }
-        if (typeof window.renderArenaSavedRooms === 'function') {
-            window.renderArenaSavedRooms();
-        }
-        if (typeof window.renderArenaLeaderboardHistory === 'function') {
-            window.renderArenaLeaderboardHistory();
-        }
-        if (typeof startInvitePopupListener === 'function') {
-            startInvitePopupListener(user);
-        }
+        // CBT Arena masih Coming Soon: hemat Firebase reads/onSnapshot dengan menonaktifkan listener arena saat login
     } else {
         document.body.classList.remove('admin-unlock-copy');
         if (window.invitePopupUnsubscribe) {
@@ -503,19 +495,44 @@ window.switchAppView = (viewName) => {
     } else if (viewName === 'beranda') {
         if (typeof window.renderSavedExamsOnBeranda === 'function') window.renderSavedExamsOnBeranda();
         if (typeof window.renderBerandaProgressPanel === 'function') window.renderBerandaProgressPanel();
+    } else if (viewName === 'cat') {
+        if (typeof window.ensureDataBundleLoaded === 'function') {
+            window.ensureDataBundleLoaded('cat').then(() => {
+                if (typeof window.renderTwk40PaketCards === 'function') window.renderTwk40PaketCards();
+                if (typeof window.renderTiu40PaketCards === 'function') window.renderTiu40PaketCards();
+                if (typeof window.renderTkp40PaketCards === 'function') window.renderTkp40PaketCards();
+            });
+        }
+    } else if (viewName === 'tryout') {
+        if (typeof window.ensureDataBundleLoaded === 'function') {
+            window.ensureDataBundleLoaded('tryout').then(() => {
+                if (typeof window.renderTryoutPaketCards === 'function') window.renderTryoutPaketCards();
+            });
+        }
     } else if (viewName === 'brankas' && typeof window.renderBrankasPembahasan === 'function') {
-        window.renderBrankasPembahasan();
+        window.ensureDataBundleLoaded('all').then(() => window.renderBrankasPembahasan());
     } else if (viewName === 'cbt') {
-        if (typeof window.renderArenaSavedRooms === 'function') window.renderArenaSavedRooms();
-        if (typeof window.renderArenaLeaderboardHistory === 'function') window.renderArenaLeaderboardHistory();
+        // CBT Arena masih Coming Soon — tidak perlu menarik data Firestore
     } else if (viewName === 'studi') {
         if (typeof window.syncPusatStudiButtons === 'function') window.syncPusatStudiButtons();
     } else if (viewName === 'diskusi') {
         if (typeof window.loadRiwayatPengaduanSaya === 'function') window.loadRiwayatPengaduanSaya();
     } else if (viewName === 'toefl') {
-        if (typeof window.renderToeflPaketCards === 'function') window.renderToeflPaketCards();
+        if (typeof window.ensureDataBundleLoaded === 'function') {
+            window.ensureDataBundleLoaded('toefl').then(() => {
+                if (typeof window.renderToeflPaketCards === 'function') window.renderToeflPaketCards();
+            });
+        } else if (typeof window.renderToeflPaketCards === 'function') {
+            window.renderToeflPaketCards();
+        }
     } else if (viewName === 'pdf-library') {
-        if (typeof window.renderPdfLibraryView === 'function') window.renderPdfLibraryView();
+        if (typeof window.ensureDataBundleLoaded === 'function') {
+            window.ensureDataBundleLoaded('all').then(() => {
+                if (typeof window.renderPdfLibraryView === 'function') window.renderPdfLibraryView();
+            });
+        } else if (typeof window.renderPdfLibraryView === 'function') {
+            window.renderPdfLibraryView();
+        }
     } else if (viewName === 'keranjang') {
         if (typeof window.renderKeranjangView === 'function') window.renderKeranjangView();
     } else if (viewName === 'cakim-cha' || viewName === 'cakim-chu' || viewName === 'cakim-cht') {
@@ -1709,6 +1726,10 @@ window.loadQuestionOverridesFromCloud = async () => {
     } catch (_) {}
 
     try {
+        const lastFetchTs = Number(localStorage.getItem('menuju_asn_q_overrides_ts') || 0);
+        if (lastFetchTs && (Date.now() - lastFetchTs) < 15 * 60 * 1000) {
+            return;
+        }
         const snap = await getDocs(collection(db, COLLECTIONS.PACKAGES));
         snap.forEach(d => {
             if (d.id.startsWith('q_override_')) {
@@ -1720,6 +1741,7 @@ window.loadQuestionOverridesFromCloud = async () => {
         });
         try {
             localStorage.setItem('menuju_asn_q_overrides_v1', JSON.stringify(window.adminQuestionOverrides));
+            localStorage.setItem('menuju_asn_q_overrides_ts', String(Date.now()));
         } catch (_) {}
         const badge = document.getElementById('ccBankOverrideBadge');
         if (badge) {
@@ -2582,7 +2604,21 @@ window.renderSavedExamsOnBeranda = () => {
     `;
 };
 
-window.mulaiSingleplayer = (tipe, paketNo = null, forceMode = null) => {
+window.mulaiSingleplayer = async (tipe, paketNo = null, forceMode = null) => {
+    const gratisTypes = ['twk_gratis', 'tiu_gratis', 'tkp_gratis'];
+    if (!gratisTypes.includes(tipe) && typeof window.ensureDataBundleLoaded === 'function') {
+        const needBundle = tipe === 'toefl' ? 'toefl' : (tipe === 'tryout_akbar' || tipe === 'tryout_gratis' ? 'tryout' : 'cat');
+        const hasLoaded = (needBundle === 'toefl' && Array.isArray(window.DATA_TOEFL) && window.DATA_TOEFL.length)
+            || (needBundle === 'tryout' && Array.isArray(window.DATA_TRYOUT_AKBAR) && Array.isArray(window.DATA_SKD_CPNS))
+            || (needBundle === 'cat' && Array.isArray(window.DATA_SKD_CPNS) && window.DATA_SKD_CPNS.length);
+        if (!hasLoaded) {
+            if (typeof Swal !== 'undefined') {
+                Swal.fire({ title: 'Memuat Bank Soal...', text: 'Menyiapkan paket soal pilihanmu', allowOutsideClick: false, didOpen: () => Swal.showLoading() });
+            }
+            await window.ensureDataBundleLoaded(needBundle);
+            if (typeof Swal !== 'undefined') Swal.close();
+        }
+    }
     window.isInstantReviewMode = false;
     let rawData = window.DATA_SKD_CPNS || [];
     let title = 'Latihan Soal SKD';
@@ -7711,13 +7747,19 @@ function renderNewsCardHtml(n) {
 window.loadPusatBerita = async () => {
     const userListEl = document.getElementById('pusatBeritaList');
     const adminListEl = document.getElementById('ccNewsAdminList');
-    let adminItems = [];
-    try {
-        const snap = await getDocs(query(collection(db, 'cpns_news'), limit(30)));
-        snap.forEach(d => adminItems.push({ id: d.id, ...d.data() }));
-        adminItems.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
-    } catch (err) {
-        console.warn('Gagal mengambil berita Firestore, menampilkan berita kurasi default:', err?.message);
+    let adminItems = Array.isArray(window._cpnsNewsCache) ? window._cpnsNewsCache : [];
+    const now = Date.now();
+    if (!window._cpnsNewsCacheTs || (now - window._cpnsNewsCacheTs) >= 5 * 60 * 1000) {
+        adminItems = [];
+        try {
+            const snap = await getDocs(query(collection(db, 'cpns_news'), limit(15)));
+            snap.forEach(d => adminItems.push({ id: d.id, ...d.data() }));
+            adminItems.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+            window._cpnsNewsCache = adminItems;
+            window._cpnsNewsCacheTs = now;
+        } catch (err) {
+            console.warn('Gagal mengambil berita Firestore, menampilkan berita kurasi default:', err?.message);
+        }
     }
 
     const adminUrls = new Set(adminItems.map(item => (item.url || '').trim()));
@@ -9435,6 +9477,10 @@ window.switchPdfSubtesTab = (sub, btnEl) => {
     window.activePdfSubtesTab = sub || 'twk';
     document.querySelectorAll('#pdfSubtesTabs .filter-chip').forEach(b => b.classList.remove('active'));
     if (btnEl) btnEl.classList.add('active');
+    if (typeof window.ensureDataBundleLoaded === 'function') {
+        const bKey = (sub === 'toefl') ? 'toefl' : 'cat';
+        window.ensureDataBundleLoaded(bKey).then(() => window.renderPdfLibraryView());
+    }
     window.renderPdfLibraryView();
 };
 
@@ -9624,9 +9670,14 @@ window.renderPdfLibraryView = () => {
     `).join('');
 };
 
-window.unduhPdfPaket = (sourceKey, withPembahasan = false) => {
+window.unduhPdfPaket = async (sourceKey, withPembahasan = false) => {
     if (!isPlatinumOrAdminUser()) {
         return window.bukaModalUpgrade('Download PDF Materi & Soal', 'Paket Platinum (Rp 99.000)');
+    }
+
+    if (typeof window.ensureDataBundleLoaded === 'function' && !String(sourceKey || '').includes('gratis')) {
+        const bKey = String(sourceKey || '').startsWith('toefl_') ? 'toefl' : 'cat';
+        await window.ensureDataBundleLoaded(bKey);
     }
 
     const pkg = getQuestionsForPdfSourceKey(sourceKey);
@@ -11458,4 +11509,41 @@ window.syncUpgradePackageButtons = () => {
             btn.textContent = t.defaultText;
         }
     });
+};
+
+// ==========================================
+// LAZY-LOADER DATA BANK SOAL (HEMAT ~25 MB INITIAL LOAD)
+// ==========================================
+window._loadedScriptPromises = window._loadedScriptPromises || {};
+window._loadScriptOnce = (src) => {
+    if (window._loadedScriptPromises[src]) return window._loadedScriptPromises[src];
+    window._loadedScriptPromises[src] = new Promise((resolve) => {
+        const s = document.createElement('script');
+        s.src = src;
+        s.async = true;
+        s.onload = () => resolve(true);
+        s.onerror = () => {
+            console.warn('Gagal memuat modul:', src);
+            resolve(false);
+        };
+        document.body.appendChild(s);
+    });
+    return window._loadedScriptPromises[src];
+};
+
+window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
+    const v = '2.9.22';
+    const map = {
+        cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
+        tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],
+        toefl: [`data_toefl.js?v=${v}`]
+    };
+    const files = bundleKey === 'all'
+        ? [...new Set([...map.cat, ...map.tryout, ...map.toefl])]
+        : (map[bundleKey] || map.cat);
+    await Promise.all(files.map(f => window._loadScriptOnce(f)));
+    if (window.adminQuestionOverrides && typeof applyQuestionOverrideInMemory === 'function') {
+        Object.entries(window.adminQuestionOverrides).forEach(([qId, data]) => applyQuestionOverrideInMemory(qId, data));
+    }
+    return true;
 };
