@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.12">
+    <link rel="stylesheet" href="style.css?v=2.9.13">
 </head>
 <body>
 
@@ -479,11 +479,30 @@
     <div id="lobbySection" class="app-shell" style="display:none;">
         <!-- SIDEBAR NAVIGASI (DESKTOP) -->
         <aside class="app-sidebar" id="appSidebar">
-            <div class="sidebar-head-row">
+            <div class="sidebar-exec-head">
+                <div class="sidebar-exec-brand-row">
+                    <div class="sidebar-exec-brand">
+                        <img src="logo%20menuju%20asn.png" alt="Logo" />
+                        <div>
+                            <strong>MENUJU ASN</strong>
+                            <span>SKD • TOEFL • CAKIM</span>
+                        </div>
+                    </div>
+                    <button type="button" class="sidebar-collapse-btn" id="sidebarCollapseBtn" onclick="window.toggleSidebarCollapse()" title="Minimize Menu" aria-label="Minimize Menu">
+                        <i class="fas fa-angles-left"></i>
+                    </button>
+                </div>
+                <div class="sidebar-exec-user" onclick="window.bukaModalProfilPeserta()" title="Klik untuk ubah profil">
+                    <img id="sidebarExecAvatar" src="https://ui-avatars.com/api/?name=ASN" alt="Avatar" />
+                    <div style="min-width:0; flex:1;">
+                        <div id="sidebarExecName" class="sidebar-exec-uname">Pejuang ASN</div>
+                        <div id="sidebarExecEmail" class="sidebar-exec-uemail">-</div>
+                        <span id="sidebarExecTier" class="sidebar-exec-utier">FREE</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-head-row" style="display:none;">
                 <div class="sidebar-group-label">MENU UTAMA</div>
-                <button type="button" class="sidebar-collapse-btn" id="sidebarCollapseBtn" onclick="window.toggleSidebarCollapse()" title="Minimize Menu" aria-label="Minimize Menu">
-                    <i class="fas fa-angles-left"></i>
-                </button>
             </div>
             <nav class="sidebar-nav">
                 <button class="sidebar-item active" data-view="beranda" onclick="window.switchAppView('beranda')">
@@ -491,16 +510,19 @@
                 </button>
                 <button class="sidebar-item" data-view="cat" onclick="window.switchAppView('cat')">
                     <i class="fas fa-laptop-code"></i><span>Simulasi CAT</span>
+                    <span class="sidebar-count-pill">279</span>
                 </button>
                 <button class="sidebar-item" data-view="tryout" onclick="window.switchAppView('tryout')">
                     <i class="fas fa-clipboard-check"></i><span>Tryout SKD</span>
+                    <span class="sidebar-count-pill">16</span>
                 </button>
                 <button class="sidebar-item" data-view="cbt" onclick="window.switchAppView('cbt')">
                     <i class="fas fa-users"></i><span>CBT Arena</span>
                 </button>
                 <div class="sidebar-sub-label">BELAJAR &amp; MATERI</div>
                 <button class="sidebar-item" data-view="brankas" onclick="window.switchAppView('brankas')">
-                    <i class="fas fa-vault"></i><span>Brankas Pembahasan</span>
+                    <i class="fas fa-vault"></i><span>Brankas &amp; Draf</span>
+                    <span id="sidebarDraftCountPill" class="sidebar-count-pill draft" style="display:none;">0</span>
                 </button>
                 <button class="sidebar-item" data-view="studi" onclick="window.switchAppView('studi')">
                     <i class="fas fa-graduation-cap"></i><span>Pusat Studi ASN</span>
@@ -550,10 +572,35 @@
                     Lihat Paket &amp; Upgrade
                 </button>
             </div>
+            <div class="sidebar-exec-footer">
+                <span class="sidebar-ver-pill">v2.9.13</span>
+                <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
+                    <i class="fas fa-broom"></i> Bersihkan Cache
+                </button>
+            </div>
         </aside>
 
         <!-- KONTEN UTAMA -->
         <main class="app-main">
+            <!-- TOP EXECUTIVE TOOLBAR -->
+            <div class="exec-top-toolbar" id="execTopToolbar">
+                <div class="exec-search-wrap">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="execQuickSearchInput" placeholder="Cari paket TWK, TIU, TKP, atau Tryout..." onkeydown="if(event.key==='Enter'){window.execQuickSearchGo(this.value);}" />
+                </div>
+                <div class="exec-toolbar-actions">
+                    <button type="button" class="exec-pill-btn primary" onclick="window.switchAppView('cbt')">
+                        <i class="fas fa-plus-circle"></i> Bikin Room
+                    </button>
+                    <button type="button" class="exec-pill-btn" onclick="window.switchAppView('cbt')">
+                        <i class="fas fa-sign-in-alt"></i> Gabung
+                    </button>
+                    <button type="button" class="exec-pill-btn navy" onclick="window.switchAppView('studi')">
+                        <i class="fas fa-graduation-cap"></i> Pusat Studi
+                    </button>
+                </div>
+            </div>
+
             <!-- VIEW 1: BERANDA -->
             <section id="view-beranda" class="app-view active">
                 <!-- WELCOME BANNER -->
@@ -585,95 +632,108 @@
                     </div>
                 </div>
 
-                <!-- 4 KARTU RINGKASAN CEPAT -->
-                <div class="dash-kpi-grid">
-                    <div class="dash-kpi-card" onclick="window.switchAppView('cat')">
-                        <div class="kpi-icon blue"><i class="fas fa-layer-group"></i></div>
-                        <div>
-                            <div class="kpi-label">Bank Soal</div>
-                            <div class="kpi-value">9.999++</div>
-                            <div class="kpi-sub">10.780 Soal • 270 Paket</div>
-                        </div>
-                    </div>
-                    <div class="dash-kpi-card" onclick="window.switchAppView('brankas')">
-                        <div class="kpi-icon green"><i class="fas fa-check-double"></i></div>
-                        <div>
-                            <div class="kpi-label">Brankas Pembahasan</div>
-                            <div class="kpi-value">Siap Review</div>
-                            <div class="kpi-sub">Benar, Salah &amp; Nilai</div>
-                        </div>
-                    </div>
-                    <div class="dash-kpi-card" onclick="window.switchAppView('cbt')">
-                        <div class="kpi-icon purple"><i class="fas fa-trophy"></i></div>
-                        <div>
-                            <div class="kpi-label">CBT Arena</div>
-                            <div class="kpi-value">Kode 5 Digit</div>
-                            <div class="kpi-sub">Live Tie-Breaker BKN</div>
-                        </div>
-                    </div>
-                    <div class="dash-kpi-card" onclick="window.switchAppView('upgrade')">
-                        <div class="kpi-icon gold"><i class="fas fa-crown"></i></div>
-                        <div>
-                            <div class="kpi-label">Paket Aktif</div>
-                            <div class="kpi-value" id="kpiTierValue">FREE</div>
-                            <div class="kpi-sub">Klik untuk Upgrade</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- LANGKAH PERTAMA PENGGUNA BARU (1-KLIK COBA GRATIS) -->
-                <div class="beranda-quickstart-card" id="berandaFirstTimeGuide">
-                    <div class="bqs-head">
-                        <div>
-                            <span class="bqs-pill"><i class="fas fa-bolt"></i> MULAI CEPAT • GRATIS TANPA SYARAT</span>
-                            <h3>Baru Pertama Kali? Langsung Jajal 1 Paket Gratis di Sini!</h3>
-                            <p><strong>Simulasi CAT</strong> untuk latihan fokus per subtes, <strong>Tryout SKD</strong> untuk ujian gabungan 110 soal, dan <strong>CBT Arena</strong> untuk duel bareng teman.</p>
-                        </div>
-                    </div>
-                    <div class="bqs-btn-row">
-                        <button type="button" class="bqs-btn twk" onclick="window.mulaiSingleplayer('twk_gratis', 1)">
-                            <i class="fas fa-landmark"></i> Coba TWK Gratis #1 (30 Soal)
-                        </button>
-                        <button type="button" class="bqs-btn tiu" onclick="window.mulaiSingleplayer('tiu_gratis', 1)">
-                            <i class="fas fa-brain"></i> Coba TIU Gratis #1 (35 Soal)
-                        </button>
-                        <button type="button" class="bqs-btn tkp" onclick="window.mulaiSingleplayer('tkp_gratis', 1)">
-                            <i class="fas fa-user-check"></i> Coba TKP Gratis #1 (45 Soal)
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARGET SKOR & GRAFIK TREN NILAI -->
-                <div id="berandaProgressPanel" class="beranda-progress-panel"></div>
-
-                <!-- AKSES CEPAT FITUR UNGGULAN -->
-                <div class="dash-section-head">
-                    <h3><i class="fas fa-compass" style="color:var(--primary);"></i> Mulai dari Mana Hari Ini?</h3>
-                    <span>Pilih jalur latihan sesuai targetmu</span>
-                </div>
-                <div class="dash-quick-grid">
-                    <div class="quick-action-card" onclick="window.switchAppView('cat')">
-                        <div class="qa-badge free">CAT MANDIRI</div>
-                        <h4>Tryout &amp; Drill Subtes</h4>
-                        <p>Simulasi 100 menit (110 soal) atau latihan cepat per subtes TWK, TIU, TKP.</p>
-                        <span class="qa-link">Buka Paket Soal <i class="fas fa-arrow-right"></i></span>
-                    </div>
-                    <div class="quick-action-card" onclick="window.switchAppView('cbt')">
-                        <div class="qa-badge cbt">CBT MULTIPLAYER</div>
-                        <h4>Bikin / Gabung Room Arena</h4>
-                        <p>Adu cepat &amp; akurat bareng teman dengan kapasitas sesuai paket (Bronze 2 / Silver 3 / Gold 4 peserta).</p>
-                        <span class="qa-link">Masuk CBT Arena <i class="fas fa-arrow-right"></i></span>
-                    </div>
-                    <div class="quick-action-card" onclick="window.switchAppView('studi')">
-                        <div class="qa-badge gold">KHUSUS GOLD</div>
-                        <h4>Pusat Studi ASN &amp; Remedial</h4>
-                        <p>Pelajari materi kisi-kisi BKN dan coba lagi soal-soal yang masih salah.</p>
-                        <span class="qa-link">Buka Pusat Studi <i class="fas fa-arrow-right"></i></span>
-                    </div>
-                </div>
-
                 <!-- PROGRES TERSIMPAN (MODE SAVE) -->
-                <div id="savedExamsBerandaSection" style="display:none; margin-top:24px;"></div>
+                <div id="savedExamsBerandaSection" style="display:none; margin-bottom:18px;"></div>
+
+                <!-- 3 TAB WORKSPACE BERANDA (CLEAN EXECUTIVE STYLE) -->
+                <div class="beranda-exec-tabs" id="berandaExecTabs">
+                    <button type="button" class="beranda-tab-btn active" data-btab="quickstart" onclick="window.switchBerandaTab('quickstart')">
+                        <i class="fas fa-bolt"></i> Mulai Cepat
+                    </button>
+                    <button type="button" class="beranda-tab-btn" data-btab="progress" onclick="window.switchBerandaTab('progress')">
+                        <i class="fas fa-chart-line"></i> Progres &amp; KPI
+                    </button>
+                    <button type="button" class="beranda-tab-btn" data-btab="explore" onclick="window.switchBerandaTab('explore')">
+                        <i class="fas fa-compass"></i> Jalur Latihan
+                    </button>
+                </div>
+
+                <div id="berandaTab-quickstart" class="beranda-tab-panel active">
+                    <!-- LANGKAH PERTAMA PENGGUNA BARU (1-KLIK COBA GRATIS) -->
+                    <div class="beranda-quickstart-card" id="berandaFirstTimeGuide">
+                        <div class="bqs-head">
+                            <div>
+                                <span class="bqs-pill"><i class="fas fa-bolt"></i> MULAI CEPAT • GRATIS TANPA SYARAT</span>
+                                <h3>Baru Pertama Kali? Langsung Jajal 1 Paket Gratis di Sini!</h3>
+                                <p><strong>Simulasi CAT</strong> untuk latihan fokus per subtes, <strong>Tryout SKD</strong> untuk ujian gabungan 110 soal, dan <strong>CBT Arena</strong> untuk duel bareng teman.</p>
+                            </div>
+                        </div>
+                        <div class="bqs-btn-row">
+                            <button type="button" class="bqs-btn twk" onclick="window.mulaiSingleplayer('twk_gratis', 1)">
+                                <i class="fas fa-landmark"></i> Coba TWK Gratis #1 (30 Soal)
+                            </button>
+                            <button type="button" class="bqs-btn tiu" onclick="window.mulaiSingleplayer('tiu_gratis', 1)">
+                                <i class="fas fa-brain"></i> Coba TIU Gratis #1 (35 Soal)
+                            </button>
+                            <button type="button" class="bqs-btn tkp" onclick="window.mulaiSingleplayer('tkp_gratis', 1)">
+                                <i class="fas fa-user-check"></i> Coba TKP Gratis #1 (45 Soal)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="berandaTab-progress" class="beranda-tab-panel" style="display:none;">
+                    <!-- 4 KARTU RINGKASAN CEPAT -->
+                    <div class="dash-kpi-grid" style="margin-bottom:16px;">
+                        <div class="dash-kpi-card" onclick="window.switchAppView('cat')">
+                            <div class="kpi-icon blue"><i class="fas fa-layer-group"></i></div>
+                            <div>
+                                <div class="kpi-label">Bank Soal</div>
+                                <div class="kpi-value">9.999++</div>
+                                <div class="kpi-sub">10.780 Soal • 270 Paket</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card" onclick="window.switchAppView('brankas')">
+                            <div class="kpi-icon green"><i class="fas fa-check-double"></i></div>
+                            <div>
+                                <div class="kpi-label">Brankas Pembahasan</div>
+                                <div class="kpi-value">Siap Review</div>
+                                <div class="kpi-sub">Benar, Salah &amp; Nilai</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card" onclick="window.switchAppView('cbt')">
+                            <div class="kpi-icon purple"><i class="fas fa-trophy"></i></div>
+                            <div>
+                                <div class="kpi-label">CBT Arena</div>
+                                <div class="kpi-value">Kode 5 Digit</div>
+                                <div class="kpi-sub">Live Tie-Breaker BKN</div>
+                            </div>
+                        </div>
+                        <div class="dash-kpi-card" onclick="window.switchAppView('upgrade')">
+                            <div class="kpi-icon gold"><i class="fas fa-crown"></i></div>
+                            <div>
+                                <div class="kpi-label">Paket Aktif</div>
+                                <div class="kpi-value" id="kpiTierValue">FREE</div>
+                                <div class="kpi-sub">Klik untuk Upgrade</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- TARGET SKOR & GRAFIK TREN NILAI -->
+                    <div id="berandaProgressPanel" class="beranda-progress-panel"></div>
+                </div>
+
+                <div id="berandaTab-explore" class="beranda-tab-panel" style="display:none;">
+                    <div class="dash-quick-grid">
+                        <div class="quick-action-card" onclick="window.switchAppView('cat')">
+                            <div class="qa-badge free">CAT MANDIRI</div>
+                            <h4>Tryout &amp; Drill Subtes</h4>
+                            <p>Simulasi 100 menit (110 soal) atau latihan cepat per subtes TWK, TIU, TKP.</p>
+                            <span class="qa-link">Buka Paket Soal <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                        <div class="quick-action-card" onclick="window.switchAppView('cbt')">
+                            <div class="qa-badge cbt">CBT MULTIPLAYER</div>
+                            <h4>Bikin / Gabung Room Arena</h4>
+                            <p>Adu cepat &amp; akurat bareng teman dengan kapasitas sesuai paket (Bronze 2 / Silver 3 / Gold 4 peserta).</p>
+                            <span class="qa-link">Masuk CBT Arena <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                        <div class="quick-action-card" onclick="window.switchAppView('studi')">
+                            <div class="qa-badge gold">KHUSUS GOLD</div>
+                            <h4>Pusat Studi ASN &amp; Remedial</h4>
+                            <p>Pelajari materi kisi-kisi BKN dan coba lagi soal-soal yang masih salah.</p>
+                            <span class="qa-link">Buka Pusat Studi <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <!-- VIEW 2: SIMULASI CAT (DRILL SUBTES & MODE BELAJAR) -->
@@ -2022,22 +2082,22 @@
     </footer>
 
     <!-- SCRIPTS -->
-    <script src="data_skd_cpns.js?v=2.9.12"></script>
+    <script src="data_skd_cpns.js?v=2.9.13"></script>
     <script src="data_twk_gratis.js?v=2.5.7"></script>
     <script src="data_twk_batch2.js?v=2.5.7"></script>
-    <script src="data_tiu_gratis.js?v=2.9.12"></script>
-    <script src="data_tiu_batch2.js?v=2.9.12"></script>
+    <script src="data_tiu_gratis.js?v=2.9.13"></script>
+    <script src="data_tiu_batch2.js?v=2.9.13"></script>
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
-    <script src="data_tryout_akbar.js?v=2.9.12"></script>
-    <script src="data_toefl.js?v=2.9.12"></script>
-    <script type="module" src="app.js?v=2.9.12"></script>
+    <script src="data_tryout_akbar.js?v=2.9.13"></script>
+    <script src="data_toefl.js?v=2.9.13"></script>
+    <script type="module" src="app.js?v=2.9.13"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.12')
+                navigator.serviceWorker.register('./sw.js?v=2.9.13')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });

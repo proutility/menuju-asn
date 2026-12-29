@@ -274,6 +274,19 @@ function updateAuthUI(user) {
         if (typeof window.syncDailyCakimCodeUI === 'function') {
             window.syncDailyCakimCodeUI();
         }
+        const sExecAvatar = document.getElementById('sidebarExecAvatar');
+        const sExecName = document.getElementById('sidebarExecName');
+        const sExecEmail = document.getElementById('sidebarExecEmail');
+        const sExecTier = document.getElementById('sidebarExecTier');
+        if (sExecAvatar) {
+            sExecAvatar.src = user.photoURL || ('https://ui-avatars.com/api/?name=' + encodeURIComponent(customName));
+        }
+        if (sExecName) sExecName.textContent = customName;
+        if (sExecEmail) sExecEmail.textContent = user.email || '-';
+        if (sExecTier) sExecTier.textContent = tierText;
+        if (typeof window.syncSidebarDraftCount === 'function') {
+            window.syncSidebarDraftCount();
+        }
         if (typeof window.renderTwk40PaketCards === 'function') {
             window.renderTwk40PaketCards();
         }
@@ -2501,7 +2514,16 @@ window.lanjutkanUjianTersimpan = (saveId) => {
     startExamSessionUI(saved);
 };
 
+window.syncSidebarDraftCount = () => {
+    const pill = document.getElementById('sidebarDraftCountPill');
+    if (!pill) return;
+    const count = Object.keys(getSavedExamsMap()).length;
+    pill.textContent = count > 0 ? (count + ' Draf') : '';
+    pill.style.display = count > 0 ? 'inline-flex' : 'none';
+};
+
 window.renderSavedExamsOnBeranda = () => {
+    if (typeof window.syncSidebarDraftCount === 'function') window.syncSidebarDraftCount();
     const container = document.getElementById('savedExamsBerandaSection');
     if (!container) return;
 
@@ -11164,4 +11186,95 @@ window.adminHapusPromo = async (promoId) => {
     } catch (err) {
         Swal.fire('Gagal Menghapus', err.message, 'error');
     }
+};
+
+
+// ==========================================
+// EXECUTIVE WORKSPACE HELPERS (v2.9.13)
+// ==========================================
+window.switchBerandaTab = (tabName) => {
+    const allowed = ['quickstart', 'progress', 'explore'];
+    const target = allowed.includes(tabName) ? tabName : 'quickstart';
+    const tabsWrap = document.getElementById('berandaExecTabs');
+    if (tabsWrap) {
+        tabsWrap.querySelectorAll('.beranda-tab-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-btab') === target);
+        });
+    }
+    allowed.forEach(name => {
+        const panel = document.getElementById('berandaTab-' + name);
+        if (panel) panel.style.display = (name === target) ? 'block' : 'none';
+    });
+};
+
+window.execQuickSearchGo = (rawQuery) => {
+    const inputEl = document.getElementById('execQuickSearchInput');
+    const q = String(rawQuery != null ? rawQuery : (inputEl ? inputEl.value : '')).trim().toLowerCase();
+    if (!q) return;
+
+    if (q.includes('tryout') || q.includes('akbar') || q.includes('skd') || /^to\b/.test(q)) {
+        window.switchAppView('tryout');
+        return;
+    }
+    if (q.includes('arena') || q.includes('mabar') || q.includes('room')) {
+        window.switchAppView('arena');
+        return;
+    }
+    if (q.includes('brankas') || q.includes('riwayat') || q.includes('pembahasan')) {
+        window.switchAppView('brankas');
+        return;
+    }
+    if (q.includes('studi') || q.includes('materi') || q.includes('modul') || q.includes('trik')) {
+        window.switchAppView('studi');
+        return;
+    }
+    if (q.includes('toefl')) {
+        window.switchAppView('toefl');
+        return;
+    }
+    if (q.includes('pdf') || q.includes('unduh') || q.includes('download')) {
+        window.switchAppView('pdf-library');
+        return;
+    }
+    if (q.includes('hakim') || q.includes('chg') || q.includes('chu') || q.includes('cht')) {
+        if (q.includes('chu')) window.switchAppView('cakim-chu');
+        else if (q.includes('cht')) window.switchAppView('cakim-cht');
+        else window.switchAppView('cakim-chg');
+        return;
+    }
+
+    window.switchAppView('cat');
+    if (typeof window.filterPaketSoal === 'function') {
+        if (q.includes('twk')) window.filterPaketSoal('twk');
+        else if (q.includes('tiu')) window.filterPaketSoal('tiu');
+        else if (q.includes('tkp')) window.filterPaketSoal('tkp');
+    }
+};
+
+window.clearAppCacheAndReload = async () => {
+    try {
+        if (typeof Swal !== 'undefined') {
+            const res = await Swal.fire({
+                title: 'Bersihkan Cache Aplikasi?',
+                text: 'Menyegarkan data dan tampilan terbaru tanpa menghapus progres akun Anda.',
+                icon: 'question',
+                showCancelButton: true,
+                confirmButtonText: 'Ya, Segarkan',
+                cancelButtonText: 'Batal',
+                confirmButtonColor: '#0f2847'
+            });
+            if (!res.isConfirmed) return;
+        }
+        if ('serviceWorker' in navigator) {
+            const regs = await navigator.serviceWorker.getRegistrations();
+            await Promise.all(regs.map(r => r.unregister()));
+        }
+        if ('caches' in window) {
+            const keys = await caches.keys();
+            await Promise.all(keys.map(k => caches.delete(k)));
+        }
+    } catch (err) {
+        console.warn('clearAppCacheAndReload warning:', err);
+    }
+    window.location.reload(true);
 };
