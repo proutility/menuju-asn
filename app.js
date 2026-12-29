@@ -318,6 +318,9 @@ function updateAuthUI(user) {
         if (typeof window.renderKeranjangView === 'function') {
             window.renderKeranjangView();
         }
+        if (typeof window.syncUpgradePackageButtons === 'function') {
+            window.syncUpgradePackageButtons();
+        }
         if (typeof window.maybeStartFirstLoginTour === 'function') {
             window.maybeStartFirstLoginTour(user);
         }
@@ -10122,6 +10125,14 @@ async function verifyMidtransOrderAndReload(orderId) {
 }
 
 window.mulaiBayarMidtrans = async (packageId) => {
+    if (typeof window.isTierAlreadyOwned === 'function' && window.isTierAlreadyOwned(packageId)) {
+        return Swal.fire({
+            icon: 'success',
+            title: 'Paket Sudah Terdaftar',
+            text: 'Akun Anda sudah memiliki akses paket ini. Tidak perlu melakukan pembelian ulang.',
+            confirmButtonColor: '#16a34a'
+        });
+    }
     if (!window.currentUser) {
         return Swal.fire({
             icon: 'info',
@@ -10537,8 +10548,10 @@ window.renderKeranjangCheckoutBox = () => {
         <div style="display:flex; flex-direction:column; gap:8px;">
             ${KERANJANG_CATALOG.map(p => {
                 const inCart = cartIds.includes(p.id);
+                const owned = typeof window.isTierAlreadyOwned === 'function' && window.isTierAlreadyOwned(p.id);
+                const exactOwned = owned && String((window.currentUserProfile || {}).tier || '').toLowerCase() === p.id;
                 return `
-                    <div style="border:1px solid #e2e8f0; border-radius:12px; padding:10px 12px; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; background:#ffffff;">
+                    <div style="border:1px solid ${owned ? '#86efac' : '#e2e8f0'}; border-radius:12px; padding:10px 12px; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; background:${owned ? '#f0fdf4' : '#ffffff'};">
                         <div style="flex:1; min-width:180px;">
                             <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
                                 <span style="font-weight:800; font-size:0.86rem; color:#0f172a;">${p.name}</span>
@@ -10552,12 +10565,18 @@ window.renderKeranjangCheckoutBox = () => {
                             </div>
                         </div>
                         <div style="display:flex; gap:6px; flex-wrap:wrap;">
-                            <button onclick="window.addToKeranjang('${p.id}')" style="background:#f1f5f9; color:#0f172a; border:1px solid #cbd5e1; border-radius:8px; padding:6px 10px; font-size:0.74rem; font-weight:700; cursor:pointer;">
-                                ${inCart ? '<i class="fas fa-check"></i> Di Keranjang' : '<i class="fas fa-cart-plus"></i> + Keranjang'}
-                            </button>
-                            <button onclick="window.checkoutKeranjangItem('${p.id}')" style="background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%); color:#ffffff; border:none; border-radius:8px; padding:6px 12px; font-size:0.74rem; font-weight:700; cursor:pointer;">
-                                Bayar Langsung
-                            </button>
+                            ${owned ? `
+                                <button type="button" disabled style="background:#dcfce7; color:#166534; border:1.5px solid #86efac; border-radius:8px; padding:7px 14px; font-size:0.76rem; font-weight:800; cursor:not-allowed;">
+                                    <i class="fas fa-check-circle"></i> ${exactOwned ? 'Paket Aktif' : 'Sudah Terdaftar'}
+                                </button>
+                            ` : `
+                                <button onclick="window.addToKeranjang('${p.id}')" style="background:#f1f5f9; color:#0f172a; border:1px solid #cbd5e1; border-radius:8px; padding:6px 10px; font-size:0.74rem; font-weight:700; cursor:pointer;">
+                                    ${inCart ? '<i class="fas fa-check"></i> Di Keranjang' : '<i class="fas fa-cart-plus"></i> + Keranjang'}
+                                </button>
+                                <button onclick="window.checkoutKeranjangItem('${p.id}')" style="background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 100%); color:#ffffff; border:none; border-radius:8px; padding:6px 12px; font-size:0.74rem; font-weight:700; cursor:pointer;">
+                                    Bayar Langsung
+                                </button>
+                            `}
                         </div>
                     </div>
                 `;
@@ -11388,3 +11407,55 @@ window.isSuperAdminProtectionBypass = () => {
         }
     });
 })();
+
+// ==========================================
+// LOCK OWNED / REGISTERED PACKAGE BUTTONS
+// ==========================================
+window.isTierAlreadyOwned = (packageId) => {
+    const prof = window.currentUserProfile || {};
+    if (prof.isAdmin || prof.isPartner) return true;
+    const rankMap = { free: 0, bronze: 1, silver: 2, gold: 3, platinum: 4 };
+    const currentTier = String(prof.tier || 'free').toLowerCase();
+    const currentRank = rankMap[currentTier] || 0;
+    const targetId = String(packageId || '').toLowerCase();
+    if (targetId in rankMap) {
+        return currentRank > 0 && currentRank >= rankMap[targetId];
+    }
+    if (targetId === 'satuan_paket' || targetId === 'satuan_to') {
+        return currentRank >= rankMap.gold;
+    }
+    return false;
+};
+
+window.syncUpgradePackageButtons = () => {
+    const prof = window.currentUserProfile || {};
+    const currentTier = String(prof.tier || 'free').toLowerCase();
+    const upgradeView = document.getElementById('view-upgrade');
+    if (!upgradeView) return;
+
+    const tiers = [
+        { cls: 'bronze', id: 'bronze', defaultText: 'Pilih Bronze' },
+        { cls: 'silver', id: 'silver', defaultText: 'Pilih Silver' },
+        { cls: 'gold', id: 'gold', defaultText: 'Pilih Gold (All-In)' },
+        { cls: 'platinum', id: 'platinum', defaultText: 'Pilih Platinum (VIP)' }
+    ];
+
+    tiers.forEach(t => {
+        const card = upgradeView.querySelector(`.pricing-card.${t.cls}`);
+        const btn = card ? card.querySelector('.btn-pricing') : null;
+        if (!btn) return;
+        const owned = window.isTierAlreadyOwned(t.id);
+        if (owned) {
+            btn.disabled = true;
+            btn.classList.add('btn-tier-owned');
+            const isExact = (currentTier === t.id) || (t.id === 'platinum' && (prof.isAdmin || prof.isPartner));
+            btn.innerHTML = isExact
+                ? '<i class="fas fa-check-circle"></i> Paket Aktif (Terdaftar)'
+                : '<i class="fas fa-check-circle"></i> Sudah Termasuk di Paketmu';
+        } else {
+            btn.disabled = false;
+            btn.classList.remove('btn-tier-owned');
+            btn.textContent = t.defaultText;
+        }
+    });
+};

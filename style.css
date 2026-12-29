@@ -7263,3 +7263,14 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
         grid-template-columns: 1fr !important;
     }
 }
+
+.btn-pricing.btn-tier-owned,
+.btn-pricing:disabled {
+    background: #dcfce7 !important;
+    color: #166534 !important;
+    border: 1.5px solid #86efac !important;
+    cursor: not-allowed !important;
+    box-shadow: none !important;
+    transform: none !important;
+    opacity: 0.94;
+}

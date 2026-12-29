@@ -1,17 +1,17 @@
 // Service Worker untuk PWA MENUJU ASN (CBT SKD CPNS 2026) v2.5.0
-const CACHE_NAME = 'menuju-asn-v2.9.20';
+const CACHE_NAME = 'menuju-asn-v2.9.21';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './style.css?v=2.9.20',
-  './studi_visuals.js?v=2.9.20',
-  './app.js?v=2.9.20',
+  './style.css?v=2.9.21',
+  './studi_visuals.js?v=2.9.21',
+  './app.js?v=2.9.21',
   './firebase-config.js',
-  './data_skd_cpns.js?v=2.9.20',
+  './data_skd_cpns.js?v=2.9.21',
   './data_twk_gratis.js?v=2.5.7',
-  './data_tiu_gratis.js?v=2.9.20',
+  './data_tiu_gratis.js?v=2.9.21',
   './data_tkp_gratis.js?v=2.5.7',
-  './data_toefl.js?v=2.9.20',
+  './data_toefl.js?v=2.9.21',
   './manifest.json',
   './logo%20menuju%20asn.png',
   './menang.mp3'
