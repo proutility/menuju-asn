@@ -8976,6 +8976,7 @@ window.renderHalamanPusatStudi = (subtes, queryText = '') => {
                         <i class="fas fa-book-reader"></i> Tahap 1 dari 3 • Pahami Konsep &amp; Rumus Cepat
                     </div>
                     <p class="studi-lead-summary">${escapeHtmlMentor(topic.summary)}</p>
+                    ${typeof window.getStudiVisualHtml === 'function' ? window.getStudiVisualHtml(topic.id) : ''}
                     <div class="studi-animated-points">
                         ${topic.points.map((p, i) => `
                             <div class="studi-point-item" style="animation-delay: ${i * 0.08}s">

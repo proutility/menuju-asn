@@ -7095,3 +7095,94 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
     -webkit-user-select: text;
     user-select: text;
 }
+
+/* PUSAT STUDI ANIMATED SVG VISUALS (v2.9.18) */
+.studi-visual-card {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 14px;
+    margin: 14px 0 18px;
+    box-shadow: 0 6px 18px rgba(15, 40, 71, 0.06);
+}
+.studi-visual-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.studi-visual-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: #0f2847;
+    background: #fef3c7;
+    border: 1px solid #fde68a;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+.studi-visual-live-dot {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #16a34a;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.studi-visual-live-dot::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: #22c55e;
+    animation: studiPulseAnim 1.6s ease-in-out infinite;
+}
+.studi-visual-stage {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.studi-svg-anim {
+    width: 100%;
+    height: auto;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+}
+.studi-visual-caption {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #475569;
+    line-height: 1.5;
+    background: #f8fafc;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border-left: 3px solid #f59e0b;
+}
+.studi-dash-flow {
+    animation: studiDashFlow 1.4s linear infinite;
+}
+.studi-pulse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: studiPulseAnim 2.2s ease-in-out infinite;
+}
+.studi-float {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: studiFloatAnim 3s ease-in-out infinite;
+}
+@keyframes studiDashFlow {
+    to { stroke-dashoffset: -22; }
+}
+@keyframes studiPulseAnim {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.04); opacity: 0.88; }
+}
+@keyframes studiFloatAnim {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+}
