@@ -6767,19 +6767,22 @@ body.sidebar-collapsed .sidebar-sub-label,
 }
 
 
-/* EXECUTIVE WORKSPACE v2.9.13 */
+/* EXECUTIVE WORKSPACE v2.9.14 */
 .sidebar-exec-head {
     background: linear-gradient(155deg, #0b1c36 0%, #102a52 100%);
     color: #ffffff;
-    padding: 14px 14px 12px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 12px 12px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 6px 18px rgba(11, 28, 54, 0.16);
 }
 .sidebar-exec-brand-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 .sidebar-exec-brand {
     display: flex;
@@ -6787,80 +6790,87 @@ body.sidebar-collapsed .sidebar-sub-label,
     gap: 9px;
     min-width: 0;
 }
-.sidebar-exec-logo {
-    width: 34px;
-    height: 34px;
+.sidebar-exec-brand > img {
+    width: 34px !important;
+    height: 34px !important;
     border-radius: 10px;
     object-fit: cover;
-    border: 1px solid rgba(250, 204, 21, 0.45);
+    border: 1px solid rgba(250, 204, 21, 0.5);
     background: #ffffff;
     flex-shrink: 0;
 }
-.sidebar-exec-brand-title {
-    font-size: 0.85rem;
+.sidebar-exec-brand > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.sidebar-exec-brand > div strong {
+    font-size: 0.84rem;
     font-weight: 800;
     letter-spacing: 0.3px;
     color: #ffffff;
     line-height: 1.15;
     white-space: nowrap;
 }
-.sidebar-exec-brand-sub {
-    font-size: 0.65rem;
+.sidebar-exec-brand > div span {
+    font-size: 0.62rem;
     font-weight: 600;
     color: #fbbf24;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.35px;
     white-space: nowrap;
 }
 .sidebar-exec-head .sidebar-collapse-btn {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.12);
     color: #e2e8f0;
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    flex-shrink: 0;
 }
 .sidebar-exec-head .sidebar-collapse-btn:hover {
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.22);
     color: #ffffff;
 }
 .sidebar-exec-user {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 9px 10px;
-    border-radius: 12px;
+    gap: 9px;
+    padding: 8px 10px;
+    border-radius: 11px;
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.14);
+    cursor: pointer;
+    transition: background 0.18s ease;
 }
-.sidebar-exec-avatar {
-    width: 36px;
-    height: 36px;
+.sidebar-exec-user:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+.sidebar-exec-user > img {
+    width: 34px !important;
+    height: 34px !important;
     border-radius: 999px;
     object-fit: cover;
     border: 1.5px solid #fbbf24;
     flex-shrink: 0;
     background: #1e293b;
 }
-.sidebar-exec-user-meta {
-    min-width: 0;
-    flex: 1;
-}
-.sidebar-exec-name {
-    font-size: 0.8rem;
+.sidebar-exec-uname {
+    font-size: 0.78rem;
     font-weight: 700;
     color: #ffffff;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
 }
-.sidebar-exec-email {
-    font-size: 0.68rem;
+.sidebar-exec-uemail {
+    font-size: 0.66rem;
     color: #cbd5e1;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     margin-bottom: 3px;
 }
-.sidebar-exec-tier {
+.sidebar-exec-utier {
     display: inline-block;
-    font-size: 0.62rem;
+    font-size: 0.6rem;
     font-weight: 800;
     letter-spacing: 0.4px;
     padding: 2px 8px;
@@ -6876,7 +6886,7 @@ body.sidebar-collapsed .sidebar-sub-label,
     justify-content: center;
     padding: 2px 8px;
     border-radius: 999px;
-    font-size: 0.68rem;
+    font-size: 0.67rem;
     font-weight: 800;
     background: #f1f5f9;
     color: #334155;
@@ -6884,32 +6894,34 @@ body.sidebar-collapsed .sidebar-sub-label,
     flex-shrink: 0;
 }
 .sidebar-item.active .sidebar-count-pill {
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.22);
     color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.28);
 }
-.sidebar-count-pill.warm {
+.sidebar-count-pill.draft {
     background: #ffedd5;
     color: #c2410c;
     border-color: #fdba74;
 }
 
 .sidebar-exec-footer {
-    margin-top: auto;
-    padding: 10px 12px;
+    margin-top: 12px;
+    padding: 10px 4px 2px;
     border-top: 1px solid #e2e8f0;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    background: #f8fafc;
 }
-.sidebar-exec-ver {
+.sidebar-ver-pill {
     font-size: 0.72rem;
     font-weight: 700;
     color: #64748b;
+    background: #f1f5f9;
+    padding: 4px 9px;
+    border-radius: 8px;
 }
-.sidebar-clear-cache-btn {
+.sidebar-clearcache-btn {
     border: 1px solid #fecaca;
     background: #fff1f2;
     color: #be123c;
@@ -6923,7 +6935,7 @@ body.sidebar-collapsed .sidebar-sub-label,
     gap: 5px;
     transition: all 0.18s ease;
 }
-.sidebar-clear-cache-btn:hover {
+.sidebar-clearcache-btn:hover {
     background: #ffe4e6;
     border-color: #fda4af;
 }
@@ -6940,42 +6952,44 @@ body.sidebar-collapsed .sidebar-sub-label,
     margin-bottom: 16px;
     box-shadow: 0 2px 8px rgba(15, 40, 71, 0.04);
 }
-.exec-search-box {
+.exec-search-wrap {
     display: flex;
     align-items: center;
     gap: 8px;
     flex: 1;
-    max-width: 440px;
+    max-width: 460px;
     background: #f8fafc;
     border: 1px solid #cbd5e1;
     border-radius: 10px;
-    padding: 7px 12px;
+    padding: 8px 12px;
 }
-.exec-search-box i {
+.exec-search-wrap i {
     color: #64748b;
     font-size: 0.86rem;
 }
-.exec-search-box input {
+.exec-search-wrap input {
     border: none;
     background: transparent;
     outline: none;
     width: 100%;
     font-size: 0.84rem;
     color: #0f172a;
+    font-family: inherit;
 }
-.exec-quick-actions {
+.exec-toolbar-actions {
     display: flex;
     align-items: center;
     gap: 8px;
     flex-wrap: wrap;
 }
-.exec-action-pill {
+.exec-pill-btn {
     border: 1px solid #cbd5e1;
     background: #f8fafc;
     color: #0f2847;
     font-size: 0.78rem;
     font-weight: 700;
-    padding: 7px 12px;
+    font-family: inherit;
+    padding: 7px 13px;
     border-radius: 999px;
     cursor: pointer;
     display: inline-flex;
@@ -6983,19 +6997,19 @@ body.sidebar-collapsed .sidebar-sub-label,
     gap: 6px;
     transition: all 0.18s ease;
 }
-.exec-action-pill:hover {
+.exec-pill-btn:hover {
     background: #eef2ff;
     border-color: #93c5fd;
 }
-.exec-action-pill.primary {
+.exec-pill-btn.primary {
     background: #0f2847;
     color: #ffffff;
     border-color: #0f2847;
 }
-.exec-action-pill.primary:hover {
+.exec-pill-btn.primary:hover {
     background: #173a66;
 }
-.exec-action-pill.navy {
+.exec-pill-btn.navy {
     background: #1e3a8a;
     color: #ffffff;
     border-color: #1e3a8a;
@@ -7016,6 +7030,7 @@ body.sidebar-collapsed .sidebar-sub-label,
     color: #64748b;
     font-size: 0.88rem;
     font-weight: 700;
+    font-family: inherit;
     padding: 10px 16px;
     cursor: pointer;
     border-bottom: 2.5px solid transparent;
@@ -7036,7 +7051,7 @@ body.sidebar-collapsed .sidebar-sub-label,
 
 /* Collapsed sidebar tidy overrides */
 .app-shell.sidebar-collapsed .sidebar-exec-head {
-    padding: 10px 8px;
+    padding: 10px 6px;
 }
 .app-shell.sidebar-collapsed .sidebar-exec-brand-row {
     flex-direction: column;
@@ -7044,7 +7059,7 @@ body.sidebar-collapsed .sidebar-sub-label,
     margin-bottom: 8px;
 }
 .app-shell.sidebar-collapsed .sidebar-exec-brand > div,
-.app-shell.sidebar-collapsed .sidebar-exec-user-meta,
+.app-shell.sidebar-collapsed .sidebar-exec-user > div,
 .app-shell.sidebar-collapsed .sidebar-count-pill,
 .app-shell.sidebar-collapsed .sidebar-exec-footer {
     display: none !important;
@@ -7060,10 +7075,10 @@ body.sidebar-collapsed .sidebar-sub-label,
         align-items: stretch;
         padding: 10px 12px;
     }
-    .exec-search-box {
+    .exec-search-wrap {
         max-width: none;
     }
-    .exec-quick-actions {
+    .exec-toolbar-actions {
         justify-content: flex-start;
     }
 }

@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.13">
+    <link rel="stylesheet" href="style.css?v=2.9.14">
 </head>
 <body>
 
@@ -482,7 +482,7 @@
             <div class="sidebar-exec-head">
                 <div class="sidebar-exec-brand-row">
                     <div class="sidebar-exec-brand">
-                        <img src="logo%20menuju%20asn.png" alt="Logo" />
+                        <img src="logo%20menuju%20asn.png" alt="Logo" width="34" height="34" />
                         <div>
                             <strong>MENUJU ASN</strong>
                             <span>SKD • TOEFL • CAKIM</span>
@@ -493,7 +493,7 @@
                     </button>
                 </div>
                 <div class="sidebar-exec-user" onclick="window.bukaModalProfilPeserta()" title="Klik untuk ubah profil">
-                    <img id="sidebarExecAvatar" src="https://ui-avatars.com/api/?name=ASN" alt="Avatar" />
+                    <img id="sidebarExecAvatar" src="https://ui-avatars.com/api/?name=ASN" alt="Avatar" width="34" height="34" />
                     <div style="min-width:0; flex:1;">
                         <div id="sidebarExecName" class="sidebar-exec-uname">Pejuang ASN</div>
                         <div id="sidebarExecEmail" class="sidebar-exec-uemail">-</div>
@@ -573,7 +573,7 @@
                 </button>
             </div>
             <div class="sidebar-exec-footer">
-                <span class="sidebar-ver-pill">v2.9.13</span>
+                <span class="sidebar-ver-pill">v2.9.14</span>
                 <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
                     <i class="fas fa-broom"></i> Bersihkan Cache
                 </button>
@@ -2082,22 +2082,22 @@
     </footer>
 
     <!-- SCRIPTS -->
-    <script src="data_skd_cpns.js?v=2.9.13"></script>
+    <script src="data_skd_cpns.js?v=2.9.14"></script>
     <script src="data_twk_gratis.js?v=2.5.7"></script>
     <script src="data_twk_batch2.js?v=2.5.7"></script>
-    <script src="data_tiu_gratis.js?v=2.9.13"></script>
-    <script src="data_tiu_batch2.js?v=2.9.13"></script>
+    <script src="data_tiu_gratis.js?v=2.9.14"></script>
+    <script src="data_tiu_batch2.js?v=2.9.14"></script>
     <script src="data_tkp_gratis.js?v=2.5.7"></script>
     <script src="data_tkp_batch2.js?v=2.5.7"></script>
-    <script src="data_tryout_akbar.js?v=2.9.13"></script>
-    <script src="data_toefl.js?v=2.9.13"></script>
-    <script type="module" src="app.js?v=2.9.13"></script>
+    <script src="data_tryout_akbar.js?v=2.9.14"></script>
+    <script src="data_toefl.js?v=2.9.14"></script>
+    <script type="module" src="app.js?v=2.9.14"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.13')
+                navigator.serviceWorker.register('./sw.js?v=2.9.14')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
