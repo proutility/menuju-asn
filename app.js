@@ -4911,7 +4911,21 @@ function getQuestionsForRoomPaket(paketKey) {
     return { questions: [...rawData], durationSec: 100 * 60, label: 'Simulasi SKD Lengkap' };
 }
 
+window.tampilkanCbtComingSoon = () => {
+    if (typeof Swal !== 'undefined') {
+        return Swal.fire({
+            title: 'CBT Arena Segera Hadir (Coming Soon)',
+            text: 'Fitur Buat Room, Gabung Room, dan Live Multiplayer CBT Arena sedang dikunci sementara untuk penyempurnaan. Silakan gunakan Simulasi CAT atau Tryout SKD terlebih dahulu.',
+            icon: 'info',
+            confirmButtonText: 'Mengerti',
+            confirmButtonColor: '#0f2847'
+        });
+    }
+    alert('Fitur CBT Arena segera hadir (Coming Soon).');
+};
+
 window.bukaModalBikinRoom = () => {
+    return window.tampilkanCbtComingSoon();
     if (!window.currentUser) {
         return Swal.fire({
             title: 'Login Diperlukan',
@@ -5052,6 +5066,7 @@ async function eksekusiBikinRoom(namaRoom, tierSel, paketKey, paketLabel) {
 }
 
 window.bukaModalGabungRoom = () => {
+    return window.tampilkanCbtComingSoon();
     if (!window.currentUser) {
         return Swal.fire({
             title: 'Login Diperlukan',

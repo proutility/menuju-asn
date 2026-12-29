@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.15">
+    <link rel="stylesheet" href="style.css?v=2.9.16">
 </head>
 <body>
 
@@ -512,6 +512,7 @@
                 </button>
                 <button class="sidebar-item" data-view="cbt" onclick="window.switchAppView('cbt')">
                     <i class="fas fa-users"></i><span>CBT Arena</span>
+                    <span class="sidebar-badge" style="background:#fde047; color:#0f172a;">SOON</span>
                 </button>
                 <div class="sidebar-sub-label">BELAJAR &amp; MATERI</div>
                 <button class="sidebar-item" data-view="brankas" onclick="window.switchAppView('brankas')">
@@ -567,7 +568,7 @@
                 </button>
             </div>
             <div class="sidebar-exec-footer">
-                <span class="sidebar-ver-pill">v2.9.15</span>
+                <span class="sidebar-ver-pill">v2.9.16</span>
                 <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
                     <i class="fas fa-broom"></i> Bersihkan Cache
                 </button>
@@ -583,11 +584,11 @@
                     <input type="text" id="execQuickSearchInput" placeholder="Cari paket TWK, TIU, TKP, atau Tryout..." onkeydown="if(event.key==='Enter'){window.execQuickSearchGo(this.value);}" />
                 </div>
                 <div class="exec-toolbar-actions">
-                    <button type="button" class="exec-pill-btn primary" onclick="window.switchAppView('cbt')">
-                        <i class="fas fa-plus-circle"></i> Bikin Room
+                    <button type="button" class="exec-pill-btn primary" onclick="window.tampilkanCbtComingSoon()" title="Segera Hadir (Coming Soon)">
+                        <i class="fas fa-lock"></i> Bikin Room <small style="background:#fde047; color:#0f172a; padding:1px 6px; border-radius:999px; font-size:0.6rem; font-weight:800;">SOON</small>
                     </button>
-                    <button type="button" class="exec-pill-btn" onclick="window.switchAppView('cbt')">
-                        <i class="fas fa-sign-in-alt"></i> Gabung
+                    <button type="button" class="exec-pill-btn" onclick="window.tampilkanCbtComingSoon()" title="Segera Hadir (Coming Soon)">
+                        <i class="fas fa-lock"></i> Gabung <small style="background:#fde047; color:#0f172a; padding:1px 6px; border-radius:999px; font-size:0.6rem; font-weight:800;">SOON</small>
                     </button>
                     <button type="button" class="exec-pill-btn navy" onclick="window.switchAppView('studi')">
                         <i class="fas fa-graduation-cap"></i> Pusat Studi
@@ -950,29 +951,28 @@
             <section id="view-cbt" class="app-view">
                 <div class="view-banner green">
                     <div>
-                        <h2><i class="fas fa-users"></i> CBT Arena Real-Time (Multiplayer)</h2>
-                        <p>Buat room, pilih paket soal, undang teman via email, dan adu skor dengan tie-breaker resmi BKN (TKP → TIU → TWK → Waktu Tercepat).</p>
+                        <h2><i class="fas fa-users"></i> CBT Arena Real-Time (Multiplayer) <span style="background:#fde047; color:#0f172a; font-size:0.72rem; font-weight:900; padding:3px 10px; border-radius:999px; vertical-align:middle; margin-left:6px;">COMING SOON</span></h2>
+                        <p>Fitur adu skor multiplayer real-time, buat room, &amp; undang teman sedang dalam tahap penyempurnaan dan akan segera hadir.</p>
                     </div>
                 </div>
 
-                <div class="mabar-lobby-card">
+                <div class="mabar-lobby-card" style="opacity:0.92; border:1.5px dashed #cbd5e1; background:#f8fafc;">
                     <div class="mabar-lobby-info">
-                        <h3>Siap Adu Skor Bareng Pejuang ASN Lainnya?</h3>
-                        <p>Kapasitas room terkunci sesuai jenjang paket aktifmu (Akun Free tidak dapat membuat/bergabung room). Undang teman via email langsung dari dalam Waiting Room.</p>
+                        <h3><i class="fas fa-lock" style="color:#d97706;"></i> Fitur CBT Arena Sedang Dikunci (Coming Soon)</h3>
+                        <p>Untuk sementara pembuatan room &amp; gabung room multiplayer belum dibuka. Anda tetap dapat berlatih mandiri di menu <b>Simulasi CAT</b> dan <b>Tryout SKD</b>.</p>
                         <div class="mabar-cap-pills">
-                            <span class="cap-pill">Bronze: Maks 2 Peserta</span>
-                            <span class="cap-pill">Silver: Maks 3 Peserta</span>
-                            <span class="cap-pill gold">Gold: Maks 4 Peserta</span>
+                            <span class="cap-pill">Segera Hadir • Live Room</span>
+                            <span class="cap-pill gold">Tie-Breaker Resmi BKN</span>
                         </div>
                     </div>
                     <div class="mabar-lobby-actions">
-                        <button class="btn-card accent" onclick="window.bukaModalBikinRoom()"><i class="fas fa-plus-circle"></i> Buat Room Arena</button>
-                        <button class="btn-card outline" onclick="window.bukaModalGabungRoom()"><i class="fas fa-door-open"></i> Gabung Kode Room</button>
+                        <button class="btn-card accent" style="opacity:0.75; cursor:not-allowed;" onclick="window.tampilkanCbtComingSoon()"><i class="fas fa-lock"></i> Buat Room (Coming Soon)</button>
+                        <button class="btn-card outline" style="opacity:0.75; cursor:not-allowed;" onclick="window.tampilkanCbtComingSoon()"><i class="fas fa-lock"></i> Gabung Room (Coming Soon)</button>
                     </div>
                 </div>
 
-                <div id="arenaMyRoomsArea" style="margin-top:16px;"></div>
-                <div id="arenaLeaderboardArea" style="margin-top:18px;"></div>
+                <div id="arenaMyRoomsArea" style="display:none; margin-top:16px;"></div>
+                <div id="arenaLeaderboardArea" style="display:none; margin-top:18px;"></div>
             </section>
 
             <!-- VIEW 4: BRANKAS PEMBAHASAN -->
@@ -1851,13 +1851,13 @@
                 </div>
             </section>
 
-            <!-- VIEW 9B: MENUJU CALON HAKIM UMUM (CHU - DUPLIKAT MATERI BERSAMA + COMING SOON) -->
+            <!-- VIEW 9B: MENUJU CALON HAKIM UMUM (CHU) -->
             <section id="view-cakim-chu" class="app-view">
                 <div class="view-banner" style="background:linear-gradient(135deg,#78350f 0%,#b45309 100%); margin-bottom:14px; padding:16px 20px;">
                     <div class="command-banner-row" style="width:100%;">
                         <div>
-                            <h2><i class="fas fa-gavel"></i> Menuju Calon Hakim Umum (CHU) <span style="background:#fde047; color:#0f172a; font-size:0.7rem; font-weight:900; padding:3px 10px; border-radius:999px; vertical-align:middle; margin-left:6px;">COMING SOON</span></h2>
-                            <p>Materi umum yang sama dengan CHA (UU MA, UU Kekuasaan Kehakiman, HIR/RBg/BW, Regulasi MA/MK, Formil, Psikotes/TPA) sudah aktif &amp; siap dipelajari. Materi khusus Peradilan Umum sedang disusun.</p>
+                            <h2><i class="fas fa-gavel"></i> Menuju Calon Hakim Umum (CHU)</h2>
+                            <p>Portal latihan soal &amp; modul Menuju Calon Hakim Umum (CHU): UU MA, UU Kekuasaan Kehakiman, HIR/RBg/BW, Regulasi MA/MK, Formil, dan Psikotes/TPA.</p>
                         </div>
                         <div style="display:flex; gap:8px; flex-wrap:wrap;">
                             <button type="button" class="btn-dash-ghost" onclick="window.switchAppView('beranda')">
@@ -1891,7 +1891,7 @@
                     <div class="command-banner-row" style="width:100%;">
                         <div>
                             <h2><i class="fas fa-landmark"></i> Menuju Calon Hakim Tata Usaha Negara (CHT)</h2>
-                            <p>Materi umum bersama (UU MA, UU Kekuasaan Kehakiman, Regulasi MA/MK, Psikotes/TPA) sudah aktif &amp; siap dipelajari. Materi khusus Peradilan TUN sedang disusun.</p>
+                            <p>Portal latihan soal &amp; modul Menuju Calon Hakim Tata Usaha Negara (CHT): UU MA, UU Kekuasaan Kehakiman, Hukum Acara PTUN, Regulasi MA/MK, dan Psikotes/TPA.</p>
                         </div>
                         <div style="display:flex; gap:8px; flex-wrap:wrap;">
                             <button type="button" class="btn-dash-ghost" onclick="window.switchAppView('beranda')">
