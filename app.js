@@ -11087,7 +11087,7 @@ window.downloadBuktiPembayaranPdf = (orderId) => {
     </div>
     <div class="title-row">
       <h2>Bukti Pembayaran Resmi (E-Receipt)</h2>
-      <p>Diterbitkan otomatis oleh sistem MENUJU ASN • menuju-asn.web.app</p>
+      <p>Diterbitkan otomatis oleh sistem MENUJU ASN • menujuasn.id</p>
     </div>
     <table>
       <tr><th>No. Invoice / Order ID</th><td><strong>${esc(order.orderId || order.id)}</strong></td></tr>

@@ -658,10 +658,10 @@ exports.midtransApi = onRequest(
           ],
           customer_details: {
             first_name: name.slice(0, 50),
-            email: email || "peserta@menuju-asn.web.app"
+            email: email || "peserta@menujuasn.id"
           },
           callbacks: {
-            finish: "https://menuju-asn.web.app/?payment=finish"
+            finish: "https://menujuasn.id/?payment=finish"
           }
         };
 
