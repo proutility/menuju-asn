@@ -7,7 +7,7 @@ import {
     signInWithPopup, signOut, onAuthStateChanged,
     collection, addDoc, getDocs, deleteDoc, query, where, limit,
     doc, getDoc, setDoc, updateDoc, onSnapshot, arrayUnion
-} from "./firebase-config.js";
+} from "./firebase-config.js?v=2.9.26";
 
 // Global App State
 window.currentUser = null;
