@@ -550,13 +550,19 @@ async function activatePaidOrder(db, admin, orderId, orderData, notifPayload = {
 
   const userRef = db.collection("cpns_users").doc(orderData.uid);
   if (orderData.grantType === "tier" && orderData.tier) {
-    await userRef.set({
+    const rawTrack = String(orderData.cakimTrack || "").toUpperCase().trim();
+    const validTrack = ["CHG", "CHU", "CHT"].includes(rawTrack) ? rawTrack : "";
+    const userPatch = {
       isPaid: true,
       tier: orderData.tier,
       paidVia: "midtrans",
       lastOrderId: orderId,
       updatedAtMs: Date.now()
-    }, { merge: true });
+    };
+    if (validTrack) {
+      userPatch.platinumCakimTrack = validTrack;
+    }
+    await userRef.set(userPatch, { merge: true });
 
     // Auto-aktivasi VIP di Menuju Calon Hakim (vip_access) untuk Paket Platinum (VIP)
     const tierLower = String(orderData.tier || "").toLowerCase().trim();
@@ -569,7 +575,7 @@ async function activatePaidOrder(db, admin, orderId, orderData, notifPayload = {
         } catch (eAuth) {}
       }
       if (buyerEmail) {
-        await db.collection("vip_access").doc(buyerEmail).set({
+        const vipPatch = {
           email: buyerEmail,
           name: String(orderData.customerName || buyerEmail.split("@")[0]),
           role: "VIP",
@@ -579,10 +585,14 @@ async function activatePaidOrder(db, admin, orderId, orderData, notifPayload = {
           allowedTryouts: ["ALL"],
           allowedModules: ["ALL"],
           allowedPusatStudi: ["ALL"],
-          paidVia: "midtrans_menuju_asn",
+          paidVia: orderData.sourceApp === "menujucalonhakim" ? "midtrans_menuju_cakim" : "midtrans_menuju_asn",
           lastOrderId: orderId,
           activatedAt: new Date()
-        }, { merge: true });
+        };
+        if (validTrack) {
+          vipPatch.cakimTrack = validTrack;
+        }
+        await db.collection("vip_access").doc(buyerEmail).set(vipPatch, { merge: true });
       }
     }
   } else if (orderData.grantType === "satuan") {
@@ -642,6 +652,26 @@ exports.midtransApi = onRequest(
           return res.status(400).json({ error: "Paket pembayaran tidak valid." });
         }
 
+        const rawTrack = String(body.cakimTrack || "").toUpperCase().trim();
+        const validTrack = ["CHG", "CHU", "CHT"].includes(rawTrack) ? rawTrack : "";
+        const sourceApp = String(body.sourceApp || "").trim().toLowerCase() === "menujucalonhakim" ? "menujucalonhakim" : "menujuasn";
+
+        const allowedOrigins = [
+          "https://menujuasn.id",
+          "https://menuju-asn.web.app",
+          "https://menujucalonhakim.web.app"
+        ];
+        let finishUrl = "https://menujuasn.id/?payment=finish";
+        const requestedReturn = String(body.returnUrl || "").trim();
+        if (requestedReturn) {
+          try {
+            const parsedUrl = new URL(requestedReturn);
+            if (allowedOrigins.includes(parsedUrl.origin)) {
+              finishUrl = parsedUrl.toString();
+            }
+          } catch (eUrl) {}
+        }
+
         const orderId = `MASN-${uid.slice(0, 6).toUpperCase()}-${Date.now()}`;
         const snapPayload = {
           transaction_details: {
@@ -653,7 +683,7 @@ exports.midtransApi = onRequest(
               id: packageId,
               price: pkg.price,
               quantity: 1,
-              name: pkg.name.slice(0, 50)
+              name: (validTrack ? `${pkg.name} (${validTrack})` : pkg.name).slice(0, 50)
             }
           ],
           customer_details: {
@@ -661,7 +691,7 @@ exports.midtransApi = onRequest(
             email: email || "peserta@menujuasn.id"
           },
           callbacks: {
-            finish: "https://menujuasn.id/?payment=finish"
+            finish: finishUrl
           }
         };
 
@@ -681,21 +711,27 @@ exports.midtransApi = onRequest(
           return res.status(400).json({ error: `Midtrans Error: ${msg}` });
         }
 
-        await db.collection("cpns_orders").doc(orderId).set({
+        const orderRecord = {
           orderId,
           uid,
           email,
+          customerName: name,
           packageId,
           packageName: pkg.name,
           amount: pkg.price,
           grantType: pkg.grantType,
           tier: pkg.tier || null,
+          sourceApp,
           isProduction: cfg.isProduction,
           status: "pending",
           snapToken: json.token,
           redirectUrl: json.redirect_url || "",
           createdAtMs: Date.now()
-        });
+        };
+        if (validTrack) {
+          orderRecord.cakimTrack = validTrack;
+        }
+        await db.collection("cpns_orders").doc(orderId).set(orderRecord);
 
         return res.json({
           ok: true,
@@ -705,7 +741,8 @@ exports.midtransApi = onRequest(
           clientKey: cfg.clientKey,
           isProduction: cfg.isProduction,
           packageName: pkg.name,
-          amount: pkg.price
+          amount: pkg.price,
+          cakimTrack: validTrack || null
         });
       }
 
@@ -719,7 +756,7 @@ exports.midtransApi = onRequest(
         if (orderData.uid !== uid) return res.status(403).json({ error: "Akses ditolak." });
 
         if (orderData.status === "paid") {
-          return res.json({ ok: true, status: "paid", activated: true, tier: orderData.tier || null });
+          return res.json({ ok: true, status: "paid", activated: true, tier: orderData.tier || null, cakimTrack: orderData.cakimTrack || null });
         }
 
         const resp = await fetch(`${urls.api}/${encodeURIComponent(orderId)}/status`, {
@@ -733,7 +770,7 @@ exports.midtransApi = onRequest(
 
         if (txStatus === "settlement" || (txStatus === "capture" && fraudStatus === "accept")) {
           await activatePaidOrder(db, admin, orderId, orderData, json);
-          return res.json({ ok: true, status: "paid", activated: true, tier: orderData.tier || null });
+          return res.json({ ok: true, status: "paid", activated: true, tier: orderData.tier || null, cakimTrack: orderData.cakimTrack || null });
         }
 
         return res.json({ ok: true, status: txStatus || orderData.status, activated: false });
