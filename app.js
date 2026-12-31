@@ -627,6 +627,12 @@ window.bukaModalPilihJalurPlatinum = async (preferredTrack = 'chg') => {
                         <div><strong>CHT — Calon Hakim TUN</strong><br><small style="color:#64748b;">Peradilan Tata Usaha Negara, UU MA &amp; UU KK</small></div>
                     </label>
                 </div>
+                <div style="margin-top:12px; padding:10px 12px; border-radius:10px; background:#eff6ff; border:1px dashed #93c5fd; text-align:center;">
+                    <div style="font-size:0.78rem; color:#1e3a8a; margin-bottom:6px;">Masih ragu memilih jalur?</div>
+                    <a href="https://menujucalonhakim.web.app?track=${def}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px; background:#1e3a8a; color:#ffffff; text-decoration:none; font-size:0.78rem; font-weight:700; padding:6px 12px; border-radius:999px;">
+                        <i class="fas fa-gift"></i> Coba Soal Bonus Gratis di Menuju Calon Hakim <i class="fas fa-external-link-alt" style="font-size:0.68rem;"></i>
+                    </a>
+                </div>
             </div>
         `,
         confirmButtonText: '🔒 Aktifkan Jalur Pilihan Ini',
@@ -711,7 +717,13 @@ window.syncDailyCakimCodeUI = () => {
                         <div style="font-size:2.2rem;">⚖️</div>
                         <h3 style="margin:0; color:#0f172a;">Aktivasi Jalur Calon Hakim (1x Pilihan)</h3>
                         <p style="margin:0; max-width:460px; font-size:0.88rem; color:#475569;">1 Paket Platinum hanya dapat memilih <b>1 jalur</b> (CHG, CHU, atau CHT). Pilih jalurmu untuk membuka kode unik harian dan akses soal.</p>
-                        <button type="button" class="btn-dash-gold" onclick="window.bukaModalPilihJalurPlatinum('${cfg.tr}')"><i class="fas fa-check-circle"></i> Pilih Jalur Platinum Sekarang</button>
+                        <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:4px;">
+                            <button type="button" class="btn-dash-gold" onclick="window.bukaModalPilihJalurPlatinum('${cfg.tr}')"><i class="fas fa-check-circle"></i> Pilih Jalur Platinum Sekarang</button>
+                            <a href="https://menujucalonhakim.web.app?track=${cfg.tr}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:#ffffff; border:1.5px solid #2563eb; color:#1d4ed8; font-weight:700; font-size:0.86rem; text-decoration:none;">
+                                <i class="fas fa-gift"></i> Coba Soal Bonus Gratis <i class="fas fa-external-link-alt" style="font-size:0.72rem;"></i>
+                            </a>
+                        </div>
+                        <div style="font-size:0.76rem; color:#64748b;">Masih ragu? Coba dulu paket soal bonus gratis di <b>menujucalonhakim.web.app</b> sebelum mengunci pilihan jalurmu.</div>
                     `;
                 } else if (access.status === 'locked_other') {
                     const targetView = access.chosenTrack === 'chu' ? 'cakim-chu' : (access.chosenTrack === 'cht' ? 'cakim-cht' : 'cakim-cha');
@@ -726,7 +738,13 @@ window.syncDailyCakimCodeUI = () => {
                         <div style="font-size:2.2rem;">💎</div>
                         <h3 style="margin:0; color:#0f172a;">Akses Khusus Paket Platinum</h3>
                         <p style="margin:0; max-width:460px; font-size:0.88rem; color:#475569;">Upgrade ke <b>Paket Platinum (Rp 99.000)</b> untuk mendapatkan kode unik harian &amp; akses penuh ke portal Menuju Calon Hakim (pilih 1 jalur: CHG, CHU, atau CHT).</p>
-                        <button type="button" class="btn-dash-gold" onclick="window.switchAppView('upgrade')"><i class="fas fa-crown"></i> Upgrade ke Platinum</button>
+                        <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:4px;">
+                            <button type="button" class="btn-dash-gold" onclick="window.switchAppView('upgrade')"><i class="fas fa-crown"></i> Upgrade ke Platinum</button>
+                            <a href="https://menujucalonhakim.web.app?track=${cfg.tr}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:#ffffff; border:1.5px solid #2563eb; color:#1d4ed8; font-weight:700; font-size:0.86rem; text-decoration:none;">
+                                <i class="fas fa-gift"></i> Coba Soal Bonus Gratis <i class="fas fa-external-link-alt" style="font-size:0.72rem;"></i>
+                            </a>
+                        </div>
+                        <div style="font-size:0.76rem; color:#64748b;">Ingin lihat dulu? Coba soal bonus gratis di <b>menujucalonhakim.web.app</b> sebelum upgrade.</div>
                     `;
                 }
             }
