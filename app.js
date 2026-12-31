@@ -533,8 +533,12 @@ window.switchAppView = (viewName) => {
         } else if (typeof window.renderPdfLibraryView === 'function') {
             window.renderPdfLibraryView();
         }
+    } else if (viewName === 'upgrade') {
+        if (typeof window.syncUpgradePackageButtons === 'function') window.syncUpgradePackageButtons();
+        if (typeof window.prefetchMidtransSnap === 'function') window.prefetchMidtransSnap();
     } else if (viewName === 'keranjang') {
         if (typeof window.renderKeranjangView === 'function') window.renderKeranjangView();
+        if (typeof window.prefetchMidtransSnap === 'function') window.prefetchMidtransSnap();
     } else if (viewName === 'cakim-cha' || viewName === 'cakim-chu' || viewName === 'cakim-cht') {
         const tr = viewName === 'cakim-chu' ? 'chu' : (viewName === 'cakim-cht' ? 'cht' : 'chg');
         if (typeof window.openCakimTrackView === 'function') {
@@ -10159,6 +10163,75 @@ function loadMidtransSnapScript(clientKey, isProduction) {
     });
 }
 
+window.prefetchMidtransSnap = async () => {
+    if (window._midtransPrefetchDone || document.getElementById('midtrans-snap-script')) return;
+    window._midtransPrefetchDone = true;
+    try {
+        const resp = await fetch('/api/midtrans', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'config' })
+        });
+        const cfg = await resp.json().catch(() => ({}));
+        if (cfg.ok && cfg.clientKey) {
+            await loadMidtransSnapScript(cfg.clientKey, Boolean(cfg.isProduction));
+        }
+    } catch (_) {
+        window._midtransPrefetchDone = false;
+    }
+};
+
+function openMidtransSnapWithLoading(snapToken, callbacks = {}) {
+    let closed = false;
+    let pollTimer = null;
+    const stopLoading = () => {
+        if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+        if (!closed) {
+            closed = true;
+            window._midtransCheckoutBusy = false;
+            try { Swal.close(); } catch (_) {}
+        }
+    };
+
+    Swal.fire({
+        title: 'Membuka Pembayaran...',
+        text: 'Mohon tunggu, sedang menampilkan pilihan metode bayar (QRIS / VA / E-Wallet)...',
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        didOpen: () => Swal.showLoading()
+    });
+
+    const isSnapVisible = () => {
+        const el = document.getElementById('snap-midtrans') || document.querySelector('iframe[id*="snap"], iframe[src*="midtrans"]');
+        if (!el) return false;
+        const style = window.getComputedStyle(el);
+        const rect = el.getBoundingClientRect();
+        return style.display !== 'none' && style.visibility !== 'hidden' && rect.width > 100 && rect.height > 100;
+    };
+
+    // Pantau sampai popup iframe Midtrans benar-benar muncul agar tidak ada jeda layar kosong
+    const startedAt = Date.now();
+    pollTimer = setInterval(() => {
+        if (isSnapVisible()) {
+            setTimeout(stopLoading, 200);
+        } else if (Date.now() - startedAt > 18000) {
+            stopLoading();
+        }
+    }, 120);
+
+    try {
+        window.snap.pay(snapToken, {
+            onSuccess: (...args) => { stopLoading(); if (callbacks.onSuccess) callbacks.onSuccess(...args); },
+            onPending: (...args) => { stopLoading(); if (callbacks.onPending) callbacks.onPending(...args); },
+            onError: (...args) => { stopLoading(); if (callbacks.onError) callbacks.onError(...args); },
+            onClose: (...args) => { stopLoading(); if (callbacks.onClose) callbacks.onClose(...args); }
+        });
+    } catch (err) {
+        stopLoading();
+        throw err;
+    }
+}
+
 async function verifyMidtransOrderAndReload(orderId) {
     if (!window.currentUser || !orderId) return;
     try {
@@ -10194,6 +10267,7 @@ async function verifyMidtransOrderAndReload(orderId) {
 }
 
 window.mulaiBayarMidtrans = async (packageId) => {
+    if (window._midtransCheckoutBusy) return;
     if (typeof window.isTierAlreadyOwned === 'function' && window.isTierAlreadyOwned(packageId)) {
         return Swal.fire({
             icon: 'success',
@@ -10214,10 +10288,12 @@ window.mulaiBayarMidtrans = async (packageId) => {
         });
     }
 
+    window._midtransCheckoutBusy = true;
     Swal.fire({
         title: 'Menyiapkan Pembayaran...',
-        text: 'Menghubungkan ke Midtrans Checkout',
+        text: 'Menghubungkan ke Midtrans Checkout — mohon tunggu sebentar...',
         allowOutsideClick: false,
+        allowEscapeKey: false,
         didOpen: () => Swal.showLoading()
     });
 
@@ -10238,9 +10314,8 @@ window.mulaiBayarMidtrans = async (packageId) => {
 
         if (data.clientKey) {
             await loadMidtransSnapScript(data.clientKey, Boolean(data.isProduction));
-            Swal.close();
             if (window.snap && typeof window.snap.pay === 'function') {
-                window.snap.pay(data.token, {
+                openMidtransSnapWithLoading(data.token, {
                     onSuccess: () => verifyMidtransOrderAndReload(data.orderId),
                     onPending: () => verifyMidtransOrderAndReload(data.orderId),
                     onError: () => Swal.fire('Pembayaran Gagal', 'Transaksi dibatalkan atau gagal diproses Midtrans.', 'error'),
@@ -10250,6 +10325,7 @@ window.mulaiBayarMidtrans = async (packageId) => {
             }
         }
 
+        window._midtransCheckoutBusy = false;
         Swal.close();
         if (data.redirectUrl) {
             window.open(data.redirectUrl, '_blank', 'noopener');
@@ -10266,6 +10342,7 @@ window.mulaiBayarMidtrans = async (packageId) => {
             });
         }
     } catch (err) {
+        window._midtransCheckoutBusy = false;
         Swal.fire('Gagal Membuka Pembayaran', err.message, 'error');
     }
 };
@@ -10471,10 +10548,12 @@ window.cekStatusOrderMidtrans = async (orderId) => {
 };
 
 window.lanjutBayarOrderMidtrans = async (orderId) => {
+    if (window._midtransCheckoutBusy) return;
     const order = (window._cachedUserOrders || []).find(o => o.orderId === orderId);
     if (!order) return;
     if (order.snapToken && window.snap && typeof window.snap.pay === 'function') {
-        window.snap.pay(order.snapToken, {
+        window._midtransCheckoutBusy = true;
+        openMidtransSnapWithLoading(order.snapToken, {
             onSuccess: async () => {
                 await verifyMidtransOrderAndReload(order.orderId);
                 window.renderKeranjangView();
