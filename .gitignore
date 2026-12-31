@@ -11,3 +11,10 @@ firebase-admin-tool.ps1
 deep_analysis_report.json
 functions/node_modules/
 .firebase/
+
+# Internal working & promo files (do not commit / deploy)
+bank_soal_tkp_1360.json
+export_protama/
+promo-images/
+promo-kit.html
+video-output/

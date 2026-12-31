@@ -746,6 +746,56 @@ exports.midtransApi = onRequest(
         });
       }
 
+      if (action === "syncDowngradeCakimToFree") {
+        const superAdmins = [
+          "ilhamnp22@gmail.com",
+          "inurprtma22@gmail.com",
+          "admin.menujuasn@gmail.com",
+          "ariaipit17@gmail.com"
+        ];
+        if (!superAdmins.includes(String(email || "").toLowerCase().trim())) {
+          return res.status(403).json({ error: "Akses ditolak: khusus Super Admin." });
+        }
+        const targetEmail = String(body.targetEmail || "").toLowerCase().trim();
+        if (!targetEmail || !targetEmail.includes("@")) {
+          return res.status(400).json({ error: "Email target tidak valid." });
+        }
+
+        let targetUid = "";
+        try {
+          const authUser = await admin.auth().getUserByEmail(targetEmail);
+          targetUid = authUser.uid || "";
+        } catch (eAuth) {}
+
+        const matchedRefs = [];
+        if (targetUid) {
+          const refByUid = db.collection("cpns_users").doc(targetUid);
+          const snapByUid = await refByUid.get();
+          if (snapByUid.exists) matchedRefs.push(refByUid);
+        }
+        if (matchedRefs.length === 0) {
+          const qSnap = await db.collection("cpns_users").where("email", "==", targetEmail).limit(5).get();
+          qSnap.forEach(d => matchedRefs.push(d.ref));
+        }
+
+        if (matchedRefs.length === 0) {
+          return res.json({ ok: true, updated: false, reason: "not_found_in_menuju_asn", email: targetEmail });
+        }
+
+        const downgradePatch = {
+          isPaid: false,
+          tier: "free",
+          platinumCakimTrack: admin.firestore.FieldValue.delete(),
+          downgradedVia: "menuju_calon_hakim_admin",
+          downgradedBy: String(email || "").toLowerCase().trim(),
+          downgradedAtMs: Date.now(),
+          updatedAtMs: Date.now()
+        };
+        await Promise.all(matchedRefs.map(r => r.set(downgradePatch, { merge: true })));
+
+        return res.json({ ok: true, updated: true, count: matchedRefs.length, email: targetEmail });
+      }
+
       if (action === "checkStatus") {
         const orderId = String(body.orderId || "").trim();
         if (!orderId) return res.status(400).json({ error: "orderId wajib diisi." });
