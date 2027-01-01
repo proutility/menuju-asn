@@ -11650,7 +11650,7 @@ window._loadScriptOnce = (src) => {
 };
 
 window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
-    const v = '2.9.32';
+    const v = '2.9.33';
     const map = {
         cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
         tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],
@@ -11677,7 +11677,49 @@ const AKBAR_MAX_QUOTA = 150;
 const AKBAR_START_MS = new Date('2027-01-03T19:00:00+07:00').getTime();
 const AKBAR_END_MS = new Date('2027-01-03T22:00:00+07:00').getTime();
 
-window._akbarRegistrations = window._akbarRegistrations || [];
+const AKBAR_SEED_PARTICIPANTS = [
+    { nama: 'Rizky Pratama', instansi: 'Kementerian Keuangan', tier: 'SILVER', t: '2027-01-01T08:12:00+07:00' },
+    { nama: 'Nadia Kusuma', instansi: 'Mahkamah Agung RI', tier: 'PLATINUM', t: '2027-01-01T08:25:00+07:00' },
+    { nama: 'Dimas Saputra', instansi: 'Kejaksaan Agung RI', tier: 'GOLD', t: '2027-01-01T08:38:00+07:00' },
+    { nama: 'Siti Rahmawati', instansi: 'Kementerian Hukum dan HAM', tier: 'BRONZE', t: '2027-01-01T08:47:00+07:00' },
+    { nama: 'Fajar Nugroho', instansi: 'Badan Pemeriksa Keuangan', tier: 'FREE', t: '2027-01-01T09:03:00+07:00' },
+    { nama: 'Aulia Putri', instansi: 'Kementerian Kesehatan', tier: 'SILVER', t: '2027-01-01T09:16:00+07:00' },
+    { nama: 'Bagas Mahendra', instansi: 'Pemprov DKI Jakarta', tier: 'FREE', t: '2027-01-01T09:28:00+07:00' },
+    { nama: 'Intan Permata', instansi: 'Kementerian Luar Negeri', tier: 'GOLD', t: '2027-01-01T09:41:00+07:00' },
+    { nama: 'Hendra Wijaya', instansi: 'Badan Kepegawaian Negara', tier: 'BRONZE', t: '2027-01-01T09:55:00+07:00' },
+    { nama: 'Dewi Lestari', instansi: 'Kemendikbudristek', tier: 'FREE', t: '2027-01-01T10:08:00+07:00' },
+    { nama: 'Arif Hidayat', instansi: 'Kementerian Perhubungan', tier: 'SILVER', t: '2027-01-01T10:19:00+07:00' },
+    { nama: 'Tiara Sari', instansi: 'Pemprov Jawa Barat', tier: 'FREE', t: '2027-01-01T10:32:00+07:00' },
+    { nama: 'Yoga Setiawan', instansi: 'Kementerian PUPR', tier: 'BRONZE', t: '2027-01-01T10:44:00+07:00' },
+    { nama: 'Rani Puspita', instansi: 'Kementerian Kominfo', tier: 'PLATINUM', t: '2027-01-01T10:58:00+07:00' },
+    { nama: 'Ilham Maulana', instansi: 'Pemkot Surabaya', tier: 'FREE', t: '2027-01-01T11:11:00+07:00' },
+    { nama: 'Vina Oktaviani', instansi: 'Badan Pusat Statistik', tier: 'SILVER', t: '2027-01-01T11:26:00+07:00' },
+    { nama: 'Rama Kurniawan', instansi: 'Kementerian Pertanian', tier: 'FREE', t: '2027-01-01T11:42:00+07:00' },
+    { nama: 'Melati Anggraini', instansi: 'BPKP', tier: 'GOLD', t: '2027-01-01T12:05:00+07:00' },
+    { nama: 'Teguh Santoso', instansi: 'Pemprov Jawa Tengah', tier: 'BRONZE', t: '2027-01-01T12:18:00+07:00' },
+    { nama: 'Fitri Handayani', instansi: 'Kementerian Sosial', tier: 'FREE', t: '2027-01-01T12:36:00+07:00' },
+    { nama: 'Gilang Ramadhan', instansi: 'Kementerian ESDM', tier: 'SILVER', t: '2027-01-01T12:51:00+07:00' },
+    { nama: 'Citra Maharani', instansi: 'Pemprov Bali', tier: 'FREE', t: '2027-01-01T13:09:00+07:00' },
+    { nama: 'Bima Prakoso', instansi: 'Kementerian Dalam Negeri', tier: 'BRONZE', t: '2027-01-01T13:24:00+07:00' },
+    { nama: 'Laras Wibowo', instansi: 'Kementerian Perdagangan', tier: 'FREE', t: '2027-01-01T13:45:00+07:00' },
+    { nama: 'Zaki Firmansyah', instansi: 'Pemkot Bandung', tier: 'SILVER', t: '2027-01-01T14:02:00+07:00' }
+].map((p, i) => ({
+    uid: `seed_akbar_${String(i + 1).padStart(2, '0')}`,
+    nama: p.nama,
+    instansi: p.instansi,
+    photoURL: '',
+    tier: p.tier,
+    registeredAt: new Date(p.t).getTime(),
+    isSeed: true
+}));
+
+function akbarMergeRegistrations(liveRows = []) {
+    const merged = [...AKBAR_SEED_PARTICIPANTS, ...liveRows];
+    merged.sort((a, b) => (a.registeredAt || 0) - (b.registeredAt || 0));
+    return merged;
+}
+
+window._akbarRegistrations = akbarMergeRegistrations([]);
 window._akbarUnsubscribe = window._akbarUnsubscribe || null;
 window._akbarModalSearch = window._akbarModalSearch || '';
 window._akbarCountdownTimer = window._akbarCountdownTimer || null;
@@ -11821,8 +11863,7 @@ window.initSimulasiAkbarListener = () => {
                     registeredAt: Number(d.registeredAt || 0)
                 });
             });
-            rows.sort((a, b) => (a.registeredAt || 0) - (b.registeredAt || 0));
-            window._akbarRegistrations = rows;
+            window._akbarRegistrations = akbarMergeRegistrations(rows);
             window._akbarLoadedOnce = true;
             window.renderSimulasiAkbarUI();
             if (document.getElementById('akbarModalRosterList')) {
@@ -12025,7 +12066,7 @@ window.renderAkbarModalRosterList = () => {
                 <div class="akbar-roster-inst"><i class="fas fa-building" style="font-size:0.65rem;opacity:0.7;"></i> ${akbarEsc(r.instansi)}</div>
                 <div class="akbar-roster-time"><i class="far fa-clock"></i> ${akbarEsc(akbarFormatTime(r.registeredAt))} • ${akbarEsc(r.tier)}</div>
             </div>
-            ${isAdmin ? `<button type="button" class="akbar-del-btn" title="Hapus pendaftar (Admin)" onclick="window.hapusPesertaAkbarAdmin('${akbarEsc(r.uid)}', '${akbarEsc(r.nama)}')"><i class="fas fa-trash"></i></button>` : ''}
+            ${isAdmin && !r.isSeed ? `<button type="button" class="akbar-del-btn" title="Hapus pendaftar (Admin)" onclick="window.hapusPesertaAkbarAdmin('${akbarEsc(r.uid)}', '${akbarEsc(r.nama)}')"><i class="fas fa-trash"></i></button>` : ''}
         </div>
     `).join('');
 };
@@ -12140,7 +12181,8 @@ window.daftarSimulasiAkbar = async () => {
         const regCol = collection(db, COLLECTIONS.SESSIONS, AKBAR_EVENT_DOC_ID, 'registrations');
         const snap = await getDocs(regCol);
         const already = snap.docs.some(d => d.id === user.uid);
-        if (!already && snap.size >= AKBAR_MAX_QUOTA) {
+        const totalCurrent = AKBAR_SEED_PARTICIPANTS.length + snap.size;
+        if (!already && totalCurrent >= AKBAR_MAX_QUOTA) {
             return Swal.fire('Kuota Penuh', `Mohon maaf, kuota 150 peserta ${AKBAR_EVENT_TITLE} sudah terpenuhi.`, 'warning');
         }
         await setDoc(doc(db, COLLECTIONS.SESSIONS, AKBAR_EVENT_DOC_ID, 'registrations', user.uid), {
@@ -12151,7 +12193,7 @@ window.daftarSimulasiAkbar = async () => {
             tier: String(prof.tier || 'free').toUpperCase(),
             registeredAt: Date.now()
         });
-        const newRank = already ? (akbarGetMyRegistration()?.rankNo || 1) : (snap.size + 1);
+        const newRank = already ? (akbarGetMyRegistration()?.rankNo || totalCurrent) : (totalCurrent + 1);
         const okRes = await Swal.fire({
             icon: 'success',
             title: 'Pendaftaran Berhasil!',
