@@ -618,6 +618,56 @@ window.buildCakimPortalUrl = (track, embedded) => {
     return `https://menujucalonhakim.web.app?track=${tr}${embedded ? '&embedded=1' : ''}${code ? '&code=' + encodeURIComponent(code) : ''}`;
 };
 
+window.showPlatinumTwoAccessModal = async (track = '', emailOverride = '') => {
+    const cleanEm = String(emailOverride || window.currentUser?.email || 'akun Google Anda').toLowerCase().trim();
+    const tr = String(track || window.currentUserProfile?.platinumCakimTrack || '').toUpperCase().trim();
+    const hasTrack = ['CHG', 'CHU', 'CHT'].includes(tr);
+    const trLabel = tr === 'CHU' ? 'Calon Hakim Umum (CHU)' : (tr === 'CHT' ? 'Calon Hakim TUN (CHT)' : 'Calon Hakim Agama (CHG)');
+    const cakimUrl = `https://menujucalonhakim.web.app${hasTrack ? '?track=' + tr.toLowerCase() : ''}`;
+
+    return Swal.fire({
+        icon: 'success',
+        title: '🎉 Paket Platinum Aktif!',
+        width: 540,
+        html: `
+            <div style="font-size:0.86rem; color:#334155; line-height:1.55; text-align:left;">
+                <div style="text-align:center; margin-bottom:10px;">
+                    <span style="display:inline-block; background:linear-gradient(135deg,#0f2847,#1e40af); color:#fde047; font-size:0.72rem; font-weight:800; padding:4px 12px; border-radius:999px; letter-spacing:0.4px;">
+                        ✨ 1 AKUN GOOGLE = 2 AKSES LENGKAP (SKD + SKB)
+                    </span>
+                </div>
+                <div style="background:#eff6ff; border:1.5px solid #93c5fd; border-radius:12px; padding:11px 13px; margin-bottom:9px;">
+                    <div style="font-weight:800; color:#1e3a8a; font-size:0.88rem; margin-bottom:3px;">1️⃣ Akses SKD CPNS + TOEFL + PDF</div>
+                    <div style="font-size:0.8rem; color:#334155;">Web: <a href="https://menujuasn.id" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8; font-weight:800; text-decoration:underline;">menujuasn.id</a></div>
+                    <div style="font-size:0.77rem; color:#475569; margin-top:3px;">270 Paket Latihan SKD, 16 Tryout Akbar, Pusat Studi Animasi, AI Mentor, 560 Soal TOEFL, &amp; Download PDF.</div>
+                </div>
+                <div style="background:#ecfdf5; border:1.5px solid #6ee7b7; border-radius:12px; padding:11px 13px; margin-bottom:10px;">
+                    <div style="font-weight:800; color:#065f46; font-size:0.88rem; margin-bottom:3px;">2️⃣ Akses SKB • ${hasTrack ? trLabel : 'Menuju Calon Hakim (Pilih 1 Jalur)'}</div>
+                    <div style="font-size:0.8rem; color:#334155;">Web: <a href="${cakimUrl}" target="_blank" rel="noopener noreferrer" style="color:#059669; font-weight:800; text-decoration:underline;">menujucalonhakim.web.app</a></div>
+                    <div style="font-size:0.77rem; color:#475569; margin-top:3px;">Seluruh modul hukum materil &amp; formil, Simulator Yustisial, Psikotes/TPA, Pusat Studi, &amp; Tryout Akbar.</div>
+                </div>
+                <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:10px; padding:9px 11px; font-size:0.79rem; color:#92400e; margin-bottom:10px;">
+                    🔑 <b>Tanpa Ribet Kode Harian:</b> Cukup <b>Login Google</b> dengan email yang sama (<b>${cleanEm}</b>) di kedua web — akses otomatis langsung terbuka!
+                </div>
+                <div style="text-align:center;">
+                    <a href="https://t.me/APP_CalonHakim" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; background:linear-gradient(135deg,#0284c7,#0ea5e9); color:#fff; text-decoration:none; font-size:0.79rem; font-weight:800; padding:7px 14px; border-radius:999px;">
+                        <i class="fab fa-telegram-plane"></i> Gabung Grup Telegram Calon Hakim
+                    </a>
+                </div>
+            </div>
+        `,
+        showCancelButton: hasTrack,
+        confirmButtonText: hasTrack ? 'Buka Portal Calon Hakim →' : 'Lanjut Pilih Jalur →',
+        cancelButtonText: 'Tetap di menujuasn.id',
+        confirmButtonColor: '#059669',
+        cancelButtonColor: '#0f2847'
+    }).then((res) => {
+        if (hasTrack && res && res.isConfirmed) {
+            window.open(cakimUrl, '_blank', 'noopener');
+        }
+    });
+};
+
 window.bukaModalPilihJalurPlatinum = async (preferredTrack = 'chg') => {
     const prof = window.currentUserProfile || {};
     const tier = String(prof.tier || 'free').toLowerCase();
@@ -674,7 +724,7 @@ window.bukaModalPilihJalurPlatinum = async (preferredTrack = 'chg') => {
             platinumCakimTrackSetAt: Date.now()
         });
         if (window.currentUserProfile) window.currentUserProfile.platinumCakimTrack = chosen;
-        await Swal.fire('Jalur Diaktifkan!', `Paket Platinum Anda kini terhubung ke jalur ${chosen.toUpperCase()}.`, 'success');
+        await window.showPlatinumTwoAccessModal(chosen, window.currentUser.email);
         const targetView = chosen === 'chu' ? 'cakim-chu' : (chosen === 'cht' ? 'cakim-cht' : 'cakim-cha');
         window.switchAppView(targetView);
     } catch (err) {
@@ -10273,12 +10323,16 @@ async function verifyMidtransOrderAndReload(orderId) {
         });
         const data = await resp.json().catch(() => ({}));
         if (data.activated) {
-            await Swal.fire({
-                icon: 'success',
-                title: 'Pembayaran Berhasil! 🎉',
-                text: `Paket ${data.tier ? data.tier.toUpperCase() : 'Satuan'} kamu sudah aktif otomatis. Halaman akan dimuat ulang.`,
-                confirmButtonColor: '#1e3a8a'
-            });
+            if (String(data.tier || '').toLowerCase() === 'platinum' && typeof window.showPlatinumTwoAccessModal === 'function') {
+                await window.showPlatinumTwoAccessModal(data.cakimTrack || '', window.currentUser?.email || '');
+            } else {
+                await Swal.fire({
+                    icon: 'success',
+                    title: 'Pembayaran Berhasil! 🎉',
+                    text: `Paket ${data.tier ? data.tier.toUpperCase() : 'Satuan'} kamu sudah aktif otomatis. Halaman akan dimuat ulang.`,
+                    confirmButtonColor: '#1e3a8a'
+                });
+            }
             window.location.reload();
         } else {
             Swal.fire({
