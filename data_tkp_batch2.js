@@ -42088,36 +42088,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diberi dua tugas mendesak sekaligus di Mal Pelayanan Publik Kota Palu: menyusun bahan paparan pimpinan untuk besok pagi dan memverifikasi berkas layanan warga yang tenggatnya sore ini. Sikap profesional Anda adalah...",
+    "soal": "Posisi Anda di bagian perencanaan menerima dua instruksi mendesak sekaligus: merevisi tabel DPA untuk rapat kepala dinas sore ini dan mengantar data dukung pemeriksaan inspektorat besok pagi. Tindakan paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan beban dua penugasan mendesak tersebut kepada pimpinan untuk memastikan mana di antara keduanya yang perlu didahulukan secara resmi",
-        "poin": 1
+        "teks": "Mengerjakan revisi DPA terlebih dahulu hingga tuntas kemudian melanjutkan berkas inspektorat pada malam hari.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menyusun skala prioritas berdasarkan tenggat terdekat, menuntaskan verifikasi berkas warga sore ini, lalu menyusun paparan pimpinan terstruktur",
+        "teks": "Memetakan tenggat serta tingkat urgensi kedua tugas lalu berkoordinasi dengan atasan mengenai prioritas kerja.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Mengoordinasikan pembagian sebagian pekerjaan verifikasi administratif standar dengan rekan seksi agar kedua tenggat selesai tepat mutu dan waktu",
+        "teks": "Menyelesaikan separuh revisi DPA lalu membagi sebagian input tabel pemeriksaan kepada rekan satu subbagian.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Menyelesaikan verifikasi berkas warga berprioritas tinggi dahulu sembari menyusun kerangka poin bahan paparan pimpinan di jeda waktu tersisa",
-        "poin": 4
+        "teks": "Menunggu konfirmasi tertulis dari kedua pemberi tugas sebelum mulai mengolah satu pun dokumen perencanaan.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Memprioritaskan penyusunan inti draf bahan paparan pimpinan terlebih dahulu baru merampungkan pemeriksaan berkas warga melalui kerja lembur sore",
-        "poin": 2
+        "teks": "Meminta penjadwalan ulang salah satu permintaan supaya kedua berkas bisa dikerjakan pada pekan berikutnya.",
+        "poin": 1
       }
     ],
     "kunci": "B",
-    "pembahasan": "Skor Tertinggi (B = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (D = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (B): Memetakan tenggat serta tingkat urgensi kedua tugas lalu berkoordinasi dengan atasan mengenai prioritas kerja.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1118",
@@ -43708,36 +43708,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Di luar jam dinas, seorang kerabat meminta Anda menggunakan pengaruh jabatan di Dinas Kependudukan dan Pencatatan Sipil Kota Bandar Lampung untuk mempercepat antrean berkas temannya. Sikap profesional Anda adalah...",
+    "soal": "Di tengah jam pelayanan, seorang paman jauh meminta Anda mempercepat penerbitan rekomendasi izin usahanya agar tidak menunggu antrean lima hari kerja. Sikap Anda yang paling menjaga profesionalisme ASN adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan perkiraan lama waktu penyelesaian layanan sesuai standar operasional agar kerabat dan temannya dapat memantau progres di aplikasi",
-        "poin": 3
+        "teks": "Menunda pembahasan permintaan keluarga itu sampai sore hari agar tidak terlihat warga lain di ruang tunggu.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengarahkan teman kerabat tersebut menggunakan jalur konsultasi resmi loket informasi bila membutuhkan penjelasan teknis",
+        "teks": "Menitipkan berkas tersebut pada rekan verifikator supaya tetap masuk antrean namun dipantau perkembangannya.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menyarankan kerabat menunggu proses antrean normal berjalan agar seluruh petugas loket terhindar dari potensi pengaduan ketidakadilan layanan",
-        "poin": 1
+        "teks": "Mengecek kelengkapan dokumennya sebentar agar ia tahu kekurangan berkas sebelum antre di loket reguler.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Menolak permintaan jalur khusus secara santun dan menjelaskan bahwa seluruh pemohon dilayani setara sesuai urutan sistem antrean resmi",
+        "teks": "Menjelaskan alur layanan resmi secara santun dan memproses berkas paman sesuai nomor urut antrean berlaku.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Membantu mengecek apakah dokumen persyaratan temannya sudah lengkap secara administrasi melalui daftar periksa tanpa mengintervensi antrean",
-        "poin": 4
+        "teks": "Mengarahkan paman menghubungi kepala seksi pelayanan agar mempertimbangkan alasan mendesak usahanya sendiri.",
+        "poin": 3
       }
     ],
     "kunci": "D",
-    "pembahasan": "Skor Tertinggi (D = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (D): Menjelaskan alur layanan resmi secara santun dan memproses berkas paman sesuai nomor urut antrean berlaku.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1115",
@@ -45328,36 +45328,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Setelah laporan resmi Dinas Kesehatan Kota Palangkaraya dikirim ke kementerian, Anda baru menyadari terdapat kesalahan ketik angka pada salah satu tabel lampiran yang Anda susun. Tindakan profesional Anda adalah...",
+    "soal": "Lima menit setelah laporan serapan triwulan dikirim ke kementerian, Anda menemukan selisih pembulatan Rp1,2 juta pada lampiran dua. Langkah paling akuntabel adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan temuan salah ketik kepada pimpinan tim dan menghubungi narahubung kementerian secara informal lebih dulu guna konfirmasi ralat",
-        "poin": 4
+        "teks": "Membiarkan laporan berjalan sementara karena nilainya relatif kecil dibanding total pagu anggaran instansi.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Meninjau kembali besaran dampak salah ketik terhadap simpulan laporan sembari mencatat perbaikan pada arsip internal versi terbaru di unit",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Segera mengakui kekeliruan kepada atasan, menyiapkan surat ralat resmi dengan angka valid, dan memperketat daftar periksa sebelum pengiriman",
+        "teks": "Menyusun surat ralat resmi lengkap dengan bukti hitung benar lalu melaporkannya ke atasan dan kementerian.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Menyiapkan file perbaikan internal terlebih dahulu agar siap dikirimkan saat evaluator menanyakan angka itu.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Menyiapkan berkas pemutakhiran data yang akurat beserta kronologi sumber angkanya agar siap diterbitkan sebagai lampiran adendum koreksi",
-        "poin": 3
+        "teks": "Mencatat selisih tersebut pada arsip pribadi untuk dikoreksi sekalian saat pelaporan triwulan berikutnya tiba.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menunggu hasil verifikasi awal tim kementerian apabila terdapat klarifikasi resmi supaya revisi seluruh lampiran dapat dikirimkan sekaligus secara profesional",
-        "poin": 1
+        "teks": "Menghubungi staf teknis kementerian melalui pesan singkat untuk menyampaikan akan ada revisi lampiran nanti.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menyusun surat ralat resmi lengkap dengan bukti hitung benar lalu melaporkannya ke atasan dan kementerian.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1295",
@@ -46948,36 +46948,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Atasan memberikan kritik cukup tajam terhadap hasil kerja pertama Anda di Kantor Kesyahbandaran Pelabuhan Kota Padang di hadapan beberapa anggota tim. Sikap profesional Anda adalah...",
+    "soal": "Dalam rapat evaluasi mingguan, kepala bidang mengkritik tajam sistematika naskah kajian pertama Anda karena dianggap kurang berbasis data lapangan. Respons profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengucapkan terima kasih atas koreksi terbuka tersebut lalu menyusun revisi cepat laporan tanpa membela diri atas kendala teknis lapangan bagi layanan publik",
+        "teks": "Menjelaskan keterbatasan waktu pengumpulan data awal agar atasan memahami konteks penyusunan dokumen tersebut.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menjelaskan secara ringkas faktor kendala teknis di lapangan pada akhir sesi supaya rekan tim memahami konteks penyusunan draf awal tersebut",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mempelajari kembali dokumen referensi kerja unit terdahulu seusai rapat agar kesalahan serupa tidak terulang pada tugas proyek selanjutnya di lingkungan kerja",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menerima masukan dengan lapang dada, mencatat poin perbaikan spesifik, dan segera memperbaikinya sebagai standar kualitas kerja berikutnya",
+        "teks": "Mencatat seluruh masukan substansi secara objektif lalu memperbaiki kajian dengan menambahkan bukti lapangan.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menyimak evaluasi atasan dengan tenang di forum lalu meminta waktu diskusi singkat setelah rapat guna menyamakan standar ekspektasi kerja sesuai alur berlaku",
+        "label": "C",
+        "teks": "Menyampaikan terima kasih atas kritik tersebut dan menjanjikan perbaikan format pada naskah kajian mendatang.",
         "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Meminta rekan senior meninjau ulang hasil kritik agar bisa menyusun tanggapan pembelaan pada rapat berikutnya.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mengurangi porsi keterlibatan dalam penyusunan kajian serupa supaya menghindari risiko kesalahan analisis lagi.",
+        "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Skor Tertinggi (D = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mencatat seluruh masukan substansi secara objektif lalu memperbaiki kajian dengan menambahkan bukti lapangan.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1158",
@@ -48568,36 +48568,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diminta menggantikan rekan yang mendadak sakit untuk mempresentasikan materi teknis Kantor Pelayanan Pajak Pratama Kota Pekanbaru dua jam lagi, padahal Anda baru memegang garis besar materinya. Sikap Anda adalah...",
+    "soal": "Dua jam sebelum jadwal paparan lintas dinas, penyaji utama mendadak dirawat karena demam tinggi dan Anda diminta menggantikannya. Tindakan paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengusulkan kepada panitia acara untuk memajukan sesi pembicara lain terlebih dahulu sehingga Anda memiliki tambahan waktu mendalami salindia",
-        "poin": 2
+        "teks": "Mempelajari poin kunci bahan paparan bersama staf teknis terkait lalu menyampaikan presentasi secara lugas.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Berkoordinasi bersama pimpinan rapat mengenai penjadwalan ulang sesi materi teknis tersebut apabila tingkat kedalaman data belum siap dipaparkan",
+        "teks": "Menyarankan rapat ditunda hingga penyaji utama pulih kembali agar tidak terjadi kekeliruan penjelasan teknis.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Menerima amanah, segera memetakan inti data paparan secara cepat, serta berkoordinasi singkat untuk poin krusial agar presentasi tetap berbobot secara profesional",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menyanggupi penugasan pimpinan dan memfokuskan penyampaian secara cermat pada data tertulis di salindia agar seluruh informasi tetap akurat",
+        "teks": "Membacakan ulang slaid yang sudah disiapkan secara tertib sembari mencatat pertanyaan teknis untuk dijawab nanti.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Mengusulkan kepada pimpinan agar hanya membagikan ringkasan cetak tanpa sesi pemaparan lisan di forum itu.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Meminta bantuan staf penyusun data pendamping turut hadir di sesi tanya jawab sehingga kendala detail teknis dapat dijelaskan bersama tuntas",
+        "teks": "Meminta panitia menggeser urutan paparan unit Anda ke sesi akhir supaya tersedia tambahan waktu membaca materi.",
         "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (D = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mempelajari poin kunci bahan paparan bersama staf teknis terkait lalu menyampaikan presentasi secara lugas.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1163",
@@ -50188,36 +50188,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Regulasi teknis terbaru di bidang tugas Dinas Sosial Daerah Kota Pekanbaru baru saja terbit dan mengubah hampir separuh prosedur kerja lama. Respons profesional Anda adalah...",
+    "soal": "Saat menyusun berita acara hasil uji petik lapangan, Anda mendapati salah satu tim belum menandatangani daftar hadir padahal benar-benar bertugas di lokasi. Sikap tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan masa transisi bertahap antara prosedur lama dan ketentuan baru sembari menunggu diterbitkannya petunjuk teknis tertulis internal",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan satu bidang membuat sesi diskusi bedah pasal singkat di ruang kerja agar pemahaman seluruh pelaksana teknis segera seragam",
+        "teks": "Mencantumkan keterangan tertulis di catatan kaki bahwa anggota terkait belum membubuhkan paraf kehadiran fisik.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menunda pencetakan berita acara akhir selama satu hari sambil menunggu tanda tangan lengkap anggota tersebut.",
+        "poin": 4
+      },
+      {
         "label": "C",
-        "teks": "Segera menelaah naskah regulasi baru secara menyeluruh, merangkum poin perubahannya, dan menerapkannya bersama tim dalam alur kerja harian",
+        "teks": "Memverifikasi bukti kehadiran lain seperti foto kegiatan dan log tugas lalu melengkapi tanda tangan secara sah.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Memfokuskan penerapan aturan baru pada jenis berkas prioritas yang diaudit sambil tetap menyempurnakan daftar periksa operasional harian",
-        "poin": 1
+        "teks": "Meneruskan dokumen tanpa satu tanda tangan tersebut agar jadwal penyerahan arsip mingguan tidak terlewati.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mempelajari perubahan prosedur pokok lebih dulu sambil mengonfirmasi jadwal resmi bimbingan teknis instansi pusat untuk penyelarasan detail",
-        "poin": 4
+        "teks": "Menghapus nama anggota itu dari daftar hadir kegiatan supaya berkas tampak rapi tanpa kolom kosong tersisa.",
+        "poin": 1
       }
     ],
     "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (C): Memverifikasi bukti kehadiran lain seperti foto kegiatan dan log tugas lalu melengkapi tanda tangan secara sah.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1564",
@@ -51808,36 +51808,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diberi dua tugas mendesak sekaligus di Dinas Lingkungan Hidup Daerah Kota Denpasar: menyusun bahan paparan pimpinan untuk besok pagi dan memverifikasi berkas layanan warga yang tenggatnya sore ini. Sikap profesional Anda adalah...",
+    "soal": "Penerapan aplikasi presensi wajah baru memicu kebingungan sejumlah pegawai senior sehingga antrean masuk gedung memanjang pada minggu pertama. Peran profesional Anda sebagai staf yang mahir aplikasi adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memprioritaskan penyusunan inti draf bahan paparan pimpinan terlebih dahulu baru merampungkan pemeriksaan berkas warga melalui kerja lembur sore",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mengoordinasikan pembagian sebagian pekerjaan verifikasi administratif standar dengan rekan seksi agar kedua tenggat selesai tepat mutu dan waktu",
+        "teks": "Mengusulkan kepada bagian kepegawaian agar membuka sesi sosialisasi ulang bagi seluruh pegawai pekan depan.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Menyelesaikan verifikasi berkas warga berprioritas tinggi dahulu sembari menyusun kerangka poin bahan paparan pimpinan di jeda waktu tersisa",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyusun skala prioritas berdasarkan tenggat terdekat, menuntaskan verifikasi berkas warga sore ini, lalu menyusun paparan pimpinan terstruktur",
+        "label": "B",
+        "teks": "Membuat panduan ringkas bergambar serta mendampingi pegawai yang kesulitan agar proses presensi cepat lancar.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Melaporkan beban dua penugasan mendesak tersebut kepada pimpinan untuk memastikan mana di antara keduanya yang perlu didahulukan secara resmi",
+        "label": "C",
+        "teks": "Fokus menyelesaikan presensi pribadi lebih pagi karena pengelolaan adaptasi sistem adalah tugas tim pengembang.",
         "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Membantu langsung pegawai di sekitar meja kerja ketika diminta tanpa mengganggu tugas rutin yang sedang jalan.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengarahkan pegawai yang bingung supaya menonton video tutorial resmi yang sudah diunggah di grup kantor.",
+        "poin": 2
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Skor Tertinggi (D = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (C = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Membuat panduan ringkas bergambar serta mendampingi pegawai yang kesulitan agar proses presensi cepat lancar.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1472",
@@ -53428,36 +53428,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Di luar jam dinas, seorang kerabat meminta Anda menggunakan pengaruh jabatan di Mal Pelayanan Publik Kota Cirebon untuk mempercepat antrean berkas temannya. Sikap profesional Anda adalah...",
+    "soal": "Di sela cuti tahunan bersama keluarga, rekan pengganti menghubungi Anda karena kata sandi folder data laporan audit bulanan tidak bisa diakses. Sikap paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menolak permintaan jalur khusus secara santun dan menjelaskan bahwa seluruh pemohon dilayani setara sesuai urutan sistem antrean resmi",
-        "poin": 5
+        "teks": "Menjanjikan bantuan pengecekan berkas sesudah jadwal liburan keluarga selesai dua hari kemudian di kantor.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menjelaskan perkiraan lama waktu penyelesaian layanan sesuai standar operasional agar kerabat dan temannya dapat memantau progres di aplikasi",
+        "teks": "Meminta rekan tersebut menghubungi admin jaringan terlebih dahulu untuk reset akses sesuai SOP keamanan data.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Membantu mengecek apakah dokumen persyaratan temannya sudah lengkap secara administrasi melalui daftar periksa tanpa mengintervensi antrean",
-        "poin": 4
+        "teks": "Memberikan akses resmi melalui prosedur serah terima aman serta memastikan tautan laporan segera terbuka.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menyarankan kerabat menunggu proses antrean normal berjalan agar seluruh petugas loket terhindar dari potensi pengaduan ketidakadilan layanan",
-        "poin": 1
+        "teks": "Menjelaskan letak berkas cadangan pada server internal agar rekan dapat mengambil dokumen tanpa menunggu lama.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mengarahkan teman kerabat tersebut menggunakan jalur konsultasi resmi loket informasi bila membutuhkan penjelasan teknis",
-        "poin": 2
+        "teks": "Menonaktifkan sementara notifikasi pesan kerja agar waktu istirahat cuti tahunan tidak terganggu urusan dinas.",
+        "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Skor Tertinggi (A = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (C = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Memberikan akses resmi melalui prosedur serah terima aman serta memastikan tautan laporan segera terbuka.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1387",
@@ -55048,36 +55048,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Setelah laporan resmi Dinas Kesehatan Kota Tarakan dikirim ke kementerian, Anda baru menyadari terdapat kesalahan ketik angka pada salah satu tabel lampiran yang Anda susun. Tindakan profesional Anda adalah...",
+    "soal": "Target verifikasi proposal bantuan dinaikkan 30% menjelang akhir semester tanpa tambahan staf baru. Cara paling konstruktif menghadapi kondisi tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyiapkan berkas pemutakhiran data yang akurat beserta kronologi sumber angkanya agar siap diterbitkan sebagai lampiran adendum koreksi",
+        "teks": "Menyampaikan analisis beban kerja kepada pimpinan sambil tetap memproses antrean proposal sesuai urutan masuk.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menunggu hasil verifikasi awal tim kementerian apabila terdapat klarifikasi resmi supaya revisi seluruh lampiran dapat dikirimkan sekaligus secara profesional",
-        "poin": 1
+        "teks": "Menambah jam lembur terjadwal secara bergantian bersama tim supaya seluruh proposal tuntas tepat pada waktunya.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Segera mengakui kekeliruan kepada atasan, menyiapkan surat ralat resmi dengan angka valid, dan memperketat daftar periksa sebelum pengiriman",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Meninjau kembali besaran dampak salah ketik terhadap simpulan laporan sembari mencatat perbaikan pada arsip internal versi terbaru di unit",
+        "teks": "Mengutamakan proposal bernilai besar terlebih dahulu lalu menunda berkas kecil sampai awal semester depan.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Menyederhanakan ceklis pemeriksaan berulang bersama tim agar akurasi tetap terjaga saat mengejar target baru.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Melaporkan temuan salah ketik kepada pimpinan tim dan menghubungi narahubung kementerian secara informal lebih dulu guna konfirmasi ralat",
-        "poin": 4
+        "teks": "Menolak sebagian proposal dengan kekurangan minor lebih cepat agar statistik penyelesaian tampak tinggi di sistem.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyederhanakan ceklis pemeriksaan berulang bersama tim agar akurasi tetap terjaga saat mengejar target baru.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1517",
@@ -56668,36 +56668,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Atasan memberikan kritik cukup tajam terhadap hasil kerja pertama Anda di Kantor Kesyahbandaran Pelabuhan Kota Bandar Lampung di hadapan beberapa anggota tim. Sikap profesional Anda adalah...",
+    "soal": "Anda ditugaskan menjadi notulis rapat koordinasi strategis tetapi ada beberapa istilah keuangan daerah yang belum familiar bagi Anda. Tindakan paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan secara ringkas faktor kendala teknis di lapangan pada akhir sesi supaya rekan tim memahami konteks penyusunan draf awal tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menyimak evaluasi atasan dengan tenang di forum lalu meminta waktu diskusi singkat setelah rapat guna menyamakan standar ekspektasi kerja sesuai alur berlaku",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mengucapkan terima kasih atas koreksi terbuka tersebut lalu menyusun revisi cepat laporan tanpa membela diri atas kendala teknis lapangan bagi layanan publik",
+        "teks": "Merekam bagian pembahasan teknis sesuai izin peserta untuk ditinjau kembali bersama rekan setelah rapat usai.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menyerahkan draf notula yang belum terisi bagian istilah sulit itu agar diperbaiki sendiri oleh pimpinan rapat.",
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Mencatat istilah secara akurat lalu mengonfirmasi artinya kepada pejabat keuangan sebelum notula difinalisasi.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Mempelajari kembali dokumen referensi kerja unit terdahulu seusai rapat agar kesalahan serupa tidak terulang pada tugas proyek selanjutnya di lingkungan kerja",
+        "teks": "Mencari definisi istilah tersebut lewat mesin pencari setelah rapat selesai tanpa menanyakannya ke narasumber.",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menerima masukan dengan lapang dada, mencatat poin perbaikan spesifik, dan segera memperbaikinya sebagai standar kualitas kerja berikutnya",
-        "poin": 5
+        "teks": "Menuliskan rangkuman keputusan pokok memakai bahasa umum yang mudah dipahami agar terhindar dari salah kutip.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Skor Tertinggi (E = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (B = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mencatat istilah secara akurat lalu mengonfirmasi artinya kepada pejabat keuangan sebelum notula difinalisasi.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1519",
@@ -58288,36 +58288,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diminta menggantikan rekan yang mendadak sakit untuk mempresentasikan materi teknis Dinas Sosial Daerah Kota Bengkulu dua jam lagi, padahal Anda baru memegang garis besar materinya. Sikap Anda adalah...",
+    "soal": "Saat meninjau naskah perjanjian kerja sama vendor IT, Anda menemukan klausul denda keterlambatan yang merugikan instansi namun dokumen sudah diparaf dua pejabat sebelumnya. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengusulkan kepada panitia acara untuk memajukan sesi pembicara lain terlebih dahulu sehingga Anda memiliki tambahan waktu mendalami salindia",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Meminta bantuan staf penyusun data pendamping turut hadir di sesi tanya jawab sehingga kendala detail teknis dapat dijelaskan bersama tuntas",
+        "teks": "Menghubungi staf legal rekanan untuk menanyakan alasan penyusunan besaran denda keterlambatan yang sangat kecil.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Menerima amanah, segera memetakan inti data paparan secara cepat, serta berkoordinasi singkat untuk poin krusial agar presentasi tetap berbobot",
-        "poin": 5
+        "label": "B",
+        "teks": "Meminta pertimbangan rekan sejawat mengenai apakah klausul itu layak dipersoalkan setelah dua paraf terpasang.",
+        "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Berkoordinasi bersama pimpinan rapat mengenai penjadwalan ulang sesi materi teknis tersebut apabila tingkat kedalaman data belum siap dipaparkan",
+        "label": "C",
+        "teks": "Tetap memproses penandatanganan kontrak tepat waktu karena pejabat sebelumnya tentu sudah memeriksa substansinya.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Menyampaikan catatan risiko hukum secara objektif dengan usulan revisi klausul sebelum kontrak resmi diteken.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menyanggupi penugasan pimpinan dan memfokuskan penyampaian secara cermat pada data tertulis di salindia agar seluruh informasi tetap akurat",
+        "teks": "Melampirkan memo singkat tentang kelemahan klausul tersebut agar menjadi bahan pertimbangan pimpinan terakhir.",
         "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyampaikan catatan risiko hukum secara objektif dengan usulan revisi klausul sebelum kontrak resmi diteken.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1386",
@@ -59908,36 +59908,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Regulasi teknis terbaru di bidang tugas Kantor Imigrasi Kelas I Kota Jambi baru saja terbit dan mengubah hampir separuh prosedur kerja lama. Respons profesional Anda adalah...",
+    "soal": "Unit kerja Anda memperoleh nilai evaluasi kinerja sedikit turun akibat keterlambatan pembaruan dashboard mingguan. Sebagai koordinator data, langkah pemulihan terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mempelajari perubahan prosedur pokok lebih dulu sambil mengonfirmasi jadwal resmi bimbingan teknis instansi pusat untuk penyelarasan detail",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan satu bidang membuat sesi diskusi bedah pasal singkat di ruang kerja agar pemahaman seluruh pelaksana teknis segera seragam",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Segera menelaah naskah regulasi baru secara menyeluruh, merangkum poin perubahannya, dan menerapkannya bersama tim dalam alur kerja harian",
+        "teks": "Menerapkan pengingat jadwal otomatis dan pembagian jadwal pembaruan jelas agar pelaporan konsisten tepat waktu.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Menjalankan masa transisi bertahap antara prosedur lama dan ketentuan baru sembari menunggu diterbitkannya petunjuk teknis tertulis internal",
+        "label": "B",
+        "teks": "Mengusulkan perubahan siklus pembaruan dashboard dari mingguan menjadi dua mingguan agar tim tidak terbebani.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Memfokuskan penerapan aturan baru pada jenis berkas prioritas yang diaudit sambil tetap menyempurnakan daftar periksa operasional harian",
+        "label": "C",
+        "teks": "Menjelaskan kepada penilai bahwa penurunan skor terutama disebabkan keterlambatan input dari bidang teknis lain.",
         "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Mengirim imbauan tertulis kepada seluruh penanggung jawab bidang agar disiplin menyetor data tiap Jumat siang.",
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menangani pembaruan dashboard seorang diri selama satu bulan ke depan untuk memastikan keterlambatan tidak ulang.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menerapkan pengingat jadwal otomatis dan pembagian jadwal pembaruan jelas agar pelaporan konsisten tepat waktu.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1833",
@@ -61528,36 +61528,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diberi dua tugas mendesak sekaligus di Dinas Lingkungan Hidup Daerah Kota Banda Aceh: menyusun bahan paparan pimpinan untuk besok pagi dan memverifikasi berkas layanan warga yang tenggatnya sore ini. Sikap profesional Anda adalah...",
+    "soal": "Sebuah seminar nasional menuntut staf menyusun infografis data kependudukan menarik, padahal latar belakang Anda sepenuhnya analisis teks. Tindakan paling adaptif dan profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun skala prioritas berdasarkan tenggat terdekat, menuntaskan verifikasi berkas warga sore ini, lalu menyusun paparan pimpinan terstruktur",
+        "teks": "Mempelajari prinsip visualisasi data dasar lalu berkolaborasi dengan desainer internal agar hasilnya akurat.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Melaporkan beban dua penugasan mendesak tersebut kepada pimpinan untuk memastikan mana di antara keduanya yang perlu didahulukan secara resmi dan profesional",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menyelesaikan verifikasi berkas warga berprioritas tinggi dahulu sembari menyusun kerangka poin bahan paparan pimpinan di jeda waktu tersisa sesuai alur berlaku",
+        "teks": "Menyusun draf alur pesan serta tabel angka rapi kemudian menyerahkan desain grafisnya kepada tim publikasi.",
         "poin": 4
       },
       {
+        "label": "C",
+        "teks": "Menyajikan materi dalam bentuk tabel rincian teks biasa karena format infografis dirasa kurang sesuai keahlian.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Mengoordinasikan pembagian sebagian pekerjaan verifikasi administratif standar dengan rekan seksi agar kedua tenggat selesai tepat mutu dan waktu",
+        "teks": "Memakai templat presentasi siap pakai yang tersedia agar infografis selesai tepat waktu dengan tampilan standar.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Memprioritaskan penyusunan inti draf bahan paparan pimpinan terlebih dahulu baru merampungkan pemeriksaan berkas warga melalui kerja lembur sore",
+        "teks": "Meminta atasan menugaskan pegawai lain yang memang sejak awal memiliki keahlian di bidang desain komunikasi.",
         "poin": 2
       }
     ],
     "kunci": "A",
-    "pembahasan": "Skor Tertinggi (A = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (C = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (A): Mempelajari prinsip visualisasi data dasar lalu berkolaborasi dengan desainer internal agar hasilnya akurat.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1787",
@@ -63148,36 +63148,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Di luar jam dinas, seorang kerabat meminta Anda menggunakan pengaruh jabatan di Dinas Penanaman Modal dan PTSP Kota Mataram untuk mempercepat antrean berkas temannya. Sikap profesional Anda adalah...",
+    "soal": "Rekan satu tim secara tidak sengaja menghapus lembar kerja rekap absensi bulanan sebelum dicadangkan ke drive bersama. Reaksi paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membantu mengecek apakah dokumen persyaratan temannya sudah lengkap secara administrasi melalui daftar periksa tanpa mengintervensi antrean",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menolak permintaan jalur khusus secara santun dan menjelaskan bahwa seluruh pemohon dilayani setara sesuai urutan sistem antrean resmi sesuai alur berlaku",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menyarankan kerabat menunggu proses antrean normal berjalan agar seluruh petugas loket terhindar dari potensi pengaduan ketidakadilan layanan",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Mengarahkan teman kerabat tersebut menggunakan jalur konsultasi resmi loket informasi bila membutuhkan penjelasan teknis terkait berkasnya",
+        "teks": "Melaporkan kehilangan berkas kepada kepala subbagian agar disediakan tambahan waktu penyelesaian rekap bulanan.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menjelaskan perkiraan lama waktu penyelesaian layanan sesuai standar operasional agar kerabat dan temannya dapat memantau progres di aplikasi",
+        "label": "B",
+        "teks": "Menyerahkan sepenuhnya perbaikan rekap tersebut kepada rekan yang menghapus karena bukan bagian tugas pribadi.",
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Tenang memulihkan versi riwayat sistem lalu menyiapkan pencadangan rutin otomatis supaya insiden serupa dicegah.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menanyakan kronologi penghapusan file itu lalu mengingatkan rekan supaya lebih berhati-hati pada folder bersama.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Membantu rekan menyusun ulang tabel absensi dari data mentah mesin sidik jari agar laporan tetap selesai tepat.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Skor Tertinggi (B = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Tenang memulihkan versi riwayat sistem lalu menyiapkan pencadangan rutin otomatis supaya insiden serupa dicegah.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1703",
@@ -64768,36 +64768,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Setelah laporan resmi Dinas Sosial Daerah Kota Pekanbaru dikirim ke kementerian, Anda baru menyadari terdapat kesalahan ketik angka pada salah satu tabel lampiran yang Anda susun. Tindakan profesional Anda adalah...",
+    "soal": "Seorang kontraktor menawarkan voucher belanja bernilai cukup besar sebagai tanda terima kasih setelah pekerjaan fisik selesai tepat waktu dan dinyatakan lolos uji mutu. Sikap berintegritas Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Meninjau kembali besaran dampak salah ketik terhadap simpulan laporan sembari mencatat perbaikan pada arsip internal versi terbaru di unit",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menyiapkan berkas pemutakhiran data yang akurat beserta kronologi sumber angkanya agar siap diterbitkan sebagai lampiran adendum koreksi",
+        "teks": "Menyarankan kontraktor mengalihkan nilainya menjadi sumbangan langsung bagi kegiatan sosial di panti asuhan.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menanyakan aturan internal kepada rekan senior mengenai batas nilai hadiah ucapan terima kasih pascapekerjaan.",
+        "poin": 2
+      },
+      {
         "label": "C",
-        "teks": "Melaporkan temuan salah ketik kepada pimpinan tim dan menghubungi narahubung kementerian secara informal lebih dulu guna konfirmasi ralat",
-        "poin": 4
+        "teks": "Menolak pemberian tersebut secara halus dan melaporkan peristiwa itu melalui kanal pengendalian gratifikasi.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menunggu hasil verifikasi awal tim kementerian apabila terdapat klarifikasi resmi supaya revisi seluruh lampiran dapat dikirimkan sekaligus sesuai alur berlaku",
+        "teks": "Menerima voucher itu lalu memakainya bersama tim kantor sebagai bentuk apresiasi atas keberhasilan proyek tim.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Segera mengakui kekeliruan kepada atasan, menyiapkan surat ralat resmi dengan angka valid, dan memperketat daftar periksa sebelum pengiriman",
-        "poin": 5
+        "teks": "Mengembalikan voucher tersebut tanpa berkomentar panjang supaya hubungan kerja tetap netral dan profesional.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Skor Tertinggi (E = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (C = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menolak pemberian tersebut secara halus dan melaporkan peristiwa itu melalui kanal pengendalian gratifikasi.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1613",
@@ -66388,36 +66388,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Atasan memberikan kritik cukup tajam terhadap hasil kerja pertama Anda di Puskesmas Kecamatan Kota Kupang di hadapan beberapa anggota tim. Sikap profesional Anda adalah...",
+    "soal": "Saat pelatihan teknis lanjutan, Anda melihat sebagian peserta mengobrol sehingga mengganggu konsentrasi narasumber maupun peserta lain. Tindakan paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menerima masukan dengan lapang dada, mencatat poin perbaikan spesifik, dan segera memperbaikinya sebagai standar kualitas kerja berikutnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menyimak evaluasi atasan dengan tenang di forum lalu meminta waktu diskusi singkat setelah rapat guna menyamakan standar ekspektasi kerja",
+        "teks": "Melirik atau memberi isyarat tenang kepada panitia pelatihan agar segera menertibkan jalannya sesi di kelas.",
         "poin": 4
       },
       {
+        "label": "B",
+        "teks": "Mengingatkan peserta tersebut secara santun untuk menghormati forum lalu fokus menyimak paparan narasumber.",
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Mengucapkan terima kasih atas koreksi terbuka tersebut lalu menyusun revisi cepat laporan tanpa membela diri atas kendala teknis lapangan",
-        "poin": 3
+        "teks": "Ikut mengabaikan suasana ramai itu karena mengendalikan ketertiban kelas merupakan kewajiban mutlak panitia.",
+        "poin": 1
       },
       {
         "label": "D",
-        "teks": "Mempelajari kembali dokumen referensi kerja unit terdahulu seusai rapat agar kesalahan serupa tidak terulang pada tugas proyek selanjutnya",
+        "teks": "Mencatat keluhan gangguan suasana tersebut pada lembar evaluasi pelatihan setelah seluruh sesi materi selesai.",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menjelaskan secara ringkas faktor kendala teknis di lapangan pada akhir sesi supaya rekan tim memahami konteks penyusunan draf awal tersebut",
-        "poin": 1
+        "teks": "Berpindah duduk ke barisan paling depan supaya tetap mampu menyerap materi utama dengan fokus maksimal.",
+        "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Skor Tertinggi (A = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (B = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengingatkan peserta tersebut secara santun untuk menghormati forum lalu fokus menyimak paparan narasumber.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1835",
@@ -68008,36 +68008,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diminta menggantikan rekan yang mendadak sakit untuk mempresentasikan materi teknis Badan Penanggulangan Bencana Daerah Kota Denpasar dua jam lagi, padahal Anda baru memegang garis besar materinya. Sikap Anda adalah...",
+    "soal": "Anda mengetahui prosedur arsip digital lama masih digunakan di subbagian sebelah sehingga pencarian dokumen memakan waktu tiga kali lipat. Langkah paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengusulkan kepada panitia acara untuk memajukan sesi pembicara lain terlebih dahulu sehingga Anda memiliki tambahan waktu mendalami salindia",
-        "poin": 2
+        "teks": "Tetap fokus menjaga kerapian arsip unit sendiri supaya capaian evaluasi internal tidak ikut terdampak masalah.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menyanggupi penugasan pimpinan dan memfokuskan penyampaian secara cermat pada data tertulis di salindia agar seluruh informasi tetap akurat",
+        "teks": "Mengirimkan berkas panduan pengarsipan baru melalui surel dinas supaya dapat dibaca saat tim sebelah senggang.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menerima amanah, segera memetakan inti data paparan secara cepat, serta berkoordinasi singkat untuk poin krusial agar presentasi tetap berbobot",
+        "teks": "Berbagi demonstrasi singkat cara pengindeksan digital baru agar efisiensi pencarian bisa dirasakan lintas unit.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Berkoordinasi bersama pimpinan rapat mengenai penjadwalan ulang sesi materi teknis tersebut apabila tingkat kedalaman data belum siap dipaparkan",
-        "poin": 1
+        "teks": "Menyebutkan ketidaksinkronan prosedur tersebut pada rapat evaluasi bulanan sebagai bahan catatan kepala kantor.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Meminta bantuan staf penyusun data pendamping turut hadir di sesi tanya jawab sehingga kendala detail teknis dapat dijelaskan bersama tuntas",
-        "poin": 3
+        "teks": "Menunggu permintaan bantuan resmi dari subbagian sebelah agar langkah perbaikan tidak dianggap mencampuri tim.",
+        "poin": 2
       }
     ],
     "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (B = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (C): Berbagi demonstrasi singkat cara pengindeksan digital baru agar efisiensi pencarian bisa dirasakan lintas unit.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1789",
@@ -69628,36 +69628,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Regulasi teknis terbaru di bidang tugas Sekretariat Daerah Provinsi Kota Samarinda baru saja terbit dan mengubah hampir separuh prosedur kerja lama. Respons profesional Anda adalah...",
+    "soal": "Jadwal pemeriksaan lapangan bentrok dengan tenggat pengisian penilaian sasaran kinerja pegawai pribadi di portal kepegawaian. Langkah pengelolaan waktu terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan penerapan aturan baru pada jenis berkas prioritas yang diaudit sambil tetap menyempurnakan daftar periksa operasional harian",
-        "poin": 1
+        "teks": "Menanyakan apakah tenggat portal SKP dapat diperpanjang satu hari bagi tim yang sedang menjalankan tugas luar.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menjalankan masa transisi bertahap antara prosedur lama dan ketentuan baru sembari menunggu diterbitkannya petunjuk teknis tertulis internal",
+        "teks": "Meminta rekan membantu mengunggah sebagian bukti kegiatan SKP sementara Anda fokus pada pemeriksaan lapangan.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Segera menelaah naskah regulasi baru secara menyeluruh, merangkum poin perubahannya, dan menerapkannya bersama tim dalam alur kerja harian",
-        "poin": 5
+        "teks": "Mengisi draf awal SKP secara ringkas sebelum berangkat dan melengkapi rincian bukti dukung sepulang dari lokasi.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mengajak rekan satu bidang membuat sesi diskusi bedah pasal singkat di ruang kerja agar pemahaman seluruh pelaksana teknis segera seragam",
-        "poin": 3
+        "teks": "Menunda pengisian SKP sampai seluruh rangkaian tugas luar kota selesai tanpa mengajukan konfirmasi ke pengelola.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mempelajari perubahan prosedur pokok lebih dulu sambil mengonfirmasi jadwal resmi bimbingan teknis instansi pusat untuk penyelarasan detail",
-        "poin": 4
+        "teks": "Menuntaskan pengisian SKP lebih awal di luar jam lapangan lalu menjalankan pemeriksaan sesuai jadwal resmi.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menuntaskan pengisian SKP lebih awal di luar jam lapangan lalu menjalankan pemeriksaan sesuai jadwal resmi.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_2017",
@@ -71248,36 +71248,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diberi dua tugas mendesak sekaligus di Badan Pengelola Keuangan Daerah Kota Palangkaraya: menyusun bahan paparan pimpinan untuk besok pagi dan memverifikasi berkas layanan warga yang tenggatnya sore ini. Sikap profesional Anda adalah...",
+    "soal": "Dalam sebuah rapat anggaran, atasan menanyakan kelayakan angka belanja pemeliharaan yang ternyata belum Anda verifikasi dengan harga pasar terbaru. Sikap paling jujur dan profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyelesaikan verifikasi berkas warga berprioritas tinggi dahulu sembari menyusun kerangka poin bahan paparan pimpinan di jeda waktu tersisa",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan beban dua penugasan mendesak tersebut kepada pimpinan untuk memastikan mana di antara keduanya yang perlu didahulukan secara resmi",
+        "teks": "Menyatakan angka tersebut sudah aman karena nominalnya tidak jauh berbeda dari pagu anggaran yang biasa dipakai.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Menjelaskan estimasi kisaran umum berdasarkan pengalaman proyek lain sambil menjanjikan konfirmasi tertulisnya.",
+        "poin": 3
+      },
+      {
         "label": "C",
-        "teks": "Memprioritaskan penyusunan inti draf bahan paparan pimpinan terlebih dahulu baru merampungkan pemeriksaan berkas warga melalui kerja lembur sore",
+        "teks": "Menoleh kepada staf perencana di sebelah untuk berharap ia langsung menjawab rincian satuan harga pemeliharaan.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Menyusun skala prioritas berdasarkan tenggat terdekat, menuntaskan verifikasi berkas warga sore ini, lalu menyusun paparan pimpinan terstruktur",
-        "poin": 5
+        "teks": "Menyebutkan bahwa angka tersebut masih memakai referensi tahun sebelumnya dan perlu disesuaikan kembali nanti.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mengoordinasikan pembagian sebagian pekerjaan verifikasi administratif standar dengan rekan seksi agar kedua tenggat selesai tepat mutu dan waktu",
-        "poin": 3
+        "teks": "Mengakui angka itu belum terverifikasi lalu meminta waktu singkat untuk mengecek pembanding pasar yang valid.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Skor Tertinggi (D = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Mengakui angka itu belum terverifikasi lalu meminta waktu singkat untuk mengecek pembanding pasar yang valid.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_2193",
@@ -72868,36 +72868,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Di luar jam dinas, seorang kerabat meminta Anda menggunakan pengaruh jabatan di Pengadilan Tata Usaha Negara Kota Gorontalo untuk mempercepat antrean berkas temannya. Sikap profesional Anda adalah...",
+    "soal": "Peralatan ukur lapangan di kantor mendadak rusak sehari sebelum jadwal inspeksi serentak lima lokasi strategis. Upaya solusi paling sigap adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menolak permintaan jalur khusus secara santun dan menjelaskan bahwa seluruh pemohon dilayani setara sesuai urutan sistem antrean resmi",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menjelaskan perkiraan lama waktu penyelesaian layanan sesuai standar operasional agar kerabat dan temannya dapat memantau progres di aplikasi",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Membantu mengecek apakah dokumen persyaratan temannya sudah lengkap secara administrasi melalui daftar periksa tanpa mengintervensi antrean",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyarankan kerabat menunggu proses antrean normal berjalan agar seluruh petugas loket terhindar dari potensi pengaduan ketidakadilan layanan",
+        "teks": "Menunda seluruh agenda inspeksi lima lokasi sampai proses pengadaan alat ukur baru rampung beberapa pekan lagi.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Mengatur ulang urutan jadwal inspeksi agar lokasi prioritas diperiksa memakai cadangan alat lain yang tersedia.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Berkoordinasi meminjam unit terkalibrasi dari instansi mitra sambil mengajukan perbaikan cepat ke bagian aset.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Melaporkan kerusakan alat tersebut secara resmi kepada atasan sambil menunggu arahan teknis mengenai penjadwalan.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mengarahkan teman kerabat tersebut menggunakan jalur konsultasi resmi loket informasi bila membutuhkan penjelasan teknis",
+        "teks": "Menggunakan alat ukur pribadi seadanya tanpa kalibrasi ulang agar dokumentasi pemeriksaan tetap tampak berjalan.",
         "poin": 2
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Skor Tertinggi (A = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (C = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Berkoordinasi meminjam unit terkalibrasi dari instansi mitra sambil mengajukan perbaikan cepat ke bagian aset.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1972",
@@ -74488,36 +74488,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Setelah laporan resmi Dinas Koperasi dan UKM Kota Padang dikirim ke kementerian, Anda baru menyadari terdapat kesalahan ketik angka pada salah satu tabel lampiran yang Anda susun. Tindakan profesional Anda adalah...",
+    "soal": "Anda menerima surel berisi instruksi pengiriman seluruh daftar gaji pegawai ke alamat surat elektronik pribadi seorang konsultan eksternal. Tindakan paling profesional adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu hasil verifikasi awal tim kementerian apabila terdapat klarifikasi resmi supaya revisi seluruh lampiran dapat dikirimkan sekaligus bagi layanan publik",
-        "poin": 1
+        "teks": "Membalas surel dengan menanyakan surat tugas serta perjanjian kerahasiaan resmi sebelum memproses data itu.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Meninjau kembali besaran dampak salah ketik terhadap simpulan laporan sembari mencatat perbaikan pada arsip internal versi terbaru di unit",
+        "teks": "Mengirimkan rekap statistik umum tanpa mencantumkan nama dan nomor rekening pribadi pegawai untuk keamanan.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Segera mengakui kekeliruan kepada atasan, menyiapkan surat ralat resmi dengan angka valid, dan memperketat daftar periksa sebelum pengiriman",
-        "poin": 5
+        "teks": "Mengabaikan surel tersebut dan menghapusnya begitu saja tanpa mencatat atau mengabari bagian keamanan sistem.",
+        "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menyiapkan berkas pemutakhiran data yang akurat beserta kronologi sumber angkanya agar siap diterbitkan sebagai lampiran adendum koreksi",
+        "teks": "Meneruskan surel tersebut kepada admin keamanan informasi kantor agar diperiksa apakah termasuk upaya penipuan.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Melaporkan temuan salah ketik kepada pimpinan tim dan menghubungi narahubung kementerian secara informal lebih dulu guna konfirmasi ralat",
-        "poin": 4
+        "teks": "Memverifikasi keabsahan permintaan ke pimpinan serta menolak pengiriman data sensitif di luar jalur resmi aman.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Skor Tertinggi (C = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Memverifikasi keabsahan permintaan ke pimpinan serta menolak pengiriman data sensitif di luar jalur resmi aman.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_1923",
@@ -76108,36 +76108,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Atasan memberikan kritik cukup tajam terhadap hasil kerja pertama Anda di Badan Penanggulangan Bencana Daerah Kota Denpasar di hadapan beberapa anggota tim. Sikap profesional Anda adalah...",
+    "soal": "Setelah mutasi jabatan ke bidang hukum, Anda menemukan tumpukan perkara lama yang belum terdokumentasi secara kronologis. Prioritas kerja awal paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyimak evaluasi atasan dengan tenang di forum lalu meminta waktu diskusi singkat setelah rapat guna menyamakan standar ekspektasi kerja",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menjelaskan secara ringkas faktor kendala teknis di lapangan pada akhir sesi supaya rekan tim memahami konteks penyusunan draf awal tersebut",
+        "teks": "Hanya berfokus menangani berkas perkara baru yang masuk selama masa jabatan sekarang supaya tidak terbebani.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Meminta staf lama menjelaskan secara lisan lima kasus yang paling menonjol untuk segera ditangani lebih dulu.",
+        "poin": 3
+      },
+      {
         "label": "C",
-        "teks": "Mempelajari kembali dokumen referensi kerja unit terdahulu seusai rapat agar kesalahan serupa tidak terulang pada tugas proyek selanjutnya",
+        "teks": "Mengusulkan pembentukan tim kecil sementara guna merapikan seluruh arsip perkara lama sebelum masa kerja aktif.",
         "poin": 2
       },
       {
         "label": "D",
-        "teks": "Mengucapkan terima kasih atas koreksi terbuka tersebut lalu menyusun revisi cepat laporan tanpa membela diri atas kendala teknis lapangan",
-        "poin": 3
+        "teks": "Menyusun inventarisasi perkara berdasarkan tenggat sidang terdekat lalu membangun sistem pencatatan kronologis.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menerima masukan dengan lapang dada, mencatat poin perbaikan spesifik, dan segera memperbaikinya sebagai standar kualitas kerja berikutnya",
-        "poin": 5
+        "teks": "Mempelajari seluruh berkas satu per satu sesuai urutan tahun masuk agar pemahaman latar kasus lebih menyeluruh.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Skor Tertinggi (E = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyusun inventarisasi perkara berdasarkan tenggat sidang terdekat lalu membangun sistem pencatatan kronologis.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_2057",
@@ -77728,36 +77728,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diminta menggantikan rekan yang mendadak sakit untuk mempresentasikan materi teknis Sekretariat Daerah Provinsi Kota Mataram dua jam lagi, padahal Anda baru memegang garis besar materinya. Sikap Anda adalah...",
+    "soal": "Rekan sejawat meminta Anda menandatangani berita acara serah terima barang yang fisiknya belum sempat Anda cek karena ia harus segera pulang. Sikap paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyanggupi penugasan pimpinan dan memfokuskan penyampaian secara cermat pada data tertulis di salindia agar seluruh informasi tetap akurat",
+        "teks": "Memeriksa cepat barang utama bernilai besar saja dan menunda pengecekan kelengkapan aksesori pada esok hari.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menerima amanah, segera memetakan inti data paparan secara cepat, serta berkoordinasi singkat untuk poin krusial agar presentasi tetap berbobot",
+        "teks": "Menolak halus untuk menandatangani sebelum fisik barang selesai diperiksa lalu menjadwalkan cek esok pagi.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Meminta bantuan staf penyusun data pendamping turut hadir di sesi tanya jawab sehingga kendala detail teknis dapat dijelaskan bersama tuntas",
-        "poin": 3
+        "teks": "Meminta bantuan pegawai lain di ruangan itu untuk menyaksikan barang sementara Anda memproses tanda tangannya.",
+        "poin": 2
       },
       {
         "label": "D",
-        "teks": "Berkoordinasi bersama pimpinan rapat mengenai penjadwalan ulang sesi materi teknis tersebut apabila tingkat kedalaman data belum siap dipaparkan",
-        "poin": 1
+        "teks": "Membubuhkan paraf sementara dengan catatan belum diperiksa penuh agar rekan bisa segera pulang tanpa menunggu.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mengusulkan kepada panitia acara untuk memajukan sesi pembicara lain terlebih dahulu sehingga Anda memiliki tambahan waktu mendalami salindia",
-        "poin": 2
+        "teks": "Menandatangani berkas tersebut atas dasar kepercayaan karena selama ini rekan tersebut dikenal jujur dan tertib.",
+        "poin": 1
       }
     ],
     "kunci": "B",
-    "pembahasan": "Skor Tertinggi (B = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (B): Menolak halus untuk menandatangani sebelum fisik barang selesai diperiksa lalu menjadwalkan cek esok pagi.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_2063",
@@ -79348,36 +79348,36 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Regulasi teknis terbaru di bidang tugas Balai Pemasyarakatan Kelas II Kota Samarinda baru saja terbit dan mengubah hampir separuh prosedur kerja lama. Respons profesional Anda adalah...",
+    "soal": "Hasil survei kepuasan internal menunjukkan waktu balasan surel antarbidang melebihi dua hari kerja. Sebagai analis kebijakan, langkah perbaikan paling terukur adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mempelajari perubahan prosedur pokok lebih dulu sambil mengonfirmasi jadwal resmi bimbingan teknis instansi pusat untuk penyelarasan detail",
+        "teks": "Mengaktifkan tanda terima baca dan pengingat otomatis surel supaya tiap staf lebih cepat menanggapi pesan masuk.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Segera menelaah naskah regulasi baru secara menyeluruh, merangkum poin perubahannya, dan menerapkannya bersama tim dalam alur kerja harian",
-        "poin": 5
+        "teks": "Menyarankan pegawai memakai aplikasi pesan instan saja untuk pertanyaan pendek agar tidak menumpuk di surel.",
+        "poin": 2
       },
       {
         "label": "C",
-        "teks": "Memfokuskan penerapan aturan baru pada jenis berkas prioritas yang diaudit sambil tetap menyempurnakan daftar periksa operasional harian",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Mengajak rekan satu bidang membuat sesi diskusi bedah pasal singkat di ruang kerja agar pemahaman seluruh pelaksana teknis segera seragam",
+        "teks": "Mengajak pimpinan bidang membahas hambatan komunikasi surel tersebut saat agenda rapat evaluasi kinerja bulanan.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Menyusun standar layanan balasan surel maksimal 24 jam kerja beserta alur eskalasi pesan mendesak lintas unit.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menjalankan masa transisi bertahap antara prosedur lama dan ketentuan baru sembari menunggu diterbitkannya petunjuk teknis tertulis internal",
-        "poin": 2
+        "teks": "Memaklumi keterlambatan balasan itu karena beban kerja tiap bidang memang meningkat menjelang tutup tahun kerja.",
+        "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Skor Tertinggi (B = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (A = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyusun standar layanan balasan surel maksimal 24 jam kerja beserta alur eskalasi pesan mendesak lintas unit.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   },
   {
     "id": "tkp2_2153",
@@ -80968,35 +80968,35 @@ window.DATA_TKP_BATCH2 = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Anda diberi dua tugas mendesak sekaligus di Kantor Pertanahan Wilayah Kota Pekanbaru: menyusun bahan paparan pimpinan untuk besok pagi dan memverifikasi berkas layanan warga yang tenggatnya sore ini. Sikap profesional Anda adalah...",
+    "soal": "Saat menghadapi jadwal lembur tiga malam berturut-turut demi rampungnya dokumen strategis, cara paling profesional menjaga mutu pekerjaan adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun skala prioritas berdasarkan tenggat terdekat, menuntaskan verifikasi berkas warga sore ini, lalu menyusun paparan pimpinan terstruktur",
+        "teks": "Mengatur jeda istirahat singkat, melakukan cek silang data berdua, dan memprioritaskan bagian berdampak besar.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Memprioritaskan penyusunan inti draf bahan paparan pimpinan terlebih dahulu baru merampungkan pemeriksaan berkas warga melalui kerja lembur sore",
+        "teks": "Meminta tambahan waktu penyerahan setengah hari supaya tim bisa merapikan tata letak dan ejaan dokumen kembali.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mengoordinasikan pembagian sebagian pekerjaan verifikasi administratif standar dengan rekan seksi agar kedua tenggat selesai tepat mutu dan waktu",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Melaporkan beban dua penugasan mendesak tersebut kepada pimpinan untuk memastikan mana di antara keduanya yang perlu didahulukan secara resmi dan profesional",
+        "teks": "Menyelesaikan dokumen secepat mungkin tanpa pemeriksaan akhir karena kelelahan membuat konsentrasi sudah turun.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menyelesaikan verifikasi berkas warga berprioritas tinggi dahulu sembari menyusun kerangka poin bahan paparan pimpinan di jeda waktu tersisa sesuai alur berlaku",
+        "label": "D",
+        "teks": "Membagi bab dokumen ke setiap anggota secara merata lalu menyatukan seluruh hasil ketikan pada jam akhir lembur.",
         "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengecek ulang bagian angka utama saja sebelum dicetak agar seluruh dokumen selesai tepat waktu tanpa penundaan.",
+        "poin": 3
       }
     ],
     "kunci": "A",
-    "pembahasan": "Skor Tertinggi (A = 5 poin):: Memprioritaskan penyelesaian akar masalah secara proaktif, kolaboratif, empatik, dan tetap berpedoman pada etika serta regulasi ASN.\nOpsi Pembanding (E = 4 poin):: Sudah menunjukkan respons positif dan sopan, namun cakupannya masih sebatas penanganan kasus sesaat tanpa perbaikan sistemik.\nPengecoh (1–3 poin):: Meski bernada normatif dan prosedural, opsi lain masih bersifat pasif, mendelegasikan tanggung jawab inti, atau kaku tanpa solusi nyata bagi warga/organisasi."
+    "pembahasan": "Poin 5 (A): Mengatur jeda istirahat singkat, melakukan cek silang data berdua, dan memprioritaskan bagian berdampak besar.\nAlasan:: Menunjukkan tanggung jawab, ketelitian, integritas, dan solusi terukur sesuai standar profesionalisme ASN dibanding opsi yang reaktif, pasif, atau menunda kewajiban."
   }
 ];

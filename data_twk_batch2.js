@@ -61094,409 +61094,409 @@ window.DATA_TWK_BATCH2 = [
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai kurator museum daerah di Kabupaten Sumba Timur, Anda melihat rancangan kebijakan bantuan pendidikan hanya diberikan kepada siswa dari sekolah favorit sehingga mengabaikan sekolah pinggiran. Hal ini bertentangan langsung dengan pengamalan Pancasila sila...",
+    "soal": "Ketika terjadi sengketa kewenangan antara dua lembaga negara yang kewenangannya diberikan langsung oleh UUD 1945, Mahkamah Konstitusi memutus pada tingkat pertama dan terakhir. Keputusan tersebut bersifat final dan mengikat karena mencerminkan prinsip...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) terkait prosedur pengambilan suara di dewan",
+        "teks": "Prinsip desentralisasi administratif guna mempercepat birokrasi pelayanan publik daerah.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) dalam menjamin kebebasan menjalankan",
+        "teks": "Keseimbangan fiskal antara pemerintah pusat dan daerah dalam penyusunan anggaran negara.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) tentang pertahanan kedaulatan wilayah dari ancaman luar",
+        "teks": "Asas otonomi luas bagi pemerintah provinsi mengelola urusan pemerintahan daerah sendiri.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi seluruh rakyat Indonesia) dalam pemerataan hak warga",
+        "teks": "Supremasi konstitusi agar kepastian hukum ketatanegaraan segera terwujud tanpa tafsir ganda.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) mengenai tata krama pergaulan internasional",
+        "teks": "Kewenangan legislasi penuh lembaga yudikatif untuk membentuk undang-undang pengganti.",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "D",
-    "pembahasan": "Sila ke-5 Pancasila menekankan pemerataan akses dan keadilan distributif bagi seluruh warga negara. Kebijakan pendidikan wajib menjangkau wilayah pinggiran secara setara."
+    "pembahasan": "Pasal 24C ayat (1) UUD 1945 menegaskan MK memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD secara final dan mengikat demi menjaga supremasi konstitusi dan kepastian hukum. Jawaban tepat: opsi D."
   },
   {
     "id": "twk2_1369",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai perencana anggaran dinas di Kota Palangkaraya, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "Pemerintah pusat menerbitkan aturan darurat untuk mengatasi gangguan ketertiban yang mengancam stabilitas ekonomi nasional saat DPR sedang masa reses. Menurut Pasal 22 UUD 1945, keberlanjutan aturan tersebut ditentukan melalui mekanisme...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia",
-        "benar": true,
-        "poin": 5
+        "teks": "Pemungutan suara terbuka kepala daerah seluruh provinsi untuk memastikan dukungan rakyat.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
+        "teks": "Pengesahan langsung Mahkamah Agung setelah menerima pertimbangan tertulis jaksa agung.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
-        "benar": false,
-        "poin": 0
+        "teks": "Persetujuan DPR pada masa persidangan berikutnya atau wajib dicabut bila tidak disetujui.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Rekomendasi Majelis Permusyawaratan Rakyat melalui sidang paripurna luar biasa tahunan.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
+        "teks": "Evaluasi berkala Badan Pemeriksa Keuangan pada laporan keuangan tahun anggaran berjalan.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "kunci": "C",
+    "pembahasan": "Pasal 22 UUD 1945 mengatur bahwa Perppu harus mendapat persetujuan DPR dalam persidangan berikutnya; jika tidak disetujui, Perppu tersebut harus dicabut. Jawaban tepat: opsi C."
   },
   {
     "id": "twk2_1372",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai administrator sistem OSS di Kabupaten Karangasem, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "Dalam pembahasan rancangan perda tata ruang pesisir, seorang legislator daerah mengusulkan klausul yang membolehkan warga lokal memblokade jalan lintas provinsi bila proyek tidak menyerap tenaga setempat. Tindakan korektif paling tepat sesuai pilar NKRI adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Menyetujui klausul sementara sebagai bentuk kompromi politik menghadapi masa kampanye daerah.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
+        "teks": "Menyerahkan penafsiran hak blokade tersebut kepada asosiasi pengusaha angkutan logistik.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
+        "teks": "Membatalkan seluruh pembangunan infrastruktur pelabuhan tanpa kajian ekonomi lanjutan pusat.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia",
+        "teks": "Menolak klausul blokade karena melanggar kesatuan wilayah serta kebebasan akses publik nasional.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
+        "teks": "Mengalihkan kewenangan jalan nasional ke pemerintah desa agar konflik mudah diredam warga.",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "D",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "pembahasan": "Dalam kerangka NKRI (Pasal 1 ayat 1 & Pasal 18 UUD 1945), otonomi daerah tidak boleh melanggar kepentingan umum, kesatuan wilayah, atau kelancaran akses lintas daerah. Jawaban tepat: opsi D."
   },
   {
     "id": "twk2_1374",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai perencana anggaran dinas di Kabupaten Toraja Utara, Anda melihat rancangan kebijakan bantuan pendidikan hanya diberikan kepada siswa dari sekolah favorit sehingga mengabaikan sekolah pinggiran. Hal ini bertentangan langsung dengan pengamalan Pancasila sila...",
+    "soal": "Sebuah kementerian melakukan audit pengelolaan dana hibah lintas tahun untuk memastikan tidak ada penyimpangan belanja. Lembaga negara yang memiliki mandat konstitusional memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) terkait prosedur pengambilan suara di dewan",
+        "teks": "Dewan Perwakilan Daerah yang mengajukan pertimbangan khusus rancangan undang-undang pajak.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) dalam menjamin kebebasan menjalankan",
-        "benar": false,
-        "poin": 0
-      },
-      {
-        "label": "C",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi seluruh rakyat Indonesia) dalam pemerataan hak warga",
+        "teks": "Badan Pemeriksa Keuangan yang menyerahkan hasil pemeriksaan kepada DPR, DPD, dan DPRD.",
         "benar": true,
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Ombudsman Republik Indonesia yang menerima laporan dugaan maladministrasi pelayanan umum.",
+        "benar": false,
+        "poin": 0
+      },
+      {
         "label": "D",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) tentang pertahanan kedaulatan wilayah dari ancaman luar",
+        "teks": "Mahkamah Konstitusi yang menguji kesesuaian substansi undang-undang terhadap konstitusi.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) mengenai tata krama pergaulan internasional",
+        "teks": "Komisi Yudisial yang bertugas mengawasi perilaku serta martabat para hakim di peradilan.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Sila ke-5 Pancasila menekankan pemerataan akses dan keadilan distributif bagi seluruh warga negara. Kebijakan pendidikan wajib menjangkau wilayah pinggiran secara setara."
+    "kunci": "B",
+    "pembahasan": "Pasal 23E UUD 1945 menetapkan BPK sebagai satu-satunya lembaga bebas dan mandiri pemeriksa keuangan negara dengan laporan diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya. Jawaban tepat: opsi B."
   },
   {
     "id": "twk2_1400",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai pranata komputer instansi di Kota Pontianak, Anda melihat rancangan kebijakan bantuan pendidikan hanya diberikan kepada siswa dari sekolah favorit sehingga mengabaikan sekolah pinggiran. Hal ini bertentangan langsung dengan pengamalan Pancasila sila...",
+    "soal": "Menghadapi maraknya ujaran pemecah belah antarwilayah di media sosial saat tahun politik, seorang ASN memilih memfasilitasi dialog warga lintas suku dengan menonjolkan kesamaan tujuan kebangsaan. Sikap tersebut selaras dengan hakikat Bhinneka Tunggal Ika berupa...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) dalam menjamin kebebasan menjalankan ajaran agama",
+        "teks": "Pemisahan ruang interaksi warga berdasarkan asal daerah untuk menghindari gesekan harian.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) terkait prosedur pengambilan suara di dewan",
+        "teks": "Penyeragaman seluruh adat lokal menjadi satu budaya tunggal agar pengelolaan negara praktis.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) tentang pertahanan kedaulatan wilayah dari ancaman luar",
+        "teks": "Pembatasan penggunaan bahasa daerah dalam forum budaya demi efisiensi komunikasi publik.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) mengenai tata krama pergaulan internasional",
+        "teks": "Pemberian hak istimewa politik khusus kepada kelompok mayoritas di tingkat pemerintahan kota.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi seluruh rakyat Indonesia) dalam pemerataan hak warga pada tingkat operasional secara terukur",
+        "teks": "Penyatuan keragaman sosial tanpa menghapus kekhasan budaya masing-masing kelompok masyarakat.",
         "benar": true,
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Sila ke-5 Pancasila menekankan pemerataan akses dan keadilan distributif bagi seluruh warga negara. Kebijakan pendidikan wajib menjangkau wilayah pinggiran secara setara."
+    "pembahasan": "Bhinneka Tunggal Ika bermakna berbeda-beda tetapi tetap satu jua: menjaga persatuan nasional sekaligus menghormati keragaman identitas budaya tanpa asimilasi paksa atau segregasi. Jawaban tepat: opsi E."
   },
   {
     "id": "twk2_1402",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai pejabat pengawas pelayanan di Kota Kendari, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "Warga di perbatasan timur mengeluhkan perbedaan standar layanan kesehatan dibanding ibu kota provinsi. Dalam perspektif Pasal 34 ayat (3) UUD 1945, kewajiban konstitusional negara terhadap persoalan tersebut adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia",
-        "benar": true,
-        "poin": 5
+        "teks": "Menyerahkan sepenuhnya pembiayaan puskesmas perbatasan kepada sumbangan swasta dan dermawan.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Mewajibkan pemerintah desa memungut iuran tambahan tinggi bagi setiap pasien rawat inap.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
-        "benar": false,
-        "poin": 0
+        "teks": "Menyediakan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak merata.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
+        "teks": "Mengutamakan fasilitas rujukan canggih di kota besar sampai pertumbuhan ekonomi desa stabil.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
+        "teks": "Membatasi jumlah pasien daerah terpencil yang berhak mengakses jaminan kesehatan nasional.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "kunci": "C",
+    "pembahasan": "Pasal 34 ayat (3) UUD 1945 menyatakan negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak bagi seluruh warga negara. Jawaban tepat: opsi C."
   },
   {
     "id": "twk2_1404",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai analis kebijakan muda di Kota Tarakan, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "DPR meminta keterangan resmi kepada pemerintah mengenai kebijakan impor pangan mendadak yang memicu penurunan harga gabah petani di beberapa provinsi. Langkah pengawasan DPR tersebut merupakan wujud penggunaan hak...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
+        "teks": "Protokoler sebagai wakil rakyat yang menghadiri acara resmi kenegaraan di tingkat kementerian.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
-        "benar": false,
-        "poin": 0
+        "teks": "Interpelasi guna meminta keterangan kebijakan penting strategis yang berdampak luas bagi rakyat.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Anggaran dalam menetapkan rincian belanja kementerian untuk tahun fiskal mendatang bersama presiden.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia",
-        "benar": true,
-        "poin": 5
+        "teks": "Legislasi terkait penyusunan ulang naskah akademik rancangan undang-undang perdagangan bebas.",
+        "benar": false,
+        "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
+        "teks": "Imunitas untuk melindungi pernyataan anggota dewan dari tuntutan hukum di luar gedung sidang.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "kunci": "B",
+    "pembahasan": "Sesuai Pasal 20A ayat (2) UUD 1945, hak interpelasi adalah hak DPR meminta keterangan kepada Pemerintah mengenai kebijakan pemerintah yang penting dan strategis serta berdampak luas. Jawaban tepat: opsi B."
   },
   {
     "id": "twk2_1430",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai kurator museum daerah di Kota Jayapura, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "Saat menyusun aturan penggunaan gedung pertemuan kabupaten, panitia memastikan setiap kelompok masyarakat mendapat jadwal seimbang tanpa memandang jumlah pengikut. Kebijakan tersebut terutama merealisasikan amanat Pancasila sebagai sumber segala hukum berupa...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
+        "teks": "Pemberian kewenangan eksklusif kepada panitia untuk memilih penyewa menurut selera pribadi.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
+        "teks": "Penerapan tarif sewa berjenjang tinggi agar hanya organisasi mapan yang memakai gedung daerah.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "C",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia sesuai ketentuan berlaku",
+        "teks": "Perlakuan adil dan setara di hadapan aturan publik bagi seluruh warga tanpa diskriminasi.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Dominasi kepentingan kelompok terbesar dalam menentukan agenda kegiatan budaya tahunan kota.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
+        "teks": "Penghapusan seluruh kegiatan lintas komunitas guna mencegah antrean jadwal pemakaian ruang.",
         "benar": false,
         "poin": 0
       }
     ],
     "kunci": "C",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "pembahasan": "Keadilan sosial dan kesetaraan akses ruang publik mencerminkan Sila Kelima Pancasila dan Pasal 27 ayat (1) UUD 1945 tentang persamaan kedudukan di dalam hukum dan pemerintahan. Jawaban tepat: opsi C."
   },
   {
     "id": "twk2_1461",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai staf sekretariat daerah di Kabupaten Manggarai, Anda melihat rancangan kebijakan bantuan pendidikan hanya diberikan kepada siswa dari sekolah favorit sehingga mengabaikan sekolah pinggiran. Hal ini bertentangan langsung dengan pengamalan Pancasila sila...",
+    "soal": "DPD mengajukan rancangan undang-undang yang berkaitan dengan perimbangan keuangan pusat dan daerah untuk dibahas lebih lanjut bersama DPR. Dasar konstitusional kewenangan DPD tersebut terdapat pada...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) dalam menjamin kebebasan menjalankan ajaran agama",
+        "teks": "Pasal 24B ayat (1) UUD 1945 tentang wewenang Komisi Yudisial mengusulkan hakim agung.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) terkait prosedur pengambilan suara di dewan",
-        "benar": false,
-        "poin": 0
+        "teks": "Pasal 22D ayat (1) UUD 1945 mengenai pengajuan RUU yang berkaitan dengan otonomi daerah.",
+        "benar": true,
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) mengenai tata krama pergaulan internasional",
+        "teks": "Pasal 17 ayat (2) UUD 1945 tentang hak prerogatif presiden mengangkat para menteri kabinet.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "D",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) tentang pertahanan kedaulatan wilayah dari ancaman luar",
+        "teks": "Pasal 19 ayat (1) UUD 1945 mengenai pemilihan umum anggota legislatif pusat dan daerah.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi seluruh rakyat Indonesia) dalam pemerataan hak warga",
-        "benar": true,
-        "poin": 5
+        "teks": "Pasal 28J ayat (2) UUD 1945 mengenai pembatasan hak asasi manusia melalui undang-undang.",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Sila ke-5 Pancasila menekankan pemerataan akses dan keadilan distributif bagi seluruh warga negara. Kebijakan pendidikan wajib menjangkau wilayah pinggiran secara setara."
+    "kunci": "B",
+    "pembahasan": "Pasal 22D ayat (1) UUD 1945 memberikan kewenangan kepada DPD mengajukan kepada DPR RUU yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, serta perimbangan keuangan. Jawaban tepat: opsi B."
   },
   {
     "id": "twk2_1494",
     "kategori": "TWK",
     "subKategori": "Pilar Negara",
     "mode": "baru",
-    "soal": "Sebagai administrator sistem OSS di Kabupaten Morowali, Anda melihat adanya diskriminasi antrean di loket layanan bagi warga penyandang disabilitas dan lansia. Penyediaan loket prioritas yang bermartabat merupakan wujud langsung pengamalan Pancasila sila...",
+    "soal": "Dalam rapat lintas kementerian, terjadi perdebatan antara percepatan eksploitasi tambang nikel dan perlindungan kawasan hutan adat masyarakat setempat. Penyelesaian kebijakan yang paling sejalan dengan Pasal 33 ayat (3) dan nilai Pancasila adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Sila Pertama Pancasila (Ketuhanan Yang Maha Esa) yang menjamin kebebasan memeluk agama dan menjalankan ibadah",
+        "teks": "Memindahkan warga adat keluar wilayah tanpa musyawarah guna mempercepat proses pembebasan lahan.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "B",
-        "teks": "Sila Kedua Pancasila (Kemanusiaan yang adil dan beradab) yang menjunjung tinggi martabat manusia",
-        "benar": true,
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Sila Ketiga Pancasila (Persatuan Indonesia) yang mengutamakan kesatuan wilayah negara di atas golongan",
+        "teks": "Membuka seluruh konsesi tambang tanpa kajian lingkungan agar pendapatan pajak segera melonjak.",
         "benar": false,
         "poin": 0
       },
       {
+        "label": "C",
+        "teks": "Mengelola sumber daya secara berkelanjutan demi sebesar-besar kemakmuran rakyat dan hak adat.",
+        "benar": true,
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Sila Keempat Pancasila (Kerakyatan dalam permusyawaratan) yang menjunjung keputusan bersama secara demokratis",
+        "teks": "Menghentikan permanen seluruh hilirisasi industri nasional demi menghindari diskusi masyarakat.",
         "benar": false,
         "poin": 0
       },
       {
         "label": "E",
-        "teks": "Sila Kelima Pancasila (Keadilan sosial bagi rakyat) yang mengatur distribusi kekayaan ekonomi secara merata",
+        "teks": "Mengalihkan hak penguasaan sumber daya tambang strategis kepada perusahaan swasta asing penuh.",
         "benar": false,
         "poin": 0
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Sila ke-2 menjunjung tinggi harkat, martabat, dan kesetaraan hak asasi manusia, termasuk memberi perlakuan bermartabat dan aksesibel bagi kelompok rentan."
+    "kunci": "C",
+    "pembahasan": "Pasal 33 ayat (3) UUD 1945 menegaskan bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat, serta Pasal 18B ayat (2) menghormati kesatuan masyarakat hukum adat. Jawaban tepat: opsi C."
   }
 ];

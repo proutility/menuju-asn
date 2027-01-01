@@ -7468,36 +7468,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim program mudik gratis bersama dinas perhubungan, kepolisian, dan operator terminal. Di tengah pelaksanaan, muncul kendala berupa perubahan mendadak titik keberangkatan armada. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dalam proyek penanganan kawasan kumuh bersama tiga dinas, terjadi perbedaan data jumlah rumah tidak layak huni yang akan direnovasi. Langkah kolaboratif terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera secara profesional",
+        "teks": "Menginisiasi rekonsiliasi data lapangan bersama guna menyepakati satu basis data valid lintas instansi.",
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Menjadwalkan rapat lanjutan minggu depan dengan mengundang badan statistik daerah sebagai penengah objektif.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menyerahkan keputusan pemilihan angka final sepenuhnya kepada pimpinan daerah agar tidak terjadi perdebatan.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menggunakan data dinas pengampu utama sementara waktu supaya pelaksanaan fisik tidak berhenti menunggu dengan pencatatan yang rapi dan jelas.",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Meminta tiap dinas mengirimkan metode hitung masing-masing agar perbedaan angka segera mudah ditelusuri.",
         "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menginisiasi rekonsiliasi data lapangan bersama guna menyepakati satu basis data valid lintas instansi.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_076",
@@ -7505,36 +7505,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim sinergi pengendalian inflasi daerah bersama tim TPID, Bulog, dan asosiasi pedagang pasar. Di tengah pelaksanaan, muncul kendala berupa perbedaan data stok gudang harian. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Mitra komunitas lingkungan mengajak instansi Anda mengadakan penanaman pohon pesisir bertepatan dengan peringatan hari bumi. Sikap membangun jejaring paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan pada unit terkait",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara profesional",
+        "teks": "Menyampaikan bahwa kegiatan tersebut belum masuk kalender dinas tahun ini sehingga sulit didukung penuh.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "label": "B",
+        "teks": "Menghubungkan perwakilan komunitas kepada bidang terkait agar jadwal pelaksanaan dapat disinergikan rapi bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Meminta komunitas mengajukan proposal lengkap terlebih dulu sebelum unit Anda membahas bentuk keterlibatan.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menyambut gagasan positif, menyelaraskan izin lokasi dan dukungan teknis, lalu terlibat aktif bersama warga.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menghadiri kegiatan seremonial sebagai bentuk dukungan moral sembari menilai potensi kerja sama berikutnya.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyambut gagasan positif, menyelaraskan izin lokasi dan dukungan teknis, lalu terlibat aktif bersama warga.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_077",
@@ -7542,36 +7542,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pengembangan mal pelayanan publik bersama imigrasi, kepolisian, dan perbankan daerah. Di tengah pelaksanaan, muncul kendala berupa ketidaksinkronan jam operasional loket mitra. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dua kepala bidang berbeda memiliki prioritas berseberangan mengenai penggunaan satu aula untuk acara sosialisasi serentak. Langkah mediasi kolaboratif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Mengusulkan penggabungan sesi pembukaan bersama apabila tema kedua kegiatan sosialisasi saling berkaitan dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Mengikuti siapa yang lebih dahulu mengirim surat peminjaman aula tanpa membuka diskusi alternatif bersama.",
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Memfasilitasi pertemuan singkat membandingkan kapasitas peserta lalu merancang jadwal bergantian atau ruang lain.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menyampaikan informasi bentrok jadwal itu kepada bagian umum agar segera diputuskan pemegang prioritas.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Membantu mengecek ketersediaan ruang rapat cadangan di gedung mitra supaya kedua jadwal tetap terlaksana.",
+        "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Memfasilitasi pertemuan singkat membandingkan kapasitas peserta lalu merancang jadwal bergantian atau ruang lain.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_078",
@@ -7579,36 +7579,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penanganan darurat banjir terpadu bersama BPBD, dinas PU, dan relawan komunitas. Di tengah pelaksanaan, muncul kendala berupa tumpang tindih pembagian wilayah evakuasi. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Seorang rekan dari dinas perhubungan menanyakan kontak pejabat teknis yang menangani drainase karena ada genangan berulang di persimpangan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Meneruskan pertanyaan lokasi genangan ke grup lintas instansi supaya tim terkait langsung menindaklanjuti.",
         "poin": 3
       },
       {
-        "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Menyebutkan nama bidang pengampu drainase lengkap dengan alamat kantor agar rekan mudah menghubungi resmi pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Segera memberikan kontak resmi pejabat terkait sekaligus membantu memperkenalkan maksud koordinasi singkatnya.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Meminta rekan tersebut mengirim surat resmi terlebih dulu agar koordinasi lintas dinas tercatat di arsip.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menyarankan rekan mencari nomor kontak dinas pekerjaan umum melalui laman resmi pemerintah kabupaten.",
+        "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Segera memberikan kontak resmi pejabat terkait sekaligus membantu memperkenalkan maksud koordinasi singkatnya.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_079",
@@ -7616,36 +7616,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pelatihan UMKM naik kelas bersama dinas koperasi, perguruan tinggi, dan marketplace lokal. Di tengah pelaksanaan, muncul kendala berupa perbedaan kurikulum pendampingan peserta. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Rapat lintas lembaga guna percepatan vaksinasi ternak berjalan lambat akibat masing-masing pihak hanya melaporkan capaian internal. Upaya menghidupkan sinergi adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Mengajak tiap lembaga berbagi satu praktik baik lapangan yang bisa direplikasi cepat oleh tim wilayah lain.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Mengakhiri rapat lebih cepat supaya setiap lembaga kembali bekerja mengejar target instansinya sendiri.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menggeser diskusi pada pemetaan hambatan bersama dan pembagian target kerja saling menguatkan antarlembaga pada kesempatan pertama yang tersedia.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Mencatat seluruh laporan capaian internal masing-masing peserta guna dilampirkan pada notula akhir rapat.",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Membuat rangkuman daftar kendala di papan tulis rapat supaya tindak lanjut tiap pihak tampak lebih jelas.",
         "poin": 3
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Menggeser diskusi pada pemetaan hambatan bersama dan pembagian target kerja saling menguatkan antarlembaga pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_080",
@@ -7653,36 +7653,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim integrasi data satu peta daerah bersama dinas tata ruang, BPN, dan dinas kehutanan. Di tengah pelaksanaan, muncul kendala berupa perbedaan format koordinat spasial antarinstansi. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Saat mengikuti pelatihan nasional, Anda duduk bersebelahan dengan perwakilan kementerian yang programnya sangat berkaitan dengan tugas daerah. Sikap terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Bertegur sapa ramah sepanjang sesi istirahat agar terbangun suasana akrab di antara sesama peserta diklat dengan pencatatan yang rapi dan jelas.",
         "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Mencatat materi paparan pembicara utama saja tanpa perlu memperkenalkan peran tugas instansi daerah sendiri.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera sesuai ketentuan",
+        "label": "C",
+        "teks": "Tetap berinteraksi hanya dengan sesama rombongan daerah sendiri agar terasa lebih nyaman selama pelatihan mengikuti ketentuan instansi yang berlaku.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Aktif bertukar pandangan, mendiskusikan peluang sinergi program, serta bertukar kontak resmi tindak lanjut.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menyimak pengalaman pelaksanaan program pusat dan menanyakan kendala umum yang relevan dengan daerah Anda bersama tim terkait secara terkoordinasi.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Aktif bertukar pandangan, mendiskusikan peluang sinergi program, serta bertukar kontak resmi tindak lanjut.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_081",
@@ -7690,36 +7690,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim kampanye literasi keamanan digital sekolah bersama diskominfo, dinas pendidikan, dan komite orang tua. Di tengah pelaksanaan, muncul kendala berupa perbedaan jadwal kesiapan sekolah sasaran. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Vendor pengadaan alat kesehatan lokal mengeluhkan lambatnya kejelasan jadwal uji fungsi yang melibatkan tiga tim pemeriksa berbeda. Langkah jejaring Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
+        "teks": "Mengoordinasikan jadwal uji fungsi terpadu bersama ketiga tim lalu mengabarkan kepastian waktu ke vendor.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Mengirimkan daftar berkas prasyarat uji kepada vendor agar pemeriksaan berjalan mulus saat tim berkumpul.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara profesional",
+        "teks": "Menjelaskan bahwa keterlambatan koordinasi tim pemeriksa bukan berada pada bagian komunikasi administrasi.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan sesuai ketentuan",
+        "label": "D",
+        "teks": "Menanyakan kendala ketersediaan anggota pada tiap tim pemeriksa sebelum mengusulkan opsi tanggal pengganti.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Meminta vendor menunggu undangan resmi dari panitia pemeriksaan tanpa memberikan estimasi waktu pasti.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengoordinasikan jadwal uji fungsi terpadu bersama ketiga tim lalu mengabarkan kepastian waktu ke vendor.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_082",
@@ -7764,36 +7764,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa pelaksanaan acara kantor bertepatan dengan waktu ibadah salah satu kelompok agama di tim. Agar dapat mengatur jadwal acara agar seluruh pegawai tetap dapat beribadah dengan tenang, sikap yang paling tepat adalah...",
+    "soal": "Anda ditempatkan di daerah pesisir yang terbiasa membuka rapat desa dengan doa adat setempat sebelum agenda resmi. Sikap adaptasi paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Meminta panitia langsung masuk agenda formal dinas karena acara memakai anggaran resmi pemerintah pusat.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan secara profesional",
+        "label": "B",
+        "teks": "Duduk tenang menyimak jalannya tradisi setempat sambil mempelajari tata krama lokal dari aparat desa.",
         "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menghormati tradisi pembukaan tersebut tanpa keberatan lalu mengambil alih sesi utama sesuai jadwal kerja pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengikuti doa adat dengan penuh hormat sembari tetap menjaga netralitas serta kelancaran agenda pemerintahan.",
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Mengusulkan agar sesi doa adat dipersingkat supaya waktu pembahasan teknis program tidak berkurang banyak.",
+        "poin": 2
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mengikuti doa adat dengan penuh hormat sembari tetap menjaga netralitas serta kelancaran agenda pemerintahan.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_084",
@@ -7801,36 +7801,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa keluhan warga pendatang yang merasa sulit mengakses informasi kegiatan sosial kelurahan. Agar dapat membuat kanal informasi inklusif bagi seluruh warga tanpa membedakan lama tinggal, sikap yang paling tepat adalah...",
+    "soal": "Warga di lingkungan tugas baru menyambut Anda dengan jamuan hidangan khas yang sebagian bahan dasarnya tidak Anda konsumsi karena alasan keyakinan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Mengucapkan terima kasih hangat atas sambutan, memilih hidangan yang sesuai keyakinan, dan menjaga keakraban.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
+        "label": "B",
+        "teks": "Menjelaskan secara santun pantangan makanan Anda lalu tetap ikut menikmati minuman atau kue yang tersedia mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menerima sapaan ramah warga dengan senyum sambil mencicipi sedikit buah segar di meja jamuan bersama.",
         "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menolak menghadiri acara jamuan tersebut untuk menghindari kecanggungan perbedaan aturan makan pribadi.",
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menyampaikan alasan kesehatan singkat agar tuan rumah tidak merasa tersinggung atas penolakan sebagian menu.",
+        "poin": 2
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengucapkan terima kasih hangat atas sambutan, memilih hidangan yang sesuai keyakinan, dan menjaga keakraban.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_085",
@@ -7838,36 +7838,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa konflik kecil antartetangga akibat perbedaan cara merayakan tradisi adat di gang sempit. Agar dapat memfasilitasi kesepakatan waktu dan ruang bersama yang saling menghormati, sikap yang paling tepat adalah...",
+    "soal": "Di tim kerja Anda, terdapat dua pegawai yang berbeda latar suku dan sesekali salah paham akibat nada bicara satu sama lain yang terdengar tegas. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
+        "teks": "Mengajak kedua pegawai berbincang ringan agar keduanya menyadari tidak ada niat merendahkan dalam diskusi.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Menjembatani komunikasi santun dengan menjelaskan gaya bahasa masing-masing serta membangun rasa saling paham.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Membiarkan keduanya menyelesaikan sendiri karena perbedaan logat bicara dianggap hal biasa di tempat kerja.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Membagi tugas kerja mereka secara terpisah sementara waktu supaya tidak terjadi gesekan komunikasi lanjutan.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Mengingatkan seluruh anggota tim agar memakai bahasa Indonesia jelas dan ramah pada setiap koordinasi kerja.",
+        "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menjembatani komunikasi santun dengan menjelaskan gaya bahasa masing-masing serta membangun rasa saling paham.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_086",
@@ -7875,36 +7875,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja penyandang disabilitas dengar kesulitan mengikuti rapat daring tanpa teks. Agar dapat mengaktifkan fitur takarir otomatis dan mengirim ringkasan rapat tertulis, sikap yang paling tepat adalah...",
+    "soal": "Saat bertugas di wilayah adat terpencil, jadwal sosialisasi program bertepatan dengan upacara panen raya yang dihadiri hampir seluruh warga. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar pada unit terkait",
+        "teks": "Berkonsultasi dengan tokoh adat guna memilih waktu pengganti paling nyaman sesudah rangkaian upacara usai.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial secara profesional",
+        "label": "B",
+        "teks": "Melaksanakan sosialisasi terbatas hanya bagi perangkat desa yang kebetulan sedang berjaga di balai kantor.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "label": "C",
+        "teks": "Mengirimkan selebaran informasi singkat melalui kepala dusun agar warga tetap mengetahui rencana program pada kesempatan pertama yang tersedia.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menghormati tradisi dengan menyesuaikan jadwal sosialisasi serta hadir menyapa warga dalam upacara panen.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Tetap menjalankan jadwal sosialisasi semula sesuai surat tugas meskipun hanya sedikit warga bisa menghadiri.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menghormati tradisi dengan menyesuaikan jadwal sosialisasi serta hadir menyapa warga dalam upacara panen.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_087",
@@ -7912,36 +7912,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rencana menu jamuan tamu kunjungan kerja lintas provinsi dengan pantangan makanan beragam. Agar dapat menyediakan variasi menu aman berlabel jelas agar semua tamu merasa dihargai, sikap yang paling tepat adalah...",
+    "soal": "Salah seorang tetangga baru di kompleks rumah dinas jarang bertegur sapa karena belum fasih bahasa Indonesia dan berasal dari daerah berbeda. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Menghormati privasi tetangga itu dengan tetap menjaga ketenangan lingkungan di sekitar rumah dinas saja.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Mengucapkan salam hangat setiap kali berpapasan guna menumbuhkan rasa aman dan nyaman bagi pendatang baru pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak ketua RT memperkenalkan warga baru tersebut kepada tetangga sekitar agar tidak merasa terasing.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Menyapa ramah terlebih dulu dengan bahasa sederhana serta mengundang keluarga baru pada kegiatan kerja bakti.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Menunggu keluarga baru tersebut lebih dulu berinisiatif menyapa karena setiap orang punya kebiasaan berbeda.",
+        "poin": 1
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Menyapa ramah terlebih dulu dengan bahasa sederhana serta mengundang keluarga baru pada kegiatan kerja bakti.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_088",
@@ -7949,36 +7949,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa penolakan sebagian warga terhadap petugas penyuluh dari luar daerah karena faktor bahasa. Agar dapat menggandeng tokoh lokal sebagai penerjemah budaya dan mendengarkan aspirasi warga, sikap yang paling tepat adalah...",
+    "soal": "Dalam acara makan bersama kantor menjelang hari besar keagamaan, seorang rekan minoritas merasa sungkan karena belum ada penanda bahan makanan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Menyerahkan pemilihan menu kepada masing-masing pegawai karena panitia sudah menyiapkan hidangan utama.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Mengingatkan panitia secara umum agar pada acara kantor berikutnya pilihan menu lebih bervariasi bagi semua.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Membantu memastikan penanda halal dan bahan alergen tersedia jelas agar seluruh rekan nyaman menikmati acara.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
+        "teks": "Menemani rekan tersebut memilih makanan aman yang dikenalinya sambil berbincang santai menjaga kehangatan.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Menanyakan kepada panitia katering mengenai menu ramah semua kalangan supaya tidak ada rekan terpinggirkan mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Membantu memastikan penanda halal dan bahan alergen tersedia jelas agar seluruh rekan nyaman menikmati acara.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_089",
@@ -7986,36 +7986,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa kesalahpahaman antara pegawai senior dan generasi muda soal etika menyapa di kantor. Agar dapat membangun dialog saling memahami antargenerasi demi budaya kerja yang harmonis, sikap yang paling tepat adalah...",
+    "soal": "Saat sosialisasi sanitasi di desa pegunungan, warga lebih mempercayai nasihat tetua adat dibanding penjelasan istilah medis rumit. Pendekatan terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Membagikan poster bergambar tentang pentingnya air bersih agar pesan visual bisa dipelajari secara mandiri.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Mendengarkan dulu kebiasaan turun-temurun warga sebelum memperkenalkan manfaat praktis perubahan sanitasi.",
+        "poin": 3
+      },
+      {
         "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Tetap membacakan materi teknis sesuai modul kesehatan pusat karena isinya sudah teruji secara ilmiah.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan pada unit terkait",
-        "poin": 3
+        "teks": "Merangkul tetua adat sebagai mitra edukasi serta menyampaikan pesan kesehatan dengan contoh budaya dekat.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Menggunakan perumpamaan sederhana sehari-hari dan menghindari istilah asing agar mudah diterima warga desa.",
         "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Merangkul tetua adat sebagai mitra edukasi serta menyampaikan pesan kesehatan dengan contoh budaya dekat.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_090",
@@ -8060,36 +8060,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, layanan pengaduan warga lewat telepon sering terlewat saat jam sibuk kantor. Untuk mewujudkan sistem pencatatan tiket aduan digital terpantau secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Unit kerja Anda meluncurkan sistem disposisi surat elektronik baru, namun sebagian staf senior masih memilih mencetak berkas dan meminta paraf manual. Langkah terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis pada unit terkait",
+        "teks": "Mengusulkan masa transisi dua minggu di mana berkas elektronik dan cetak berjalan berdampingan sementara waktu.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan secara terukur",
-        "poin": 1
+        "label": "B",
+        "teks": "Mengadakan pendampingan langsung bertahap beserta panduan ringkas agar seluruh staf percaya diri memakai sistem bersama tim terkait secara terkoordinasi.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "label": "C",
+        "teks": "Menunjukkan manfaat percepatan lacak surat digital secara ramah sembari membantu mengunggah surat pertama mereka.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini sesuai ketentuan",
+        "label": "D",
+        "teks": "Membagikan tautan video pelatihan resmi dari tim IT di grup kantor agar pegawai senior belajar mandiri dulu.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Meminta kepala kantor langsung melarang penggunaan kertas sejak besok supaya transisi berjalan cepat serentak.",
+        "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengadakan pendampingan langsung bertahap beserta panduan ringkas agar seluruh staf percaya diri memakai sistem bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_092",
@@ -8097,36 +8097,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pegawai baru belum memahami cara kerja tanda tangan elektronik tersertifikasi (TTE). Untuk mewujudkan penerapan TTE yang sah dan bebas kesalahan kirim secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Anda menerima tautan mencurigakan melalui surel mengatasnamakan pembaruan portal kepegawaian yang meminta kata sandi akun dinas. Tindakan paling aman adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Menghapus pesan mencurigakan itu lalu memeriksa kembali apakah akun dinas sudah aktif autentikasi dua faktor.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "label": "B",
+        "teks": "Meneruskan tangkapan layar surel ke grup kantor guna menanyakan apakah rekan lain juga menerima pesan serupa.",
         "poin": 2
       },
       {
+        "label": "C",
+        "teks": "Memverifikasi kebenaran surat elektronik tersebut langsung ke bagian kepegawaian melalui kontak resmi internal.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "teks": "Mengabaikan surel tersebut karena merasa sudah cukup waspada tanpa melaporkannya kepada tim pengelola sistem.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Tidak membuka tautan, segera melaporkan indikasi phishing ke admin keamanan siber, dan memperingatkan tim.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Tidak membuka tautan, segera melaporkan indikasi phishing ke admin keamanan siber, dan memperingatkan tim.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_093",
@@ -8134,36 +8134,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, terdapat perbedaan versi dokumen peraturan dalam folder bersama kantor. Untuk mewujudkan pengendalian versi dokumen tunggal agar tim tidak salah rujuk secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Rapat koordinasi daring lintas kabupaten terganggu akibat beberapa peserta lupa mematikan mikrofon saat berdiskusi di ruang kerja. Langkah paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Mengingatkan peserta santun dan menggunakan fitur bisu moderator agar suara paparan tetap jernih bagi semua.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "label": "B",
+        "teks": "Menghentikan rekaman rapat lalu menunggu seluruh peserta sadar sendiri mematikan mikrofonnya masing-masing.",
         "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menyiapkan tata tertib singkat penggunaan kamera dan mikrofon sebelum sesi pemaparan utama dimulai moderator.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Meminta pembicara mengeraskan suara mikrofon agar tetap terdengar melewati kebisingan latar sementara waktu.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menuliskan pesan singkat di kolom obrolan rapat supaya peserta terkait segera mematikan mikrofonnya sendiri.",
+        "poin": 4
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengingatkan peserta santun dan menggunakan fitur bisu moderator agar suara paparan tetap jernih bagi semua.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_094",
@@ -8171,36 +8171,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, aplikasi absensi wajah di ponsel error pada beberapa tipe gawai pegawai. Untuk mewujudkan pelaporan bug terstruktur dan pencatatan kehadiran cadangan yang jujur secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Kantor Anda mulai memanfaatkan penyimpanan awan bersama, tetapi penamaan folder antarpegawai tidak seragam sehingga pencarian file sering memakan waktu. Solusi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Membagikan contoh format nama berkas yang mudah dicari agar diikuti bertahap oleh anggota tim tiap minggu.",
         "poin": 4
       },
       {
+        "label": "B",
+        "teks": "Menyediakan satu berkas indeks tautan dokumen penting di halaman depan folder bersama sebagai jalan pintas.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Merancang standar penamaan folder tahun-unit-perihal bersama tim lalu merapikan struktur direktori utama.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Membiarkan tiap pegawai mengatur foldernya sendiri asalkan file utama tetap tersimpan di ruang penyimpanan.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Mengusulkan pengingat kerapian folder digital pada akhir setiap bulan saat rapat evaluasi subbagian rutin.",
+        "poin": 2
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Merancang standar penamaan folder tahun-unit-perihal bersama tim lalu merapikan struktur direktori utama.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_095",
@@ -8208,36 +8208,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, munculnya pesan berantai berisi klaim bantuan pemerintah palsu mencatut situs instansi. Untuk mewujudkan verifikasi cepat dan publikasi informasi kanal resmi kepada warga secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Saat mengetik laporan strategis di komputer kantor, pembaruan sistem keamanan tiba-tiba muncul dan meminta mulai ulang perangkat. Tindakan paling tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "teks": "Melaporkan notifikasi pembaruan tersebut kepada staf IT guna menanyakan apakah wajib dipasang hari ini juga.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "label": "B",
+        "teks": "Menekan tombol tunda berulang kali selama berhari-hari karena khawatir pembaruan mengganggu aplikasi lama.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Menunda mulai ulang hanya beberapa menit sampai paragraf akhir tersimpan rapi baru menjalankan pembaruan dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mengaktifkan fitur simpan otomatis dokumen kerja sebelum melakukan pembaruan di jam istirahat siang nanti.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya secara profesional",
+        "teks": "Menyimpan seluruh pekerjaan, mencadangkan salinan, lalu menjadwalkan mulai ulang segera demi keamanan sistem.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menyimpan seluruh pekerjaan, mencadangkan salinan, lalu menjadwalkan mulai ulang segera demi keamanan sistem.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_096",
@@ -8245,36 +8245,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pengisian formulir survei lapangan masih memakai kertas sehingga rawan salah rekap. Untuk mewujudkan migrasi ke formulir digital luring-daring yang sinkron otomatis secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Anda menemukan flashdisk tak dikenal tergeletak di dekat meja resepsionis kantor dan tidak ada nama pemiliknya. Tindakan keamanan digital terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini pada unit terkait",
+        "teks": "Menyerahkannya langsung kepada kepala subbagian umum untuk menunggu pemilik asli datang mengambil kembali.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis secara terukur",
+        "label": "B",
+        "teks": "Menanyakan kepada pegawai di sekitar lobi apakah ada yang merasa kehilangan perangkat penyimpanan tersebut.",
         "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "label": "C",
+        "teks": "Menaruh flashdisk di kotak barang temuan resepsionis sembari mengumumkan kehilangan tanpa membuka isi file.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Tidak mencolokkannya ke komputer kantor dan menyerahkannya kepada tim IT atau keamanan guna dicek terisolasi dengan pencatatan yang rapi dan jelas.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan sesuai ketentuan",
+        "teks": "Membukanya sebentar di komputer cadangan kantor demi melihat nama pemilik dari dokumen yang tersimpan di dalam.",
         "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Tidak mencolokkannya ke komputer kantor dan menyerahkannya kepada tim IT atau keamanan guna dicek terisolasi dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_097",
@@ -8319,36 +8319,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi penugasan ganda sebagai panitia kegiatan daerah sekaligus petugas layanan harian. Sikap paling profesional untuk mengatur pembagian waktu terukur agar kedua peran berjalan tanpa saling mengorbankan adalah...",
+    "soal": "Saat memeriksa berkas pencairan kegiatan, Anda melihat kuitansi transport tidak mencantumkan nama pengemudi namun panitia mendesak segera disahkan hari ini. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Tetap menyetujui berkas hari ini supaya target penyerapan bulanan unit kerja terlihat tinggi di laporan pusat pada kesempatan pertama yang tersedia.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Menjelaskan persyaratan bukti transaksi lengkap sesuai aturan keuangan sebelum berkas dapat diteruskan lanjut mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengesahkan sebagian item lengkap saja sambil menunda pembayaran satu kuitansi bermasalah ke termin berikut dengan pencatatan yang rapi dan jelas.",
+        "poin": 2
+      },
+      {
         "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
+        "teks": "Menahan pengesahan sementara dan membantu panitia melengkapi identitas sah kuitansi agar akuntabilitas terjaga.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Mencatat kekurangan tanda bukti tersebut lalu menanyakan arahan tertulis kepada pejabat pembuat komitmen bersama tim terkait secara terkoordinasi.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menahan pengesahan sementara dan membantu panitia melengkapi identitas sah kuitansi agar akuntabilitas terjaga.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_099",
@@ -8356,36 +8356,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi tawaran kerja sampingan di luar jam dinas yang berpotensi menyita fokus tugas utama. Sikap paling profesional untuk memastikan kepatuhan aturan kepegawaian dan menjaga kinerja utama tetap prima adalah...",
+    "soal": "Seorang pimpinan lama meminta bantuan menyiapkan presentasi pribadinya pada jam kerja dengan memakai fasilitas cetak kantor. Tindakan profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Menolak halus pemakaian fasilitas dan jam dinas untuk urusan pribadi sambil menjaga hubungan saling menghormati.",
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "label": "B",
+        "teks": "Membantu memberi masukan singkat tata letak secara lisan tanpa mencetak dokumen di mesin printer kantor.",
+        "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "label": "C",
+        "teks": "Menuruti permintaan tersebut karena sungkan menolak bantuan kepada pimpinan yang pernah banyak membimbing Anda.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Menjelaskan aturan penggunaan aset dinas secara sopan agar pimpinan memahami batasan kewenangan staf kantor.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menyarankan pengerjaan materi tersebut dilakukan di luar jam kerja dengan menggunakan perangkat pribadi sendiri.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menolak halus pemakaian fasilitas dan jam dinas untuk urusan pribadi sambil menjaga hubungan saling menghormati.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_100",
@@ -8393,36 +8393,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kekecewaan karena usulan promosi Anda tertunda meski kinerja tahunan sudah melampaui target. Sikap paling profesional untuk melakukan refleksi objektif, meminta masukan atasan, dan menjaga konsistensi kerja adalah...",
+    "soal": "Anda baru saja menyadari terjadi kesalahan ketik tanggal batas pengajuan dalam pengumuman resmi yang terlanjur beredar dua jam lalu. Langkah tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif sesuai ketentuan",
-        "poin": 5
+        "teks": "Membiarkan pengumuman berjalan saja lalu melayani warga yang terlambat dengan toleransi pada hari berikutnya.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Melaporkan kekeliruan tanggal tersebut kepada atasan sekaligus menyiapkan draf koreksi resmi untuk disetujui dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Mengirimkan pesan pemberitahuan ulang di grup mitra agar pihak pemohon tidak keliru menyiapkan jadwal berkas.",
+        "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Segera menerbitkan pengumuman ralat jelas menandai perubahan tanggal lalu memastikan seluruh kanal diperbarui.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
+        "teks": "Mengganti dokumen PDF di situs web secara diam-diam tanpa mencantumkan catatan riwayat ralat pada halaman.",
+        "poin": 2
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Segera menerbitkan pengumuman ralat jelas menandai perubahan tanggal lalu memastikan seluruh kanal diperbarui.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_101",
@@ -8430,36 +8430,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kejenuhan menghadapi pekerjaan verifikasi berkas berulang setiap hari di unit kerja. Sikap paling profesional untuk mencari inovasi perbaikan alur kerja agar produktivitas dan ketelitian tetap tinggi adalah...",
+    "soal": "Di tengah rapat penting, atasan memotong penjelasan Anda dan memberikan tugas baru yang belum jelas batas cakupan hasilnya. Sikap profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut sesuai ketentuan",
-        "poin": 1
+        "teks": "Bertanya singkat di akhir sesi mengenai urutan prioritas tugas baru dibanding pekerjaan utama yang sedang jalan.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Menerima instruksi tanpa bertanya dahulu agar suasana rapat tetap kondusif lalu menanyakannya lewat rekan.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Mencatat instruksi baru itu sejelas mungkin lalu mengirimkan ringkasan pemahaman lewat pesan seusai rapat.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada secara profesional",
-        "poin": 3
+        "teks": "Mengerjakan tugas berdasarkan tafsiran sendiri secepat mungkin supaya tidak terlihat lambat merespons arahan.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Menyimak tenang lalu mengonfirmasi ulang ruang lingkup, tenggat, dan kriteria keberhasilan tugas secara jelas.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyimak tenang lalu mengonfirmasi ulang ruang lingkup, tenggat, dan kriteria keberhasilan tugas secara jelas.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_102",
@@ -8467,36 +8467,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kesalahan rekan junior dalam menyusun surat dinas penting yang hampir dikirim ke pimpinan. Sikap paling profesional untuk membimbing perbaikan secara suportif dan menjelaskan standar mutu naskah dinas adalah...",
+    "soal": "Menjelang tenggat pengumpulan laporan kinerja, rekan pasangan kerja Anda tiba-tiba sakit sehingga bagian analisis datanya belum tersentuh. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Mengirimkan laporan tanpa melampirkan bab analisis rekan tersebut dengan catatan menunggu ia pulih kembali.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Berkoordinasi mengambil alih poin prioritas berdasarkan data tersedia sambil mengabarkan penyesuaian ke atasan.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "label": "C",
+        "teks": "Melaporkan kendala ketidakhadiran rekan kepada pimpinan untuk meminta perpanjangan batas waktu pengumpulan.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Mencari bantuan sementara satu staf teknis lain agar ketepatan analisis tetap terjaga sesuai jadwal kirim.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Menyelesaikan bagian tugas sendiri terlebih dulu lalu menyusun draf kerangka kasar untuk bagian rekan sakit.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Berkoordinasi mengambil alih poin prioritas berdasarkan data tersedia sambil mengabarkan penyesuaian ke atasan.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_103",
@@ -8504,36 +8504,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi perbedaan instruksi lisan dari dua pejabat setingkat mengenai prioritas kegiatan minggu ini. Sikap paling profesional untuk mengonfirmasi dan menyelaraskan prioritas secara resmi agar tidak terjadi kerja ganda adalah...",
+    "soal": "Hasil evaluasi pribadi menunjukkan kemampuan presentasi lisan Anda dinilai masih kurang meyakinkan di hadapan forum besar. Langkah pengembangan diri Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menyusun rencana latihan rutin, mengikuti pelatihan komunikasi publik, serta meminta umpan balik pascapaparan.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Menyiapkan catatan poin kunci lebih terstruktur agar paparan berikutnya tetap tenang dan terarah runtut dengan pencatatan yang rapi dan jelas.",
+        "poin": 3
       },
       {
         "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Mempelajari rekaman paparan pembicara handal dan berlatih menyampaikan materi di hadapan rekan kerja dekat bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
         "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Meminta bagian lain menyiapkan slide presentasi lebih padat tulisan supaya mengurangi porsi penjelasan lisan pada kesempatan pertama yang tersedia.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
+        "teks": "Menghindari penunjukan menjadi pembicara utama rapat besar pada bulan-bulan berikutnya sampai merasa siap mengikuti ketentuan instansi yang berlaku.",
+        "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyusun rencana latihan rutin, mengikuti pelatihan komunikasi publik, serta meminta umpan balik pascapaparan.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_104",
@@ -8578,36 +8578,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa munculnya narasi provokatif di media sosial yang menyudutkan aparat keamanan sebagai musuh rakyat. Dalam upaya klarifikasi berbasis fakta dan menjaga kepercayaan publik, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang rekan kerja kerap membagikan tautan artikel yang merendahkan kelompok agama tertentu di grup percakapan santai kantor. Langkah tegas namun bijak Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
+        "teks": "Mengingatkan santun aturan netralitas dan moderasi beragama ASN serta melaporkannya bila terus berulang.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Tidak menanggapi tautan tersebut dan memilih mengganti topik diskusi kembali ke koordinasi agenda kantor.",
+        "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengajak admin grup menetapkan aturan tegas larangan penyebaran konten provokatif berbau SARA di grup kerja.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Menegur rekan secara pribadi dengan menjelaskan bahwa unggahan bernada kebencian merusak kerukunan ruangan.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Membiarkan unggahan berlalu tanpa respons karena menganggap isi grup santai adalah ekspresi bebas pribadi.",
+        "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengingatkan santun aturan netralitas dan moderasi beragama ASN serta melaporkannya bila terus berulang.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_106",
@@ -8615,36 +8615,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa pegawai yang enggan mengikuti doa bersama lintas iman atau memberi salam hormat pada hari pahlawan. Dalam upaya penghormatan terhadap simbol kebangsaan sambil tetap menghargai keyakinan pribadi, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Di ruang baca publik instansi, Anda menemukan brosur tanpa nama penerbit yang berisi ajakan menolak dasar negara Pancasila. Tindakan cepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas sesuai ketentuan",
+        "teks": "Menyerahkan satu contoh brosur kepada rekan senior untuk memastikan apakah isinya benar melanggar aturan.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Menarik seluruh salinan brosur serupa dari rak baca agar tidak terus dibaca pengunjung sebelum diverifikasi pada kesempatan pertama yang tersedia.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik secara terukur",
-        "poin": 3
+        "teks": "Mengamankan brosur tersebut segera, mencatat lokasi temuan, dan melaporkannya ke pimpinan serta tim keamanan.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda secara profesional",
-        "poin": 1
+        "teks": "Meminta petugas keamanan memeriksa rekaman kamera lobi guna menelusuri siapa pihak yang meletakkan brosur.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh sesuai ketentuan",
-        "poin": 4
+        "teks": "Membiarkannya tetap di meja baca sambil menunggu petugas kebersihan merapikan brosur tidak resmi sore nanti.",
+        "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengamankan brosur tersebut segera, mencatat lokasi temuan, dan melaporkannya ke pimpinan serta tim keamanan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_107",
@@ -8652,36 +8652,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa upaya penyusupan paham eksklusif anti-toleransi pada kegiatan ekstrakurikuler sekolah binaan. Dalam upaya penguatan literasi kebangsaan dan pendampingan siswa secara persuasif, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang warga yang mengurus izin tampak marah dan menuduh pemerintah sengaja mendiskriminasi kelompoknya karena berkasnya belum lengkap. Sikap menenangkan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara profesional",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Memanggil atasan jaga guna ikut menjelaskan ketentuan resmi apabila warga tetap tidak mempercayai petugas.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "label": "B",
+        "teks": "Menjawab tenang, menunjukkan bukti syarat seragam bagi semua warga, serta membantu mengecek kekurangannya.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "label": "C",
+        "teks": "Menegaskan bahwa prosedur layanan berlaku netral tanpa membedakan latar suku, agama, atau kelompok apa pun.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Melanjutkan pelayanan warga lain dulu sambil menunggu emosi pengunjung tersebut mereda sendiri di ruang tunggu.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mendengarkan luapan emosinya tanpa memancing debat panas lalu mengarahkan pada rincian perbaikan dokumen.",
+        "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menjawab tenang, menunjukkan bukti syarat seragam bagi semua warga, serta membantu mengecek kekurangannya.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_108",
@@ -8689,36 +8689,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa pembentukan kelompok eksklusif di kantor yang menganggap pegawai di luar kelompoknya tidak layak dilayani. Dalam upaya penegakan kode etik ASN yang setara dan inklusif bagi semua, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Saat rapat penyusunan panitia kegiatan daerah, ada usulan agar hanya peserta dari kelompok keyakinan mayoritas saja yang boleh menjadi ketua panitia. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Menolak usulan diskriminatif itu dengan menekankan asas kesetaraan, kompetensi, dan semangat kebangsaan NKRI mengikuti ketentuan instansi yang berlaku.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh sesuai ketentuan",
+        "teks": "Mengusulkan pemilihan ketua panitia dilakukan murni berdasarkan kemampuan kerja dan rekam jejak kontribusi.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengingatkan peserta rapat bahwa kegiatan pemerintah wajib terbuka serta inklusif bagi seluruh elemen pegawai.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Memilih diam selama rapat berlangsung agar tidak menimbulkan ketegangan pribadi dengan rekan pengusul ide.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Menyarankan musyawarah kembali agar susunan kepanitiaan tetap terasa nyaman dan diterima semua pihak hadir.",
         "poin": 2
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menolak usulan diskriminatif itu dengan menekankan asas kesetaraan, kompetensi, dan semangat kebangsaan NKRI mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_109",
@@ -8726,36 +8726,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa ajakan boikot pemilu dan perusakan bilik suara dalam percakapan grup komunitas daerah. Dalam upaya edukasi hak konstitusional warga dan pelaporan dini ke pengawas pemilu/aparat, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Anda mendapati akun media sosial seorang pegawai menggunakan atribut dinas untuk mengomentari unggahan bernada intoleran secara agresif. Tindakan tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Mengingatkan rekan secara pribadi mengenai bahaya melanggar kode etik ASN dan netralitas di ruang digital dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Mendokumentasikan bukti faktual lalu melaporkan ke unit kepatuhan etik agar ditindaklanjuti sesuai aturan.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Menghindari berinteraksi di kolom komentar terbuka agar konflik tidak ikut menyeret nama instansi lebih luas.",
+        "poin": 2
       },
       {
         "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Menganggap unggahan media sosial pribadi tersebut sepenuhnya hak bebas pegawai di luar jam kerja kantor bersama tim terkait secara terkoordinasi.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh pada unit terkait",
-        "poin": 4
+        "teks": "Mengajak rekan meninjau kembali isi komentarnya supaya segera dihapus sebelum makin meluas memicu polemik pada kesempatan pertama yang tersedia.",
+        "poin": 3
       }
     ],
     "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "pembahasan": "Poin 5 (B): Mendokumentasikan bukti faktual lalu melaporkan ke unit kepatuhan etik agar ditindaklanjuti sesuai aturan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to1_110",
@@ -8763,36 +8763,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa pemutarbalikan sejarah kemerdekaan untuk memecah belah persatuan antar-etnis di media daring. Dalam upaya penyajian literasi sejarah yang akurat dan merawat persaudaraan sebangsa, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Pemuda di lingkungan tempat tinggal Anda menerima pesan berantai mengajak aksi penolakan pembangunan rumah ibadah yang sudah mengantongi izin sah. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Menjauhi pembahasan rencana aksi tersebut supaya tidak terlibat perdebatan panas di lingkungan sekitar rumah.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "label": "B",
+        "teks": "Membagikan imbauan resmi pemerintah tentang pentingnya toleransi beragama dan kepatuhan pada aturan hukum.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak ketua RT serta pemuka warga membuka dialog terbuka guna mencegah munculnya kesalahpahaman massal pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyampaikan informasi izin sah dengan sejuk, meredam provokasi, dan berkoordinasi bersama tokoh serta aparat.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menasihati pemuda di sekitar rumah agar tidak mudah terhasut pesan berantai yang belum jelas sumber resminya.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyampaikan informasi izin sah dengan sejuk, meredam provokasi, dan berkoordinasi bersama tokoh serta aparat.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_001",
@@ -11567,36 +11567,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan samsat daerah, seorang warga datang dengan keluhan bahwa wajib pajak mendapati denda tidak sesuai catatan. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang lansia hadir di loket kependudukan dengan berkas fotokopi buram dan tampak bingung membaca formulir ukuran kecil. Tindakan terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Mengembalikan berkas kurang jelas tersebut sesuai SOP loket agar pemohon memperbaiki sendiri dulu.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Menyarankan pemohon pulang mengambil fotokopi jelas lalu datang lagi bersama anggota keluarga pendamping.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memberikan lembar formulir cetak lebih besar lalu menjelaskan kolom wajib yang harus diisi pemohon.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Membantu membacakan isi formulir dengan sabar serta mengarahkan ke layanan prioritas pencetakan ulang.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Menyediakan kacamata baca pinjaman di meja layanan sembari meminta antre di jalur reguler biasa.",
         "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Membantu membacakan isi formulir dengan sabar serta mengarahkan ke layanan prioritas pencetakan ulang.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_068",
@@ -11604,36 +11604,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor imigrasi, seorang warga datang dengan keluhan bahwa pemohon paspor lansia gagal verifikasi sidik jari. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Aplikasi pendaftaran layanan kesehatan daerah mendadak melambat selama dua jam saat ruang tunggu dipenuhi pasien rujukan. Langkah pelayanan terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Meminta pasien tetap menunggu di kursi masing-masing sambil terus memantau status layar aplikasi.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Membuka pencatatan antrean manual terverifikasi sambil berkoordinasi dengan tim IT memulihkan server.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menutup sementara loket pendaftaran rawat jalan hingga seluruh gangguan aplikasi benar-benar teratasi.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Memprioritaskan pasien gawat darurat saja dan menunda pendaftaran poli rutin sampai jaringan pulih.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara terukur",
+        "teks": "Mengumumkan estimasi waktu pemulihan berkala di ruang tunggu agar pasien memperoleh kepastian informasi.",
         "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Membuka pencatatan antrean manual terverifikasi sambil berkoordinasi dengan tim IT memulihkan server.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_069",
@@ -11641,36 +11641,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas sosial, seorang warga datang dengan keluhan bahwa warga miskin belum masuk daftar DTKS padahal layak. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Pemohon disabilitas netra datang seorang diri mengurus perpanjangan dokumen kendaraan dan kesulitan menemukan ruang uji fisik. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Menjelaskan arah belokan secara rinci menggunakan patokan suara agar pemohon mudah berjalan sendiri.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menyarankan pemohon mengajukan layanan pendampingan resmi di hari kerja lain sesuai jadwal khusus.",
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Memanggil petugas keamanan lobi untuk mengantarkan pemohon melewati jalur pemandu hingga ruang tujuan.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Mendampingi langsung pemohon menuju ruang uji serta memastikan petugas lapangan memberi akses ramah bersama tim terkait secara terkoordinasi.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Menawarkan kursi tunggu nyaman sambil meminta pemohon menunggu keluarga yang bisa ikut mendampingi.",
         "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mendampingi langsung pemohon menuju ruang uji serta memastikan petugas lapangan memberi akses ramah bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_070",
@@ -11678,36 +11678,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor pertanahan, seorang warga datang dengan keluhan bahwa pemohon sertifikat tanah menanyakan kejelasan batas waktu ukur. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Warga marah di meja pengaduan karena bantuan sosial tahap dua belum masuk rekening padahal tetangganya sudah menerima. Respons pelayanan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Menjelaskan secara umum jadwal transfer bertahap bank penyalur agar warga bersedia menunggu beberapa hari mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Mengarahkan warga mengirim aduan tertulis melalui kotak saran resmi supaya segera diproses bagian terkait bersama tim terkait secara terkoordinasi.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas sesuai ketentuan",
+        "label": "C",
+        "teks": "Menyapa tenang, mengecek status data penyaluran di sistem, dan menjelaskan tahapan pencairan secara transparan.",
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Mendengarkan keluhan penuh lalu memberikan tanda terima verifikasi ulang untuk dicek bersama dinas sosial pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Meminta warga menurunkan suara lebih dulu dan kembali ke antrean karena jadwal pencairan diatur pusat dengan pencatatan yang rapi dan jelas.",
         "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyapa tenang, mengecek status data penyaluran di sistem, dan menjelaskan tahapan pencairan secara transparan.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_071",
@@ -11715,36 +11715,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas pendidikan, seorang warga datang dengan keluhan bahwa orang tua murid terkendala unggah berkas PPDB daring. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang ibu membawa bayi rewel datang menjelang penutupan loket untuk mengurus akta kelahiran darurat keperluan rawat inap. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan sesuai ketentuan",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti pada unit terkait",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya secara terukur",
+        "teks": "Menyampaikan jam pelayanan sudah hampir tutup dan meminta ibu datang kembali pada pagi hari berikutnya.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Tetap memproses verifikasi berkas prioritas hingga tuntas dengan memberikan tempat duduk nyaman bagi ibu.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengizinkan berkas dititipkan sore itu agar menjadi antrean nomor satu saat loket dibuka esok pagi.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
+        "teks": "Memeriksa cepat kelengkapan syarat lalu menerbitkan surat keterangan sementara guna kebutuhan rumah sakit.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Memberikan nomor antrean daring khusus untuk besok pagi supaya ibu tidak perlu mengantre ulang lama.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Tetap memproses verifikasi berkas prioritas hingga tuntas dengan memberikan tempat duduk nyaman bagi ibu.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_072",
@@ -11752,36 +11752,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas tenaga kerja, seorang warga datang dengan keluhan bahwa pencari kerja kesulitan mencetak kartu kuning karena server lambat. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Turis domestik dari luar pulau tampak kesulitan memahami pengumuman biaya retribusi pelabuhan karena hanya memakai istilah lokal. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Menjelaskan rincian tarif memakai bahasa Indonesia baku yang ramah serta menunjukkan papan tarif resmi.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara terukur",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Meminta turis menanyakan arti istilah tersebut kepada sesama penumpang asal daerah di ruang tunggu.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "label": "C",
+        "teks": "Mengantar turis membaca layar informasi digital tarif pelabuhan sembari menjawab pertanyaan dasarnya.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyediakan brosur ringkas jadwal serta tarif penyeberangan untuk dibaca sendiri oleh penumpang terkait.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Menghubungkan turis ke loket tiket resmi supaya mendapat keterangan langsung dari kasir operasional.",
+        "poin": 2
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Menjelaskan rincian tarif memakai bahasa Indonesia baku yang ramah serta menunjukkan papan tarif resmi.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_073",
@@ -11789,36 +11789,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor pos pelayanan terpadu, seorang warga datang dengan keluhan bahwa kurir dokumen warga butuh tanda terima cepat untuk klaim asuransi. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Pengusaha mikro mengeluhkan syarat perizinan yang berubah-ubah di antara dua petugas loket berbeda sehingga ia bolak-balik mengurus berkas. Solusi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Mengarahkan pengusaha berkonsultasi langsung kepada petugas senior yang lebih lama menangani izin usaha.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Mencocokkan syarat dengan SOP resmi, meminta maaf atas kebingungan, dan memvalidasi berkas satu pintu.",
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Meminta pengusaha melengkapi seluruh berkas dari kedua versi petugas agar tetap aman saat diverifikasi.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
+        "teks": "Menjelaskan daftar syarat terbaru tertulis serta menandai berkas yang sudah benar agar tidak diulang.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Melaporkan perbedaan informasi petugas kepada atasan supaya segera dilakukan penyamaan persepsi loket.",
         "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mencocokkan syarat dengan SOP resmi, meminta maaf atas kebingungan, dan memvalidasi berkas satu pintu.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_074",
@@ -11863,36 +11863,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim akselerasi sertifikasi halal produk lokal bersama kemenag, dinas perindustrian, dan LPH kampus. Di tengah pelaksanaan, muncul kendala berupa antrean verifikasi berkas pelaku usaha. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Asosiasi pelaku UMKM daerah meminta pendampingan pengemasan produk yang memerlukan dukungan fakultas desain dari universitas setempat. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Mencatat aspirasi pelatihan kemasan tersebut pada dokumen usulan kegiatan tahun anggaran mendatang dinas.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera pada unit terkait",
+        "teks": "Memfasilitasi pertemuan awal UMKM dan pihak kampus serta menyusun kerangka kerja sama saling menguntungkan dengan pencatatan yang rapi dan jelas.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Menyarankan asosiasi mengikuti lokakarya swasta berbayar saja karena kampus memiliki birokrasi cukup lama.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "D",
+        "teks": "Menyiapkan profil potensi produk unggulan daerah sebagai bahan diskusi pembuka menuju kunjungan kampus.",
         "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Memberikan rekomendasi kontak dosen terkait kepada pengurus asosiasi agar mereka bisa berkomunikasi langsung.",
+        "poin": 3
       }
     ],
     "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "pembahasan": "Poin 5 (B): Memfasilitasi pertemuan awal UMKM dan pihak kampus serta menyusun kerangka kerja sama saling menguntungkan dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_076",
@@ -11900,36 +11900,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penyelenggaraan bursa kerja daerah bersama disnaker, asosiasi industri, dan SMK mitra. Di tengah pelaksanaan, muncul kendala berupa keterlambatan konfirmasi kuota lowongan perusahaan. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Kelompok relawan bencana mengusulkan latihan simulasi evakuasi bersama antara aparat kelurahan, puskesmas, dan karang taruna. Peran kolaboratif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan sesuai ketentuan",
-        "poin": 3
+        "teks": "Meminta relawan menjalankan latihan mandiri dulu sebelum melibatkan instansi pemerintah di tahap berikutnya pada kesempatan pertama yang tersedia.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Membantu mendata kesiapan fasilitas evakuasi kelurahan serta mengusulkan titik kumpul aman bersama tim mengikuti ketentuan instansi yang berlaku.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "C",
+        "teks": "Mendukung kegiatan secara administratif dengan menerbitkan surat pemberitahuan jadwal ke warga sekitar dengan pencatatan yang rapi dan jelas.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Menjadi penghubung lintas unsur untuk menyusun skenario realistis, pembagian peran, dan evaluasi pascasimulasi.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan sesuai ketentuan",
-        "poin": 1
+        "teks": "Menghadiri rapat persiapan sebagai perwakilan dinas sembari memastikan laporan kegiatan tersusun lengkap bersama tim terkait secara terkoordinasi.",
+        "poin": 3
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menjadi penghubung lintas unsur untuk menyusun skenario realistis, pembagian peran, dan evaluasi pascasimulasi.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_077",
@@ -11937,36 +11937,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim program desa wisata berkelanjutan bersama dinas pariwisata, pokdarwis, dan pelaku ekonomi kreatif. Di tengah pelaksanaan, muncul kendala berupa perbedaan prioritas promosi destinasi. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Komunikasi kerja antara tim Anda dan unit keuangan kerap tersendat akibat kesalahpahaman istilah dokumen pertanggungjawaban. Solusi tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
+        "teks": "Menugaskan satu staf saja sebagai perantara seluruh komunikasi dokumen supaya tidak terjadi beda tafsir.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menggelar diskusi penyamaan istilah bersama dan menyusun lembar ceklis praktis yang disepakati kedua unit.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Meneruskan pengajuan berkas apa adanya agar pihak keuangan langsung memberi catatan koreksi bila keliru.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
+        "teks": "Meminta rekan keuangan menjelaskan contoh berkas benar sebagai acuan kerja rutin tim selama satu triwulan.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
+        "teks": "Mengirim pertanyaan klarifikasi tertulis tiap kali ada istilah ragu sebelum berkas diajukan ke loket bayar.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menggelar diskusi penyamaan istilah bersama dan menyusun lembar ceklis praktis yang disepakati kedua unit.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_078",
@@ -11974,36 +11974,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pengawasan peredaran pangan aman bersama BPOM, dinas perdagangan, dan pengelola pasar. Di tengah pelaksanaan, muncul kendala berupa jadwal inspeksi mendadak yang bocor sebelum hari H. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Sebuah sekolah kejuruan ingin mengirim siswa magang ke unit kerja Anda guna mendukung digitalisasi katalog perpustakaan daerah. Sikap membangun kemitraan adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Menerima pengajuan magang sesuai kapasitas ruang kerja dan memberi tugas dasar katalogisasi terawasi rapi dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Mempertimbangkan penerimaan siswa hanya bila seluruh peralatan komputer kerja dibawa oleh sekolah sendiri.",
         "poin": 2
       },
       {
+        "label": "C",
+        "teks": "Menyusun rencana pembelajaran magang terarah, menunjuk pembimbing teknis, serta mengevaluasi hasil bersama.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Mengarahkan pihak sekolah mengajukan nota kesepahaman terlebih dulu kepada bagian kerja sama pemerintah.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
+        "teks": "Menolak penawaran magang tersebut karena khawatir siswa membutuhkan waktu pendampingan dari pegawai tetap.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyusun rencana pembelajaran magang terarah, menunjuk pembimbing teknis, serta mengevaluasi hasil bersama.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_079",
@@ -12011,36 +12011,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim digitalisasi kearsipan bersama dinas perpustakaan, bagian organisasi, dan tim TI pemda. Di tengah pelaksanaan, muncul kendala berupa keengganan sebagian unit menyerahkan arsip lama. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Di tengah proyek pembangunan pasar rakyat, tokoh pedagang menyampaikan kekhawatiran lokasi penampungan sementara terlalu jauh dari angkutan umum. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Menyampaikan alasan pemilihan lahan sementara sambil berjanji memantau sepinya transaksi pada bulan pertama.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "B",
+        "teks": "Mendengarkan masukan pedagang saksama dan meninjau ulang tata letak lapak penampungan agar mudah dijangkau.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "C",
+        "teks": "Mencatat keluhan pedagang tersebut dalam berita acara pertemuan untuk diteruskan kepada kontraktor utama.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mempertahankan jadwal pemindahan pasar tetap sesuai rencana karena desain proyek telah disahkan sebelumnya.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak perwakilan pedagang dan dinas perhubungan meninjau lokasi lalu merancang akses angkutan sementara.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Mengajak perwakilan pedagang dan dinas perhubungan meninjau lokasi lalu merancang akses angkutan sementara.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_080",
@@ -12048,36 +12048,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pelaksanaan pekan imunisasi terpadu bersama puskesmas, kelurahan, dan kader posyandu. Di tengah pelaksanaan, muncul kendala berupa rendahnya partisipasi warga di satu RW tertentu. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Seorang rekan lintas bidang baru pindah tugas dan tampak kesulitan beradaptasi dengan jaringan kerja internal instansi. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Memberikan daftar direktori nomor ekstensi kantor agar rekan dapat menghubungi unit lain secara mandiri.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
+        "label": "B",
+        "teks": "Memperkenalkan rekan kepada narahubung kunci tiap bidang serta berbagi gambaran alur koordinasi aktif pada kesempatan pertama yang tersedia.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "label": "C",
+        "teks": "Menawarkan bantuan menjawab pertanyaan kontak kerja setiap kali rekan mengalami kebuntuan komunikasi.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Membiarkan rekan mengenal lingkungan kerjanya sendiri karena setiap pegawai baru pasti melewati adaptasi.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera secara terukur",
-        "poin": 5
+        "teks": "Mengajak rekan ikut hadir pada rapat mingguan bersama agar segera mengenal ritme dan mitra kerja tim.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Memperkenalkan rekan kepada narahubung kunci tiap bidang serta berbagi gambaran alur koordinasi aktif pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_081",
@@ -12085,36 +12085,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pengembangan irigasi pertanian bersama dinas sumber daya air, penyuluh, dan P3A petani. Di tengah pelaksanaan, muncul kendala berupa konflik pembagian giliran air saat kemarau. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dalam program percepatan penurunan pengangguran, perusahaan daerah meminta daftar kandidat terlatih dari balai latihan kerja. Sikap sinergis Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan pada unit terkait",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara terukur",
+        "teks": "Menjelaskan bahwa urusan penyaluran kerja merupakan tanggung jawab masing-masing lulusan usai pelatihan mengikuti ketentuan instansi yang berlaku.",
         "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Mengirimkan rekap alumni tersertifikasi sesuai kriteria keterampilan yang diminta pihak perusahaan daerah bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengarahkan perusahaan meninjau papan pengumuman profil lulusan yang dipublikasikan di laman resmi balai pada kesempatan pertama yang tersedia.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Mengundang manajer personalia hadir langsung memberi sosialisasi syarat kerja pada peserta angkatan baru dengan pencatatan yang rapi dan jelas.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menyelaraskan kurikulum pelatihan dengan kebutuhan kompetensi industri serta memfasilitasi seleksi bersama.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menyelaraskan kurikulum pelatihan dengan kebutuhan kompetensi industri serta memfasilitasi seleksi bersama.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_082",
@@ -12159,36 +12159,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa perbedaan hari libur keagamaan pegawai yang membuat jadwal piket layanan sering bentrok. Agar dapat menyusun jadwal piket bergilir secara adil dengan mempertimbangkan hari besar masing-masing, sikap yang paling tepat adalah...",
+    "soal": "Seorang rekan kerja mengenakan pakaian adat daerah asalnya pada hari batik nasional karena keliru membaca surat edaran kantor. Respons bijak Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan pada unit terkait",
+        "teks": "Menyambut semangat keragaman pakaian tersebut sambil tetap menjaga kekompakan suasana kerja ruangan hari ini.",
         "poin": 3
       },
       {
-        "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "label": "B",
+        "teks": "Mengirimkan ulang salinan surat edaran seragam di grup kantor supaya seluruh pegawai mengingat ketentuan.",
         "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengapresiasi kerapian busana adatnya serta menginformasikan ramah jadwal pemakaian batik pada pekan depan.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengingatkan pelan secara pribadi agar tidak membuatnya malu di depan rekan lain saat apel pagi berlangsung.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menegur kekeliruan seragam itu secara terbuka supaya pegawai lain lebih disiplin membaca pengumuman resmi.",
+        "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengapresiasi kerapian busana adatnya serta menginformasikan ramah jadwal pemakaian batik pada pekan depan.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_084",
@@ -12196,36 +12196,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa warga desa binaan masih memercayai mitos tertentu yang menghambat program sanitasi air. Agar dapat mendekati tokoh masyarakat secara empatik untuk mengedukasi manfaat sanitasi sehat, sikap yang paling tepat adalah...",
+    "soal": "Di daerah tugas baru, masyarakat kerap menyampaikan penolakan secara halus lewat ungkapan sopan alih-alih berkata tidak langsung. Sikap profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
+        "teks": "Menilai tidak adanya penolakan tegas sebagai tanda seluruh masyarakat sudah sepakat seratus persen penuh.",
         "poin": 1
       },
       {
-        "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "label": "B",
+        "teks": "Belajar memahami nuansa komunikasi lokal lewat dialog dengan rekan setempat agar kebijakan tepat sasaran.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "label": "C",
+        "teks": "Meminta peserta rapat langsung mengangkat tangan setuju atau tidak supaya hasil diskusi lebih cepat jelas.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Mengamati cara tokoh desa menyampaikan masukan dalam rapat guna menyesuaikan gaya pendekatan komunikasi.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Mengonfirmasi ulang kesepakatan pertemuan secara ramah dan tertulis supaya tidak salah tafsir keputusan.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Belajar memahami nuansa komunikasi lokal lewat dialog dengan rekan setempat agar kebijakan tepat sasaran.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_085",
@@ -12233,36 +12233,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja terlihat murung karena baru mengalami musibah keluarga di kampung halaman. Agar dapat menunjukkan empati tulus, membantu meringankan tugas mendesak, dan mendoakan, sikap yang paling tepat adalah...",
+    "soal": "Sebuah sekolah dasar di wilayah multikultural meminta bantuan ide kegiatan peringatan hari kemerdekaan yang merangkul semua latar budaya siswa. Usulan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Mengusulkan bazar makanan khas dari berbagai daerah asal orang tua siswa guna menumbuhkan saling kenal mengikuti ketentuan instansi yang berlaku.",
         "poin": 4
       },
       {
+        "label": "B",
+        "teks": "Merancang pawai busana nusantara, permainan tradisional gabungan, dan pentas lagu daerah secara bergiliran.",
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Menyarankan lomba bercerita pahlawan nasional dari beragam pulau agar wawasan kebhinekaan siswa meluas.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Memilih satu tema budaya mayoritas daerah setempat saja agar panitia sekolah lebih mudah menyiapkan acara.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Merekomendasikan upacara bendera khidmat diikuti lomba kebersihan kelas sesuai tradisi umum tiap sekolah.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Merancang pawai busana nusantara, permainan tradisional gabungan, dan pentas lagu daerah secara bergiliran.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_086",
@@ -12270,36 +12270,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa kunjungan delegasi daerah lain yang memiliki tata cara penyambutan adat berbeda. Agar dapat mempelajari protokol budaya tamu agar penyambutan berlangsung hangat dan hormat, sikap yang paling tepat adalah...",
+    "soal": "Warga lanjut usia di dusun pedalaman meminta penyuluhan tetap dilakukan tatap muka meski kantor sudah menyediakan webinar daring. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar sesuai ketentuan",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial pada unit terkait",
+        "teks": "Menjelaskan manfaat efisiensi webinar daring sambil menyarankan lansia didampingi anak atau cucu menonton.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan secara terukur",
-        "poin": 3
+        "label": "B",
+        "teks": "Tetap menjadwalkan kunjungan penyuluhan tatap muka sederhana sembari menyertakan ringkasan cetak mudah dibaca.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
+        "label": "C",
+        "teks": "Mengarahkan seluruh warga wajib mengikuti webinar daring karena keterbatasan anggaran perjalanan dinas luar.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Mengajak pemuda karang taruna membantu menjelaskan ulang isi webinar kepada orang tua mereka di rumah.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Membantu menyelenggarakan nonton bareng webinar di balai desa lengkap dengan pendampingan tanya jawab lokal.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Tetap menjadwalkan kunjungan penyuluhan tatap muka sederhana sembari menyertakan ringkasan cetak mudah dibaca.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_087",
@@ -12307,36 +12307,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa perbedaan pendapat soal penggunaan pakaian batik daerah pada hari kerja tertentu. Agar dapat menghormati keberagaman motif nusantara selama tetap rapi sesuai aturan pakaian dinas, sikap yang paling tepat adalah...",
+    "soal": "Rekan satu tim mengusulkan lelucon bernada stereotip suku dalam rapat santai sehingga beberapa anggota tampak tidak nyaman. Sikap tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan pada unit terkait",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Berbicara empat mata dengan rekan seusai rapat untuk menyampaikan dampak kurang nyaman dari lelucon itu dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "label": "B",
+        "teks": "Mencatat kejadian tersebut pada evaluasi suasana tim bulanan apabila perilaku serupa kembali terulang lagi mengikuti ketentuan instansi yang berlaku.",
         "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengalihkan suasana tenang dan mengingatkan santun agar candaan kantor tetap menghargai seluruh latar suku.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Menganggap candaan tersebut sebagai keakraban biasa selama tidak ada rekan yang melayangkan protes keras bersama tim terkait secara terkoordinasi.",
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menunjukkan sikap tidak ikut tertawa sambil membawa kembali percakapan pada topik kerja yang produktif pada kesempatan pertama yang tersedia.",
+        "poin": 3
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengalihkan suasana tenang dan mengingatkan santun agar candaan kantor tetap menghargai seluruh latar suku.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_088",
@@ -12344,36 +12344,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa sekelompok pemuda desa merasa tersisih dari kegiatan pembangunan karena dianggap kurang berpengalaman. Agar dapat melibatkan pemuda dalam forum musyawarah desa sebagai mitra gagasan segar, sikap yang paling tepat adalah...",
+    "soal": "Sebuah desa wisata berkembang pesat namun warga khawatir wisatawan tidak menghormati batas kesopanan di sekitar rumah ibadah lokal. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Menyusun panduan tata krama ramah bersama tokoh desa serta memasang informasi sopan di pintu masuk wisata.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Menyelenggarakan dialog rutin antara pengelola wisata dan pemuka masyarakat guna meredam potensi gesekan.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
-        "poin": 1
+        "teks": "Mengajak pemandu wisata lokal mengingatkan pengunjung tentang etika berpakaian dan perilaku sebelum keliling.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Memasang rambu larangan sederhana di titik rumah ibadah supaya wisatawan lebih berhati-hati saat berfoto.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Membiarkan wisatawan menyesuaikan diri sendiri karena wilayah tersebut sudah resmi terbuka bagi turis umum.",
+        "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyusun panduan tata krama ramah bersama tokoh desa serta memasang informasi sopan di pintu masuk wisata.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_089",
@@ -12381,36 +12381,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa pegawai baru dari luar pulau kesulitan mencari tempat tinggal yang aman dekat kantor. Agar dapat membantu memberikan informasi hunian layak dan mengenalkannya dengan lingkungan sekitar, sikap yang paling tepat adalah...",
+    "soal": "Anda mendapat tugas mendampingi tamu negara bagian tetangga yang memiliki kebiasaan memberi salam tanpa berjabat tangan antar lawan jenis. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
+        "teks": "Menjelaskan ramah kebiasaan salam lokal Indonesia terlebih dahulu sebelum memulai sesi perkenalan resmi.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Menghormati adat tamu dengan salam anggukan ramah tangan di dada serta menjaga profesionalisme jamuan.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Mencari tahu dulu tata krama budaya tamu lewat bagian protokol supaya tidak menimbulkan salah pengertian.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan secara profesional",
+        "teks": "Menyesuaikan gaya komunikasi sopan dengan mengamati isyarat sapaan yang dipilih langsung oleh pihak tamu.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Tetap mengulurkan jabat tangan sebagai standar keramahan lokal agar tuan rumah tidak terlihat kaku menyapa.",
+        "poin": 1
       }
     ],
     "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "pembahasan": "Poin 5 (B): Menghormati adat tamu dengan salam anggukan ramah tangan di dada serta menjaga profesionalisme jamuan.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_090",
@@ -12455,36 +12455,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, tim humas ingin memanfaatkan analitik media sosial untuk mengukur efektivitas informasi publik. Untuk mewujudkan pengambilan keputusan komunikasi berbasis data terukur secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Instansi meminta pembaruan data kepegawaian melalui portal nasional, tetapi antarmuka baru membingungkan beberapa rekan yang kurang terbiasa teknologi. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan pada unit terkait",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini secara profesional",
+        "teks": "Mengarahkan rekan membaca panduan PDF resmi dari kementerian yang terpasang di beranda utama portal data.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Membuka sesi klinik pengisian singkat bersama rekan agar semua data tepat terunggah sebelum batas tenggat.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Membantu mengecek isian formulir rekan yang meminta pertolongan langsung di sela waktu luang jam istirahat.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menyelesaikan pengisian akun pribadi lebih dulu karena tiap pegawai bertanggung jawab atas data masing-masing.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Membuat catatan langkah pengisian bergambar yang menyoroti kolom sering salah untuk dibagikan di grup tim.",
         "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Membuka sesi klinik pengisian singkat bersama rekan agar semua data tepat terunggah sebelum batas tenggat.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_092",
@@ -12492,36 +12492,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, mitra proyek meminta pengiriman berkas data kependudukan mentah lewat grup pesan instan. Untuk mewujudkan menjaga enkripsi dan jalur transfer data resmi sesuai aturan perlindungan data secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Laporan grafik kinerja bulanan yang Anda buat terlihat padat dan sulit dibaca pimpinan ketika ditampilkan melalui layar ponsel. Perbaikan digital tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Memecah satu grafik padat menjadi beberapa slide sederhana berukuran huruf lebih besar dan kontras nyaman.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Mengubah sajian menjadi dasbor ringkas responsif dengan indikator utama jelas serta akses detail opsional bersama tim terkait secara terkoordinasi.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Menyarankan pimpinan membuka laporan tersebut melalui layar laptop agar seluruh tabel kecil terlihat jelas.",
+        "poin": 2
+      },
+      {
         "label": "D",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
+        "teks": "Mengirimkan ulang berkas lembar kerja mentah apa adanya supaya pimpinan dapat memilah angka sendiri sesuai kebutuhan.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Menyertakan ringkasan tiga kalimat inti di bagian atas pesan saat mengirimkan berkas laporan via surel.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengubah sajian menjadi dasbor ringkas responsif dengan indikator utama jelas serta akses detail opsional bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_093",
@@ -12529,36 +12529,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, papan pengumuman fisik kantor sering terlewat dibaca oleh pemohon layanan. Untuk mewujudkan integrasi layar informasi antrean dan QR kode panduan di loket secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Ketika menggunakan aplikasi pesan instan untuk koordinasi kerja, Anda melihat rekan tidak sengaja mengirim daftar nomor induk kependudukan warga ke grup umum. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Mengimbau seluruh peserta grup untuk tidak menyimpan atau meneruskan lampiran berisi identitas pribadi warga mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menghubungi rekan secara pribadi saat itu juga agar pesan berisi data sensitif segera ditarik dari semua anggota.",
+        "poin": 4
+      },
+      {
         "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Mengabaikan pesan itu karena merasa hanya anggota internal kantor yang berada di dalam grup percakapan tersebut.",
+        "poin": 1
       },
       {
         "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Segera meminta rekan menghapus pesan itu, melaporkan ke pengelola data, dan mengingatkan aturan privasi grup.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Menyarankan pembuatan saluran khusus aman berizin terbatas setiap kali harus bertukar dokumen berdata pribadi.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Segera meminta rekan menghapus pesan itu, melaporkan ke pengelola data, dan mengingatkan aturan privasi grup.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_094",
@@ -12566,36 +12566,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, rapat evaluasi bulanan masih menghabiskan banyak waktu untuk membacakan angka laporan rutin. Untuk mewujudkan pemanfaatan dasbor ringkasan sebelum rapat agar diskusi fokus pada solusi secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Aplikasi pelaporan lapangan di ponsel petugas sering gagal mengirim foto saat sinyal lemah di daerah terpencil. Gagasan peningkatan teknologi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Menyarankan kompresi ukuran foto otomatis agar proses unggah membutuhkan kuota kecil di area sinyal lemah.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "label": "B",
+        "teks": "Mengusulkan fitur mode luring simpan sementara yang otomatis mengirim data saat jaringan kembali stabil.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "label": "C",
+        "teks": "Membantu tim menyusun jadwal unggah foto terpusat begitu petugas kembali ke kantor kecamatan bersinyal kuat.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Meminta petugas tetap mencoba kirim berulang kali sampai status laporan di layar berubah menjadi terkirim.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Menguji coba pemakaian kartu operator cadangan berbeda di beberapa lokasi survei yang paling sulit sinyal.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengusulkan fitur mode luring simpan sementara yang otomatis mengirim data saat jaringan kembali stabil.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_095",
@@ -12603,36 +12603,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pegawai di unit lain enggan memakai sistem baru karena merasa proses manual lebih familiar. Untuk mewujudkan pendekatan persuasif menunjukkan manfaat nyata penghematan waktu sistem baru secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Anda diminta memilih platform survei daring untuk menjaring masukan warga terkait kualitas layanan publik daerah. Pertimbangan teknis utama Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Menggunakan layanan survei gratis populer yang sudah pernah dipakai rekan di kantor pada kegiatan sebelumnya.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Menyesuaikan fitur pertanyaan singkat dengan tampilan jelas agar warga lansia maupun muda nyaman mengisi.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "teks": "Menyerahkan pemilihan aplikasi sepenuhnya kepada staf magang yang paling akrab dengan media sosial populer.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
+        "teks": "Memilih platform aman ramah ponsel, menjamin privasi responden, mudah diekspor, serta bebas biaya berlebih.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya pada unit terkait",
-        "poin": 5
+        "teks": "Memastikan hasil grafik otomatis tampil menarik sehingga laporan akhir rapat mudah dipresentasikan pimpinan.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Memilih platform aman ramah ponsel, menjamin privasi responden, mudah diekspor, serta bebas biaya berlebih.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_096",
@@ -12640,36 +12640,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, terjadi pemadaman server lokal akibat gangguan listrik gedung tanpa cadangan daya memadai. Untuk mewujudkan koordinasi pemulihan data cadangan cloud dan usulan pengamanan daya server secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Pimpinan mendorong penggunaan alat bantu ringkasan otomatis berbasis kecerdasan buatan untuk mempercepat telaah dokumen publik. Sikap bijak Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini secara terukur",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan secara profesional",
+        "teks": "Memasukkan seluruh naskah rapat internal apa adanya ke aplikasi publik demi menghemat waktu penyusunan laporan.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis sesuai ketentuan",
+        "label": "B",
+        "teks": "Tetap menelaah dokumen strategis secara manual penuh dan hanya memakai alat otomatis untuk naskah ringan.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengusulkan penyusunan pedoman etika pemakaian AI kantor supaya seluruh pegawai memahami batasan keamanan.",
         "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menguji akurasi alat tersebut pada beberapa naskah publik lama terlebih dulu sebelum dipakai untuk kerja rutin.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Memanfaatkannya sebagai draf bantu sembari tetap memverifikasi fakta serta tidak memasukkan dokumen rahasia.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Memanfaatkannya sebagai draf bantu sembari tetap memverifikasi fakta serta tidak memasukkan dokumen rahasia.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_097",
@@ -12714,36 +12714,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi godaan mempercepat penutupan laporan dengan perkiraan kasar karena data lapangan belum masuk penuh. Sikap paling profesional untuk berkomitmen pada validitas data riil dan mempercepat penagihan data ke sumber resmi adalah...",
+    "soal": "Anda menemukan perbedaan data jumlah peserta pelatihan antara daftar hadir fisik dan laporan digital tim pelaksana. Tindakan paling berintegritas adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Memakai angka laporan digital saja yang terlihat lebih besar agar capaian partisipasi kegiatan tampak optimal.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "label": "B",
+        "teks": "Menelusuri bukti pendukung seperti foto sesi dan log registrasi guna merekonsiliasi angka akurat sebelum lapor.",
         "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mencantumkan catatan perbedaan kedua sumber data di dalam berita acara supaya terbuka diperiksa evaluator.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Mengonfirmasi langsung kepada petugas pendaftaran mengenai penyebab munculnya selisih angka tersebut segera.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mengambil angka daftar hadir fisik bertanda tangan sebagai acuan sementara karena dianggap lebih kuat hukum.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menelusuri bukti pendukung seperti foto sesi dan log registrasi guna merekonsiliasi angka akurat sebelum lapor.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_099",
@@ -12751,36 +12751,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kehilangan motivasi kerja di lingkungan tim yang kurang menghargai inisiatif baru. Sikap paling profesional untuk tetap menjaga standar kinerja profesional dan membuktikan dampak nyata gagasan secara bertahap adalah...",
+    "soal": "Pelaksanaan survei lapangan mengharuskan Anda berjalan kaki melewati medan terjal saat hujan rintik sehingga jadwal mundur dua jam. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Mengisi sebagian kuesioner berdasarkan perkiraan wawancara lokasi sebelah supaya kuota lembar tetap penuh pada kesempatan pertama yang tersedia.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menjaga keselamatan tim, tetap menuntaskan sampel prioritas akurat, dan melaporkan perkembangan kondisi jujur.",
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Mengatur pembagian titik survei terdekat agar data inti selesai dikumpulkan sebelum cuaca makin memburuk mengikuti ketentuan instansi yang berlaku.",
         "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengambil perlindungan sementara di pos warga sembari mengonfirmasi jadwal wawancara ulang dengan responden bersama tim terkait secara terkoordinasi.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Meminta izin koordinator mengurangi jumlah responden di lokasi sulit agar tim segera pulang ke ibu kota dengan pencatatan yang rapi dan jelas.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menjaga keselamatan tim, tetap menuntaskan sampel prioritas akurat, dan melaporkan perkembangan kondisi jujur.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_100",
@@ -12788,36 +12788,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi permintaan rekan kerja untuk menukar dokumen absensi atau catatan lembur yang tidak sesuai fakta. Sikap paling profesional untuk menolak dengan santun demi menjaga kejujuran disiplin dan akuntabilitas kerja adalah...",
+    "soal": "Seorang rekan menawarkan informasi bocoran pertanyaan seleksi promosi internal sebagai bentuk balas budi masa lalu. Respons berintegritas Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Menyampaikan bahwa keberhasilan karier semestinya diraih melalui kemampuan murni tanpa cara melanggar etika bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif dan terukur",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "label": "B",
+        "teks": "Menghindari percakapan lebih jauh mengenai isi seleksi lalu segera kembali fokus pada tugas rutin ruangan.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Membaca sekilas bocoran tersebut sekadar bahan pembanding tanpa berniat menghafalkannya secara penuh ujian.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menolak tegas tawaran itu, menjaga netralitas seleksi, dan mempersiapkan diri secara jujur sesuai kompetensi.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Menanyakan kepada rekan apakah informasi tersebut benar berasal dari panitia atau sekadar kisi-kisi umum.",
         "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menolak tegas tawaran itu, menjaga netralitas seleksi, dan mempersiapkan diri secara jujur sesuai kompetensi.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_101",
@@ -12825,36 +12825,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kritik pedas dari atasan di hadapan rapat mengenai keterlambatan bahan paparan unit Anda. Sikap paling profesional untuk menerima tanggung jawab secara dewasa, memperbaiki bahan segera, dan menjaga ketenangan adalah...",
+    "soal": "Dalam diskusi penyusunan program kerja, usulan inovasi Anda yang sudah disiapkan matang ternyata ditolak mayoritas peserta rapat. Respons profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada sesuai ketentuan",
-        "poin": 3
+        "teks": "Mengeluhkan hasil penolakan tersebut kepada rekan di ruangan lain karena merasa gagasan belum dipahami baik.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Mencatat seluruh masukan rapat dan menyimpan kajian inovasi tersebut sebagai arsip referensi pengembangan unit.",
+        "poin": 3
       },
       {
         "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Menerima keputusan forum dengan lapang dada lalu tetap mendukung penuh pelaksanaan rencana bersama disepakati.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menanyakan alasan keberatan utama secara konstruktif sebagai bahan penyempurnaan gagasan pada siklus berikut.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut sesuai ketentuan",
-        "poin": 1
+        "teks": "Tetap menjalankan peran tugas pribadi sesuai pembagian baru tanpa mengusulkan ide tambahan selama beberapa saat.",
+        "poin": 2
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Menerima keputusan forum dengan lapang dada lalu tetap mendukung penuh pelaksanaan rencana bersama disepakati.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_102",
@@ -12862,36 +12862,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi tugas menyusun kajian kebijakan dalam topik teknis yang referensinya masih sangat minim. Sikap paling profesional untuk proaktif melakukan studi komparatif, konsultasi pakar, dan validasi data terpercaya adalah...",
+    "soal": "Batas waktu pengajuan klaim biaya perjalanan dinas terlewat satu hari karena kesibukan menyelesaikan laporan pascakegiatan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Mengabaikan klaim biaya perjalanan pribadi itu sambil mengeluh atas padatnya agenda tugas lapangan instansi.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Berkonsultasi segera dengan bagian keuangan mengenai opsi administrasi paling tepat sesuai ketentuan instansi.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "label": "C",
+        "teks": "Meminta rekan bendahara membantu menyisipkan berkas pada bundel klaim bulan sebelumnya tanpa ubah tanggal.",
         "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menyampaikan permohonan tertulis jujur beserta bukti kegiatan lengkap mengikuti prosedur penyelesaian berlaku.",
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Mengevaluasi jadwal kerja pribadi agar pengurusan bukti perjalanan diselesaikan lebih cepat di tugas berikut.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyampaikan permohonan tertulis jujur beserta bukti kegiatan lengkap mengikuti prosedur penyelesaian berlaku.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_103",
@@ -12899,36 +12899,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi situasi kantor sepi pengawasan saat pimpinan sedang dinas luar kota selama seminggu penuh. Sikap paling profesional untuk tetap bekerja disiplin sesuai target harian tanpa menunggu pengawasan langsung adalah...",
+    "soal": "Ketika sedang menyusun naskah kebijakan penting, telepon meja dan pesan rekan terus masuk menanyakan hal-hal ringan nonmendesak. Cara mengatur fokus Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Mematikan seluruh sambungan telepon dan aplikasi pesan kerja seharian penuh tanpa memberi kabar kepada tim.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Memberi tahu rekan secara sopan sedang menuntaskan tenggat penting sehingga balasan detail menyusul sore.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Tetap membalas setiap pesan masuk singkat di sela mengetik supaya tidak dianggap mengabaikan rekan kerja.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Memakai tanda status sibuk sementara di aplikasi pesan kantor sembari menonaktifkan notifikasi nonprioritas.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Menetapkan blok waktu fokus singkat, menjawab pesan ringan pada jam jeda, dan tetap sigap untuk hal darurat pada kesempatan pertama yang tersedia.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menetapkan blok waktu fokus singkat, menjawab pesan ringan pada jam jeda, dan tetap sigap untuk hal darurat pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_104",
@@ -12973,36 +12973,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa penolakan sekelompok orang terhadap pembangunan fasilitas kesehatan karena isu konspirasi asing. Dalam upaya pendekatan dialogis bersama tokoh setempat berbasis bukti manfaat nyata, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Dalam diskusi santai istirahat, seorang pegawai menyebut konsep demokrasi negara tidak lagi relevan dan harus diganti sistem eksklusif tertentu. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Mengalihkan percakapan secara halus ke agenda kerja kantor agar perdebatan ideologi tidak memanas di kantin pada kesempatan pertama yang tersedia.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Meluruskan dengan tenang berbasis konsensus Pancasila serta UUD 1945 lalu melaporkan jika mengarah indoktrinasi.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak rekan membaca rujukan kebangsaan resmi bersama guna meluruskan cara pandang yang keliru tersebut dengan pencatatan yang rapi dan jelas.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
+        "teks": "Menjelaskan nilai kebhinekaan dan persatuan sebagai fondasi damai Indonesia sejak awal kemerdekaan bangsa bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Mendengarkan saja tanpa membantah karena merasa setiap orang bebas menyampaikan pendapat politik pribadinya mengikuti ketentuan instansi yang berlaku.",
         "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Meluruskan dengan tenang berbasis konsensus Pancasila serta UUD 1945 lalu melaporkan jika mengarah indoktrinasi.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_106",
@@ -13010,36 +13010,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa ancaman verbal di ruang publik terhadap petugas perempuan karena pandangan ekstrem terhadap peran gender. Dalam upaya perlindungan petugas dan penegakan prinsip kesetaraan hukum, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Panitia peringatan hari besar nasional menerima tawaran sponsor dari organisasi yang rekam jejaknya pernah dikaitkan dengan ujaran kebencian ekstrem. Keputusan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Menolak kerja sama sponsor tersebut secara profesional setelah verifikasi latar belakang demi menjaga marwah NKRI.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas pada unit terkait",
+        "teks": "Membatalkan pencantuman logo organisasi itu di panggung acara sambil tetap membahas kelayakan kerja sama.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara terukur",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda secara profesional",
+        "teks": "Menerima dukungan dana sponsor selama panitia hanya menampilkan kegiatan hiburan netral tanpa pesan politik.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Mengusulkan penelusuran resmi kepada pimpinan dan aparat terkait sebelum menyetujui segala bentuk dukungan dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik sesuai ketentuan",
+        "teks": "Mengutamakan dukungan dana dari anggaran resmi atau mitra tepercaya yang jelas komitmen kebangsaannya.",
         "poin": 3
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Menolak kerja sama sponsor tersebut secara profesional setelah verifikasi latar belakang demi menjaga marwah NKRI.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_107",
@@ -13047,36 +13047,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa penggalangan dana berkedok kemanusiaan di sekitar kantor yang tidak jelas legalitas penyalurannya. Dalam upaya kewaspadaan verifikasi izin resmi agar tidak disalahgunakan mendanai kelompok radikal, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang guru di desa binaan mengeluh karena beberapa siswa mulai meniru jargon kelompok radikal yang viral di video pendek daring. Langkah kolaboratif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Menyusun rekomendasi pelaporan konten berbahaya ke kanal pengaduan digital kementerian agar segera ditangani.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh pada unit terkait",
+        "teks": "Berkoordinasi dengan dinas pendidikan dan penyuluh moderasi untuk mengadakan sesi edukasi kreatif siswa.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "label": "C",
+        "teks": "Mendorong penguatan literasi digital dan dialog kebangsaan ramah anak bersama sekolah serta orang tua murid.",
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Mengajak orang tua lebih aktif mendampingi tontonan daring anak di rumah sambil menanamkan nilai toleransi.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Menyarankan guru menyita ponsel siswa di sekolah saja karena pengawasan konten daring adalah tugas orang tua.",
         "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mendorong penguatan literasi digital dan dialog kebangsaan ramah anak bersama sekolah serta orang tua murid.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_108",
@@ -13084,36 +13084,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa ejekan bernuansa rasis terhadap warga Papua atau daerah lain dalam kolom komentar akun layanan. Dalam upaya penghapusan ujaran kebencian, edukasi kesetaraan, dan pencatatan laporan siber, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Rekan kerja baru menolak berdiri menghormat saat menyanyikan lagu kebangsaan pada upacara bulanan tanpa alasan kesehatan atau keyakinan yang jelas. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Mengingatkan kewajiban sumpah setia ASN terhadap Pancasila, UUD 1945, dan penghormatan simbol resmi negara.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Memeriksa kembali bersama bagian kepegawaian apakah rekan tersebut sedang mengalami kendala kesehatan fisik.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara terukur",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Tidak memedulikan sikapnya selama ia masih datang tepat waktu serta menyelesaikan seluruh tugas meja kantor.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Mengajaknya berbincang tenang usai upacara guna memahami alasan pribadi di balik sikap tidak mengikuti tata tertib mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Melaporkan kejadian faktual secara objektif kepada atasan untuk dilakukan pembinaan disiplin dan wawasan kebangsaan.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Melaporkan kejadian faktual secara objektif kepada atasan untuk dilakukan pembinaan disiplin dan wawasan kebangsaan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_109",
@@ -13121,36 +13121,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa tuntutan kelompok tertentu agar aturan kantor mengistimewakan golongan mereka di atas hukum negara. Dalam upaya penegasan supremasi konstitusi dan kesetaraan seluruh warga negara, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seseorang di forum diskusi daring menyebarkan kabar bohong bahwa vaksinasi pemerintah merupakan konspirasi merusak kelompok warga tertentu. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Menyebarkan infografis manfaat imunisasi di grup keluarga dan rekan kerja guna menangkal kebingungan umum.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengajak pengelola forum menghapus unggahan menyesatkan itu demi menjaga keselamatan kesehatan masyarakat.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Membagikan tautan klarifikasi ilmiah resmi secara santun dan melaporkan konten hoaks melalui kanal resmi mengikuti ketentuan instansi yang berlaku.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara profesional",
-        "poin": 4
+        "teks": "Mengabaikan kabar bohong tersebut karena menilai masyarakat saat ini sudah cukup pintar menilai berita palsu.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Menanggapi singkat dengan data terverifikasi dari lembaga kesehatan tanpa terpancing nada kasar di komentar.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Membagikan tautan klarifikasi ilmiah resmi secara santun dan melaporkan konten hoaks melalui kanal resmi mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to2_110",
@@ -13158,36 +13158,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa pegawai yang menyebarkan teori bahwa membayar pajak negara adalah perbuatan terlarang. Dalam upaya pelurusan pemahaman konstitusi pajak untuk pembangunan dan pembinaan kepegawaian, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Di kantor pelayanan, Anda mendengar seorang tamu memengaruhi warga di ruang tunggu agar tidak lagi menaati aturan pemerintah yang dianggap tidak sah. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengalihkan perhatian tamu menuju loket pengaduan resmi apabila ia memang memiliki keberatan terhadap aturan pada kesempatan pertama yang tersedia.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Tetap fokus memproses antrean di belakang meja karena tidak ingin beradu pendapat langsung dengan pengunjung bersama tim terkait secara terkoordinasi.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "label": "C",
+        "teks": "Menegur santun tamu untuk menghormati ketertiban layanan dan berkoordinasi dengan keamanan bila terus memaksa.",
         "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Meminta petugas keamanan memantau situasi ruang tunggu lebih dekat guna mencegah timbulnya keributan warga mengikuti ketentuan instansi yang berlaku.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menjelaskan kepada warga bahwa peraturan pemerintah berlaku sah melindungi ketertiban serta hak seluruh warga dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menegur santun tamu untuk menghormati ketertiban layanan dan berkoordinasi dengan keamanan bila terus memaksa.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_001",
@@ -15962,36 +15962,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan rumah sakit daerah, seorang warga datang dengan keluhan bahwa keluarga pasien IGD panik menanyakan ketersediaan kamar rawat inap. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Warga desa terpencil tiba siang hari setelah menempuh perjalanan perahu tiga jam, namun berkasnya kurang satu meterai yang habis di sekitar kantor. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Mencatat seluruh data pemohon terlebih dahulu lalu menjadwalkan penyerahan kekurangan berkas pekan depan.",
         "poin": 3
       },
       {
-        "label": "E",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "label": "B",
+        "teks": "Tetap memverifikasi substansi berkasnya sekarang dan membantu mengarahkan titik pembelian meterai terdekat.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Menyarankan pemohon mencari toko alat tulis di kawasan pasar kota sebelum loket tutup sore ini.",
         "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menunda seluruh proses pemeriksaan dokumen sampai meterai tempel asli terpasang lengkap pada formulir.",
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Memberikan izin menunda penyerahan lembar bermeterai via pos atau layanan digital resmi tanpa datang ulang.",
+        "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Tetap memverifikasi substansi berkasnya sekarang dan membantu mengarahkan titik pembelian meterai terdekat.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_068",
@@ -15999,36 +15999,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas perhubungan, seorang warga datang dengan keluhan bahwa sopir angkutan mengeluhkan antrean uji kir kendaraan yang menumpuk. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Antrean pembayaran pajak kendaraan menumpuk panjang karena dua mesin pencetak tanda terima mengalami macet kertas bersamaan. Langkah pelayanan tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Membatasi penerimaan berkas baru selama tiga puluh menit sampai satu mesin cetak kembali berfungsi.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Menangani pembayaran tetap berjalan sambil membagikan resi cap basah resmi yang akan ditukar cetak nanti mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Mengalihkan pencetakan ke printer cadangan lintas ruangan dan mengirim bukti digital sementara ke pemohon.",
+        "poin": 5
+      },
+      {
         "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Menyarankan sebagian pemohon menggunakan kanal pembayaran daring dari rumah supaya antrean berkurang.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP sesuai ketentuan",
-        "poin": 4
+        "teks": "Meminta teknisi sarana segera memperbaiki mesin rusak sembari menenangkan pemohon agar tetap tertib.",
+        "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengalihkan pencetakan ke printer cadangan lintas ruangan dan mengirim bukti digital sementara ke pemohon.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_069",
@@ -16036,36 +16036,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor pajak daerah, seorang warga datang dengan keluhan bahwa pelaku UMKM bingung cara pelaporan omzet nihil secara elektronik. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang pelajar meminta legalisasi ijazah untuk pendaftaran beasiswa yang tutup malam ini, sementara pejabat penanda tangan sedang rapat luar gedung. Solusi terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
-        "poin": 4
+        "teks": "Berkoordinasi segera dengan pejabat pelaksana harian berwenang atau meminta tanda tangan elektronik sah.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Menyimpan berkas pada urutan prioritas pertama untuk segera ditandatangani begitu pejabat tiba kembali.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Menjelaskan bahwa legalisasi resmi hanya dapat diambil setelah pejabat menandatangani pada hari kerja.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Menghubungi pejabat melalui telepon resmi guna memperoleh arahan persetujuan penandatanganan cepat bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Menerbitkan surat keterangan sedang dalam proses legalisasi berstempel resmi sembari menunggu pejabat.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Berkoordinasi segera dengan pejabat pelaksana harian berwenang atau meminta tanda tangan elektronik sah.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_070",
@@ -16073,36 +16073,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan pengadilan agama, seorang warga datang dengan keluhan bahwa pemohon isbat nikah datang tanpa memahami alur sidang terpadu. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang warga lanjut usia tampak salah masuk ke gedung dinas pendidikan padahal urusannya adalah pencairan pensiun di gedung sebelah. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas secara terukur",
+        "teks": "Menginformasikan letak gedung yang benar ramah serta mengantar atau menghubungi petugas jaga gedung sebelah.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "label": "B",
+        "teks": "Menunjukkan denah lokasi secara jelas lengkap dengan pintu masuk terdekat agar lansia tidak tersesat lagi.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyebutkan nama kantor sebelah dengan singkat supaya pemohon bertanya ulang kepada petugas di sana.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Meminta petugas keamanan halaman membantu mengarahkan langkah pemohon sampai terlihat gerbang tujuan.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP",
-        "poin": 4
+        "teks": "Menyampaikan bahwa ruang layanan ini khusus urusan pendidikan bukan tempat pengurusan dana pensiun.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menginformasikan letak gedung yang benar ramah serta mengantar atau menghubungi petugas jaga gedung sebelah.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_071",
@@ -16110,36 +16110,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas lingkungan hidup, seorang warga datang dengan keluhan bahwa warga melaporkan pencemaran limbah sungai dan minta kepastian tindak lanjut. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Masyarakat menyampaikan kritik pedas melalui kolom komentar media sosial resmi terkait kurangnya papan petunjuk di gedung pelayanan baru. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan sesuai ketentuan",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti pada unit terkait",
+        "teks": "Mengunggah peta digital gedung di kanal media sosial sambil menginformasikan lokasi loket layanan utama mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "label": "B",
+        "teks": "Menanggapi sopan kritik publik, berterima kasih atas masukan, dan meneruskan usulan papan petunjuk segera.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Menyusun catatan rekap keluhan tata ruang itu untuk diajukan pada rapat pemeliharaan fasilitas pekan ini pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya secara profesional",
-        "poin": 1
+        "teks": "Menghubungi pengelola gedung menanyakan jadwal pengadaan rambu arah tanpa memberi balasan komentar dulu bersama tim terkait secara terkoordinasi.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP sesuai ketentuan",
-        "poin": 4
+        "teks": "Mengabaikan komentar bernada keras tersebut karena fasilitas gedung baru masih dalam tahap uji coba awal dengan pencatatan yang rapi dan jelas.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menanggapi sopan kritik publik, berterima kasih atas masukan, dan meneruskan usulan papan petunjuk segera.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_072",
@@ -16147,36 +16147,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas pariwisata, seorang warga datang dengan keluhan bahwa pengelola desa wisata menanyakan izin pemanfaatan lahan publik. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang pemohon datang menggunakan bahasa daerah penuh karena tidak lancar berbahasa Indonesia dan tampak gugup berinteraksi. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP sesuai ketentuan",
-        "poin": 4
+        "teks": "Menyambut hangat lalu meminta bantuan rekan yang menguasai bahasa daerah tersebut agar kebutuhan tepat terlayani.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Menyediakan formulir contoh terisi guna memudahkan pemohon mengikuti urutan pengisian dengan lebih tenang.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Menyarankan pemohon kembali lain waktu dengan membawa pendamping yang fasih berbahasa Indonesia baku.",
+        "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "teks": "Berbicara perlahan memakai kata sederhana serta memakai alat bantu gambar alur layanan supaya mudah paham mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
+        "teks": "Meminta pemohon menghubungi anggota keluarga lewat telepon untuk membantu menerjemahkan maksud kedatangan.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyambut hangat lalu meminta bantuan rekan yang menguasai bahasa daerah tersebut agar kebutuhan tepat terlayani.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_073",
@@ -16184,36 +16184,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor urusan agama, seorang warga datang dengan keluhan bahwa calon pengantin dari luar kota terkendala verifikasi berkas lintas daerah. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Petugas loket sebelah keliru memasukkan nama pemohon pada sertifikat layanan yang sudah dicetak sehingga warga kembali meminta perbaikan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Mengarahkan pemohon menghadap petugas yang sebelumnya mengetik berkas agar kesalahan langsung ditangani.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
-        "poin": 4
+        "label": "B",
+        "teks": "Menerima pengajuan revisi dan menjanjikan pengambilan sertifikat perbaikan pada jam kerja keesokan hari.",
+        "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "label": "C",
+        "teks": "Menyampaikan prosedur koreksi tertulis yang memerlukan pengajuan ulang sesuai antrean pencetakan baru.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Mengecek sumber salah ketik di basis data agar diperbaiki sekaligus mencegah kesalahan serupa bagi warga lain.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Meminta maaf tulus atas kekeliruan instansi lalu memprioritaskan cetak ulang sertifikat tanpa biaya tambahan.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Meminta maaf tulus atas kekeliruan instansi lalu memprioritaskan cetak ulang sertifikat tanpa biaya tambahan.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_074",
@@ -16258,36 +16258,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pendampingan hukum gratis masyarakat miskin bersama bagian hukum pemda dan LBH terakreditasi. Di tengah pelaksanaan, muncul kendala berupa keterbatasan jumlah pengacara pendamping di kecamatan. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Tiga kelurahan berbatasan sepakat membenahi saluran air lintas wilayah, tetapi belum ada pihak yang mau mengoordinasikan jadwal kerja bakti. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Menunggu arahan resmi camat setempat sebelum terlibat mengatur rencana kerja bakti di tingkat kelurahan.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera secara profesional",
-        "poin": 5
+        "teks": "Mendorong lurah dengan wilayah tergenang paling parah agar lebih dulu memulai agenda koordinasi warga.",
+        "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Menyusun peta sederhana titik sumbatan saluran untuk dikirim ke ketiga lurah sebagai bahan diskusi awal.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Membantu mengusulkan tanggal kerja bakti gabungan serta meminta tiap kelurahan menunjuk satu koordinator.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
+        "teks": "Mengambil inisiatif memfasilitasi rapat penjadwalan bersama dan pembagian segmen kerja adil antarwilayah.",
+        "poin": 5
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Mengambil inisiatif memfasilitasi rapat penjadwalan bersama dan pembagian segmen kerja adil antarwilayah.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_076",
@@ -16295,36 +16295,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pengelolaan perpustakaan keliling bersama dinas pendidikan, komunitas baca, dan karang taruna. Di tengah pelaksanaan, muncul kendala berupa kurangnya koleksi buku bacaan remaja yang relevan. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Sebuah media lokal meminta keterangan resmi seputar progres proyek jembatan yang sering menimbulkan kemacetan sementara. Langkah komunikasi mitra Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan sesuai ketentuan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara terukur",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menyarankan wartawan membaca papan informasi proyek yang sudah terpasang di dekat lokasi pengerjaan fisik.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Meminta wartawan mengirimkan daftar pertanyaan tertulis agar jawaban dapat ditinjau pimpinan lebih akurat.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan informasi teknis dasar yang telah terverifikasi lalu merujuk pertanyaan detail ke juru bicara.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menolak berkomentar karena khawatir pernyataan mengenai dampak kemacetan akan memicu berita kurang baik.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Berkoordinasi dengan humas menyampaikan data progres akurat, target rampung, serta rute alternatif warga dengan pencatatan yang rapi dan jelas.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Berkoordinasi dengan humas menyampaikan data progres akurat, target rampung, serta rute alternatif warga dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_077",
@@ -16332,36 +16332,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim program transisi energi surya desa bersama dinas ESDM, BUMDes, dan teknisi lokal. Di tengah pelaksanaan, muncul kendala berupa kekhawatiran warga soal biaya pemeliharaan panel. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Forum komunikasi alumni diklat daerah menawarkan dukungan narasumber sukarela bagi kelas literasi digital masyarakat desa. Sikap terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
+        "teks": "Mengumpulkan profil keahlian masing-masing alumni sebagai bank narasumber potensial kegiatan tahun depan bersama tim terkait secara terkoordinasi.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Mengutamakan narasumber berbayar dari konsultan resmi karena alur kerja sama alumni dianggap kurang baku pada kesempatan pertama yang tersedia.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
+        "teks": "Merangkai jadwal kolaborasi terbuka, menyelaraskan modul ajar warga, serta memberi apresiasi resmi mitra.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
+        "teks": "Menyambut tawaran secara lisan sambil menunggu kejelasan kesiapan biaya transportasi dari pihak relawan dengan pencatatan yang rapi dan jelas.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Menyampaikan tawaran narasumber itu pada panitia desa supaya disesuaikan kebutuhan topik peserta setempat.",
         "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Merangkai jadwal kolaborasi terbuka, menyelaraskan modul ajar warga, serta memberi apresiasi resmi mitra.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_078",
@@ -16369,36 +16369,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penertiban iklan luar ruang bersama satpol PP, dinas pendapatan, dan asosiasi periklanan. Di tengah pelaksanaan, muncul kendala berupa protes pengusaha terkait tenggat penurunan baliho. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Koordinator tim dari instansi mitra mendadak jarang merespons pesan menjelang tenggat penyerahan laporan kegiatan gabungan. Langkah tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Mengirim pengingat resmi melalui surel dinas beserta ringkasan poin yang masih kurang untuk segera diisi bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "label": "B",
+        "teks": "Berkoordinasi dengan anggota lain di tim mitra agar proses pengumpulan bahan laporan tidak berhenti total.",
         "poin": 3
       },
       {
-        "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "C",
+        "teks": "Menghubungi langsung lewat telepon atau kunjungan singkat guna mencari kendala serta merumuskan solusi bantu.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengirimkan laporan dengan bagian kosong seadanya supaya kewajiban waktu unit Anda sendiri tetap aman.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mencatat keterlambatan respons tersebut guna disampaikan saat evaluasi rapat gabungan bersama pimpinan.",
+        "poin": 2
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menghubungi langsung lewat telepon atau kunjungan singkat guna mencari kendala serta merumuskan solusi bantu.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_079",
@@ -16406,36 +16406,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim evaluasi standar keselamatan kerja proyek bersama dinas naker, kontraktor, dan serikat pekerja. Di tengah pelaksanaan, muncul kendala berupa temuan kelengkapan alat pelindung diri yang minim. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Pimpinan meminta Anda menyusun tim kerja lintas generasi dengan pegawai senior kaya pengalaman dan pegawai baru mahir teknologi. Strategi kolaborasi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menempatkan kedua kelompok pada meja terpisah supaya masing-masing bekerja dengan gaya yang paling nyaman.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
+        "label": "B",
+        "teks": "Membagi tugas pengolahan aplikasi ke staf muda sementara staf senior memvalidasi ketepatan aturan teknis.",
+        "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "C",
+        "teks": "Memilih menyerahkan beban utama kepada staf muda karena dirasa lebih cepat menyesuaikan target modernisasi.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Memadukan kebijaksanaan substansi senior dan keterampilan digital muda lewat peran saling melengkapi jelas.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
+        "teks": "Mengadakan sesi berbagi singkat mingguan agar kedua kelompok saling mempelajari keunggulan kerja tim lain.",
+        "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Memadukan kebijaksanaan substansi senior dan keterampilan digital muda lewat peran saling melengkapi jelas.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_080",
@@ -16443,36 +16443,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penguatan ketahanan pangan sekolah bersama dinas ketahanan pangan, kantin sekolah, dan wali murid. Di tengah pelaksanaan, muncul kendala berupa perbedaan selera menu sehat bagi siswa. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Saat kegiatan bakti sosial lintas dinas, logistik obat ringan tertukar dengan paket perlengkapan kebersihan di posko sebelah. Reaksi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Meminta sopir armada pengantar mengambil kembali kotak keliru tersebut di posko sebelah setelah makan siang.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "B",
+        "teks": "Menunggu posko sebelah menyadari lebih dulu lalu menghubungi tim Anda jika membutuhkan penukaran barang.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Memeriksa daftar muatan truk pengantar guna memastikan tidak ada lagi kotak lain yang salah penempatan.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
+        "teks": "Segera berkoordinasi ramah dengan penanggung jawab posko sebelah untuk menukar paket dan cek ulang stok.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera sesuai ketentuan",
-        "poin": 5
+        "teks": "Melaporkan kejadian tertukar logistik ke koordinator umum supaya distribusi posko tetap tepat sasaran.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Segera berkoordinasi ramah dengan penanggung jawab posko sebelah untuk menukar paket dan cek ulang stok.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_081",
@@ -16480,36 +16480,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim layanan terpadu kependudukan keliling bersama dukcapil, kecamatan, dan pengurus RT. Di tengah pelaksanaan, muncul kendala berupa keterbatasan sinyal jaringan saat di desa terpencil. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Pengurus RT meminta kejelasan alur pengajuan lampu taman jalan kampung melalui program kemitraan warga dan pemda. Langkah jejaring Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan sesuai ketentuan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Mengarahkan pengurus RT bertanya langsung ke kantor kelurahan untuk memastikan ketersediaan kuota tahunan.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan secara terukur",
+        "label": "B",
+        "teks": "Memberikan brosur daftar program kemitraan lingkungan lengkap dengan nomor narahubung resmi kecamatan.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Menjelaskan tahapan verifikasi lapangan hingga jadwal pemasangan secara lugas agar warga tidak salah paham.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menghubungkan RT ke unit penerangan jalan dan membantu menyiapkan contoh proposal partisipasi yang benar pada kesempatan pertama yang tersedia.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
+        "teks": "Menyampaikan bahwa permohonan fasilitas kampung harus mengikuti musrenbang tahunan tanpa opsi percepatan.",
+        "poin": 1
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Menghubungkan RT ke unit penerangan jalan dan membantu menyiapkan contoh proposal partisipasi yang benar pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_082",
@@ -16554,36 +16554,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa warga lanjut usia di lingkungan RT merasa kesepian dan terisolasi dari kegiatan digital warga. Agar dapat menginisiasi kegiatan ramah lansia yang memadukan pertemuan tatap muka dan pendampingan, sikap yang paling tepat adalah...",
+    "soal": "Dalam kepanitiaan bakti sosial, sebagian anggota berbeda pendapat soal pembagian tugas karena perbedaan kebiasaan gotong royong pria dan wanita lokal. Solusi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Menempatkan relawan laki-laki pada pekerjaan berat sementara logistik ringan dikelola tim secara bergantian.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Mengatur pembagian kerja secara acak merata supaya semua pihak merasa diperlakukan sama tanpa pengecualian.",
         "poin": 2
       },
       {
+        "label": "C",
+        "teks": "Mendiskusikan pembagian peran bersama tokoh warga setempat agar tetap efektif tanpa menyinggung adat lokal.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Meneruskan aturan panitia pusat apa adanya karena nilai kesetaraan tidak perlu menyesuaikan budaya daerah mengikuti ketentuan instansi yang berlaku.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Menghargai sensitivitas lokal sembari membuka pilihan tugas setara berdasarkan minat dan kekuatan anggota.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menghargai sensitivitas lokal sembari membuka pilihan tugas setara berdasarkan minat dan kekuatan anggota.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_084",
@@ -16591,36 +16591,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa ketegangan antara pedagang lama dan pedagang baru di pasar binaan dinas Anda. Agar dapat memediasi pembagian zona dagang yang adil melalui musyawarah bersama, sikap yang paling tepat adalah...",
+    "soal": "Saat musim perayaan keagamaan salah satu kelompok pegawai, unit kerja tetap wajib membuka layanan dasar masyarakat. Pengaturan tim paling bijak adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Mewajibkan seluruh pegawai tanpa terkecuali tetap masuk penuh meski bertepatan dengan hari ibadah pentingnya.",
         "poin": 1
       },
       {
+        "label": "B",
+        "teks": "Mengajak pegawai bermusyawarah secara sukarela mengisi pos layanan agar rekan peraya dapat khidmat beribadah dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
         "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Menyusun jadwal piket bergantian adil bagi pegawai yang tidak merayakan serta memberi apresiasi hari libur ganti.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
+        "teks": "Membuka layanan esensial dengan jumlah petugas disesuaikan sambil mengumumkan jam operasi selama hari raya.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Meminta bagian kepegawaian langsung menunjuk daftar petugas piket tanpa membuka diskusi kesediaan anggota.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyusun jadwal piket bergantian adil bagi pegawai yang tidak merayakan serta memberi apresiasi hari libur ganti.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_085",
@@ -16628,36 +16628,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja berbeda latar belakang meminta izin menukar jadwal shift saat perayaan budayanya. Agar dapat membantu penyesuaian jadwal secara sukarela selama pelayanan publik tetap terjaga, sikap yang paling tepat adalah...",
+    "soal": "Masyarakat transmigrasi dan penduduk asli di satu kecamatan bersaing memperebutkan jadwal pemakaian balai pertemuan untuk acara adat masing-masing. Solusi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Memfasilitasi penyusunan jadwal tahunan bersama secara terbuka serta mendorong acara silaturahmi lintas warga.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "label": "B",
+        "teks": "Menyarankan pengundian jadwal secara tertutup setiap kali terjadi tanggal acara yang saling berbenturan.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memberikan prioritas penuh kepada kelompok yang lebih dahulu mendaftarkan acara di buku agenda kelurahan.",
         "poin": 1
       },
       {
+        "label": "D",
+        "teks": "Menyediakan alternatif tenda lapangan resmi bagi acara yang bertepatan supaya keduanya tetap terlaksana pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Membantu menyepakati aturan giliran pemakaian bulanan adil dengan diketahui aparat kecamatan dan tokoh kedua.",
         "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Memfasilitasi penyusunan jadwal tahunan bersama secara terbuka serta mendorong acara silaturahmi lintas warga.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_086",
@@ -16665,36 +16665,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa munculnya stereotip negatif terhadap warga dari kecamatan tertentu dalam diskusi internal kantor. Agar dapat meluruskan secara objektif berbasis fakta agar layanan publik tetap adil dan bebas prasangka, sikap yang paling tepat adalah...",
+    "soal": "Ketika menghadiri rapat koordinasi di luar daerah, Anda diminta ikut mencicipi kopi tradisional dan berbincang lama sebelum masuk pokok agenda. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
-        "poin": 3
+        "teks": "Menikmati momen keakraban singkat dengan tulus lalu mengajak perlahan memasuki agenda inti tepat waktu.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja pada unit terkait",
+        "teks": "Menolak jamuan santai itu dengan alasan rapat resmi seharusnya langsung membahas data tanpa banyak basa-basi.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Menghargai keramahan tuan rumah dan menyampaikan terima kasih hangat atas sambutan penuh kekeluargaan.",
+        "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial secara profesional",
-        "poin": 2
+        "teks": "Menyesuaikan diri ramah selama perbincangan pembuka sembari tetap menyiapkan bahan diskusi teknis di tangan.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar sesuai ketentuan",
-        "poin": 4
+        "teks": "Mengingatkan tuan rumah di awal supaya waktu bincang dibatasi sepuluh menit agar jadwal kantor tidak mundur.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menikmati momen keakraban singkat dengan tulus lalu mengajak perlahan memasuki agenda inti tepat waktu.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_087",
@@ -16702,36 +16702,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa kegiatan bakti sosial instansi di permukiman padat yang memiliki beragam latar belakang warga. Agar dapat memastikan distribusi bantuan tepat sasaran tanpa memandang kedekatan kelompok, sikap yang paling tepat adalah...",
+    "soal": "Seorang pemuda lokal menyampaikan kebanggaan atas kerajinan tenun kampungnya yang hampir punah karena jarang diminati generasi muda. Sikap dukungan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Menyatakan minat pasar terhadap kain tradisional saat ini memang turun sehingga sulit bersaing produk pabrik.",
         "poin": 1
       },
       {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "label": "B",
+        "teks": "Mengapresiasi inisiatifnya dan menghubungkan ke program pelatihan desain serta pemasaran digital UMKM daerah mengikuti ketentuan instansi yang berlaku.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "label": "C",
+        "teks": "Membantu mempromosikan karya tenun tersebut dalam acara kantor agar makin banyak pegawai mengenal nilainya.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Mendengarkan ceritanya penuh simpati sembari menyarankan tetap bertahan melestarikan warisan keluarga itu.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Menyarankan pemuda mendokumentasikan motif tradisional sebagai arsip budaya untuk diajukan ke dinas terkait.",
         "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengapresiasi inisiatifnya dan menghubungkan ke program pelatihan desain serta pemasaran digital UMKM daerah mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_088",
@@ -16739,36 +16739,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja yang baru kembali dari cuti melahirkan kesulitan menyeimbangkan ritme kerja awal. Agar dapat memberikan dukungan tim yang empatik dan membantu transisi tugas secara proporsional, sikap yang paling tepat adalah...",
+    "soal": "Di ruangan kerja terbuka, musik daerah yang diputar pelan seorang rekan terasa agak mengganggu fokus rekan lain dari wilayah berbeda. Solusi harmonis Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Meminta izin secara ramah untuk mengecilkan volume lagu ketika ada rapat daring atau tugas analisis penting pada kesempatan pertama yang tersedia.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Mengusulkan penggunaan pelantang telinga secara santun agar rekan tetap nyaman tanpa mengganggu konsentrasi tim.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Mengajak berdiskusi menentukan aturan volume ruangan kerja bersama yang adil bagi seluruh anggota ruangan dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja sesuai ketentuan",
+        "label": "D",
+        "teks": "Meminta rekan mematikan musik seketika di hadapan ruangan karena aturan kantor melarang pemutaran lagu kerja bersama tim terkait secara terkoordinasi.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Berpindah sementara ke ruang baca atau sudut tenang setiap kali membutuhkan fokus kerja tinggi di siang hari mengikuti ketentuan instansi yang berlaku.",
+        "poin": 2
       }
     ],
     "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "pembahasan": "Poin 5 (B): Mengusulkan penggunaan pelantang telinga secara santun agar rekan tetap nyaman tanpa mengganggu konsentrasi tim.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_089",
@@ -16776,36 +16776,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa kesulitan komunikasi petugas kesehatan dengan pasien lansia yang hanya fasih bahasa daerah. Agar dapat melibatkan tenaga pendamping berbahasa daerah dan membuat kartu panduan bergambar, sikap yang paling tepat adalah...",
+    "soal": "Anda mendapat amanah menjadi fasilitator forum musyawarah desa yang kerap didominasi suara beberapa tokoh senior sehingga pemuda enggan bicara. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Menyampaikan pertanyaan langsung sopan kepada perwakilan warga muda guna memastikan sudut pandangnya terdengar.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja pada unit terkait",
+        "teks": "Membiarkan tokoh senior mengambil alih seluruh pembahasan karena mereka dianggap lebih berpengalaman desa.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Menyediakan kertas catatan aspirasi anonim bagi warga yang belum terbiasa berbicara di hadapan forum besar.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Tetap memimpin rapat sesuai daftar pembicara awal sambil berharap pemuda berani mengangkat tangan sendiri.",
         "poin": 2
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Membuka sesi khusus suara pemuda dan perempuan secara ramah agar keputusan desa mewakili seluruh kelompok.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Membuka sesi khusus suara pemuda dan perempuan secara ramah agar keputusan desa mewakili seluruh kelompok.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_090",
@@ -16850,36 +16850,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pengelolaan jadwal penggunaan kendaraan dinas masih tumpang tindih karena dicatat di buku tulis. Untuk mewujudkan membuat sistem pemesanan kalender bersama daring yang transparan secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Saat mencetak dokumen daftar hadir, Anda melihat sebuah komputer rekan ditinggalkan menyala terbuka dengan portal administrasi aktif tanpa kunci layar. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini pada unit terkait",
+        "teks": "Melaporkan kebiasaan lupa mengunci layar tersebut kepada bagian umum agar diterbitkan pengingat bulanan.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Mengunci layar komputer rekan sementara dan mengingatkannya sopan tentang risiko keamanan akses terbuka.",
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan secara terukur",
+        "teks": "Menutup paksa seluruh tab peramban terbuka di komputernya walaupun ada draf ketikan yang belum tersimpan.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Mengawasi meja itu dari kejauhan beberapa menit sampai rekan bersangkutan kembali dari ruangan rapat sebelah.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis sesuai ketentuan",
-        "poin": 3
+        "teks": "Memberi tahu rekan tersebut segera via pesan singkat agar ia kembali mengunci perangkat atau menutup portal.",
+        "poin": 4
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengunci layar komputer rekan sementara dan mengingatkannya sopan tentang risiko keamanan akses terbuka.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_092",
@@ -16887,36 +16887,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, muncul notifikasi aktivitas login mencurigakan dari kota lain pada akun portal kerja Anda. Untuk mewujudkan segera mengganti kata sandi, memutus sesi aktif, dan melapor ke tim keamanan TI secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Basis data penerima manfaat mengalami duplikasi nama akibat perbedaan penulisan ejaan dan tanda baca antaroperator kecamatan. Solusi digital tepat adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Menerapkan validasi nomor induk tunggal serta fitur cek duplikat otomatis saat proses input data baru.",
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "label": "B",
+        "teks": "Membiarkan pemeriksaan duplikasi dilakukan manual sekali setahun menjelang penyusunan laporan akhir tahun.",
         "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "label": "C",
+        "teks": "Membuat cadangan tabel sebelum mengedit entri ganda supaya riwayat data awal tetap aman bila keliru hapus.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Menjalankan pembersihan data berkala bersama para operator untuk menyamakan format penulisan huruf kapital.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Menyusun panduan singkat tata cara pengetikan nama sesuai KTP agar tidak muncul variasi singkatan baru.",
         "poin": 3
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menerapkan validasi nomor induk tunggal serta fitur cek duplikat otomatis saat proses input data baru.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_093",
@@ -16924,36 +16924,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, staf administrasi sering mengirim lampiran besar berulang kali lewat surel sehingga kotak masuk penuh. Untuk mewujudkan memanfaatkan tautan penyimpanan awan resmi dengan pengaturan izin akses secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Seorang rekan mengusulkan menyimpan kata sandi bersama server dinas di kertas tempel layar agar petugas piket mudah masuk saat darurat. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Menolak usulan kertas tempel lalu menyarankan brankas kata sandi resmi dengan akses terdaftar serta log audit bersama tim terkait secara terkoordinasi.",
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Menyarankan penyimpanan kata sandi hanya pada berkas terenkripsi milik koordinator utama tim operasional.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan risiko kebocoran akses fisik apabila kertas sandi dilihat tamu atau difoto pihak tidak berwenang.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyetujui ide itu selama kertas hanya ditempel tersembunyi di balik monitor agar tidak mudah terlihat tamu.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Mengusulkan pembuatan akun piket individual terpisah yang kewenangannya terbatas sesuai kebutuhan kerja malam.",
         "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menolak usulan kertas tempel lalu menyarankan brankas kata sandi resmi dengan akses terdaftar serta log audit bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_094",
@@ -16961,36 +16961,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, evaluasi hasil pelatihan pegawai masih diolah manual selama berminggu-minggu. Untuk mewujudkan membangun kuis dan rekap nilai otomatis untuk umpan balik cepat secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Halaman website resmi instansi masih menampilkan jadwal pelayanan dua tahun lalu sehingga beberapa warga datang pada jam tutup. Tindakan cepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Berkoordinasi segera dengan admin web untuk memperbarui jadwal resmi serta menetapkan siklus tinjauan berkala.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "label": "B",
+        "teks": "Mengusulkan penyederhanaan akses pembaruan konten agar admin unit layanan bisa mengedit jadwal langsung bersama tim terkait secara terkoordinasi.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Memasang pengumuman jadwal terbaru di akun media sosial aktif sembari menunggu pembaruan laman web utama mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Mengirimkan daftar koreksi informasi layanan lengkap melalui surel resmi kepada pengelola publikasi dinas pada kesempatan pertama yang tersedia.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Menjelaskan kepada warga bahwa jadwal terbaru sudah tertempel di pintu depan gedung sehingga laman tidak perlu cek.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Berkoordinasi segera dengan admin web untuk memperbarui jadwal resmi serta menetapkan siklus tinjauan berkala.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_095",
@@ -16998,36 +16998,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, warga kesulitan mengetahui status kemajuan berkas perizinannya tanpa datang ke kantor. Untuk mewujudkan mengaktifkan fitur pelacakan status berkas daring berbasis nomor registrasi secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Anda ditugaskan mengarsipkan ribuan foto kegiatan selama tiga tahun ke server kantor agar mudah dipakai kembali tim humas. Strategi digital paling efektif adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Mengunggah seluruh file foto sekaligus dalam satu folder arsip utama agar tidak ada dokumentasi terlewat.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Mengurutkan ulang seluruh foto berdasarkan bulan pelaksanaan agar tim cepat menelusuri momen tertentu.",
         "poin": 4
       },
       {
+        "label": "C",
+        "teks": "Memilih foto beresolusi baik saja untuk disimpan utama sementara duplikat buram dipisahkan ke arsip cadangan.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya secara profesional sesuai ketentuan secara profesional",
+        "teks": "Mengelompokkan folder berdasarkan tahun-kegiatan-topik lengkap metadata tanggal dan cadangan terpisah aman.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Menyimpan seluruh arsip foto hanya di harddisk eksternal meja kerja supaya akses lebih cepat tanpa jaringan.",
+        "poin": 1
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Mengelompokkan folder berdasarkan tahun-kegiatan-topik lengkap metadata tanggal dan cadangan terpisah aman.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_096",
@@ -17035,36 +17035,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, penggunaan perangkat lunak bajakan ditemukan pada beberapa komputer unit pendukung. Untuk mewujudkan menggantinya dengan perangkat lunak berlisensi resmi atau sumber terbuka yang aman secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Dalam uji coba pembayaran retribusi digital QRIS, beberapa pedagang pasar khawatir dana tidak langsung masuk rekening saat sinyal padat. Langkah edukasi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini sesuai ketentuan",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan pada unit terkait",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Membagikan pamflet cara membedakan bukti transaksi sukses asli dari tangkapan layar editan kepada pedagang.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis sesuai ketentuan",
+        "label": "B",
+        "teks": "Memperagakan simulasi transaksi langsung, cek notifikasi sah, serta menyiapkan dukungan cepat saat kendala.",
+        "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mengajak pedagang muda menjadi percontohan pengguna pembayaran digital agar rekan lain tertarik ikut mencoba.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Membuka pos pendampingan khusus selama dua minggu awal di sudut pasar guna menjawab pertanyaan teknis warga.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mewajibkan pedagang beralih sepenuhnya ke QRIS mulai minggu depan tanpa menyediakan opsi pendampingan awal.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Memperagakan simulasi transaksi langsung, cek notifikasi sah, serta menyiapkan dukungan cepat saat kendala.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_097",
@@ -17109,36 +17109,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kebingungan menentukan standar mutu saat dokumen SOP lama sudah tidak relevan dengan praktik. Sikap paling profesional untuk menginisiasi penyusunan pembaruan SOP bersama tim sesuai regulasi terbaru adalah...",
+    "soal": "Seorang mitra eksternal memuji hasil kerja Anda secara berlebihan lalu meminta dokumen kajian internal yang masih berstatus draf rahasia. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Memberikan gambaran garis besar umum secara lisan tanpa menyerahkan berkas elektronik maupun salinan cetak.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "label": "B",
+        "teks": "Menjelaskan prosedur resmi permintaan informasi publik setelah dokumen final memperoleh pengesahan pimpinan.",
         "poin": 4
       },
       {
+        "label": "C",
+        "teks": "Membagikan sebagian bab kajian draf tersebut karena menilai mitra selama ini bersikap sangat ramah membantu.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengarahkan mitra menghubungi pejabat pengelola informasi instansi jika membutuhkan rilis data awal resmi.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Berterima kasih atas apresiasi secara wajar dan menolak halus menyerahkan draf sebelum resmi dipublikasikan.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Berterima kasih atas apresiasi secara wajar dan menolak halus menyerahkan draf sebelum resmi dipublikasikan.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_099",
@@ -17146,36 +17146,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kegagalan proyek percontohan pertama yang Anda pimpin akibat asumsi awal kurang tepat. Sikap paling profesional untuk mengevaluasi penyebab kegagalan secara jujur dan menyusun rancangan perbaikan terukur adalah...",
+    "soal": "Atasan memindahkan Anda ke bidang pengawasan baru yang menuntut pemahaman aturan teknis berbeda dari pengalaman sebelumnya. Sikap adaptif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengikuti langsung kunjungan kerja anggota tim lama untuk melihat penerapan aturan pengawasan di lapangan.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "label": "B",
+        "teks": "Tetap mengandalkan pendekatan kerja bidang lama karena merasa prinsip dasar administrasi kantor pasti sama.",
         "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "label": "C",
+        "teks": "Menunggu jadwal pelatihan resmi dari bagian kepegawaian agar penguasaan materi berjalan terstruktur baku.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Membaca kumpulan peraturan pokok pada minggu pertama sambil mencatat poin krusial yang perlu dikonfirmasi.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Menyusun target belajar cepat regulasi inti, berdiskusi dengan senior bidang, dan praktik kasus bertahap dengan pencatatan yang rapi dan jelas.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menyusun target belajar cepat regulasi inti, berdiskusi dengan senior bidang, dan praktik kasus bertahap dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_100",
@@ -17183,36 +17183,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi jadwal rapat koordinasi yang sering molor dari waktu undangan sehingga membuang jam produktif. Sikap paling profesional untuk memberi teladan hadir tepat waktu dan mengusulkan agenda rapat yang padat serta fokus adalah...",
+    "soal": "Hasil pemeriksaan menunjukkan satu proyek pembangunan taman kota sedikit melebihi jadwal kontrak namun kualitas material tergolong sangat baik. Penilaian objektif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Meminta kontraktor menyusun rincian kendala penyebab mundur jadwal untuk diverifikasi di lapangan bersama bersama tim terkait secara terkoordinasi.",
         "poin": 3
       },
       {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif sesuai ketentuan",
+        "label": "B",
+        "teks": "Mencatat mutu baik sesuai fakta sekaligus menerapkan ketentuan keterlambatan waktu kontrak secara adil tegas.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Mengabaikan keterlambatan jadwal itu karena hasil fisik taman kota terlihat rapi memuaskan bagi pengunjung pada kesempatan pertama yang tersedia.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Memberikan toleransi tambahan waktu informal tanpa catatan keterlambatan demi menghargai kualitas hasil kerja.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menyampaikan laporan berimbang yang memisahkan aspek ketepatan mutu konstruksi dari deviasi waktu selesai mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mencatat mutu baik sesuai fakta sekaligus menerapkan ketentuan keterlambatan waktu kontrak secara adil tegas.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_101",
@@ -17220,36 +17220,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kebutuhan meningkatkan kompetensi analisis data di tengah padatnya jadwal pelayanan rutin. Sikap paling profesional untuk mengalokasikan waktu belajar terstruktur di luar jam layanan dan langsung mempraktikkannya adalah...",
+    "soal": "Anda diminta bekerja lembur saat akhir pekan untuk menyiapkan bahan rapat pimpinan mendadak pada Senin pagi. Sikap profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada sesuai ketentuan",
-        "poin": 3
+        "teks": "Menyelesaikan kerangka dasar bahan rapat di akhir pekan lalu melengkapi tabel rinciannya Senin pagi awal.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Menjalankan penugasan penuh tanggung jawab, memastikan dokumen akurat rapi, dan memanfaatkan hak kompensasi.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Mengatur pembagian waktu cepat dengan tim agar bahan paparan tuntas tanpa mengorbankan kualitas substansi.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut secara profesional",
+        "teks": "Menolak penugasan lembur tersebut langsung karena merasa akhir pekan sepenuhnya hak waktu istirahat pribadi.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Mengonfirmasi bagian terpenting yang wajib siap Senin pagi supaya pengerjaan akhir pekan lebih fokus efektif.",
+        "poin": 3
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menjalankan penugasan penuh tanggung jawab, memastikan dokumen akurat rapi, dan memanfaatkan hak kompensasi.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_102",
@@ -17257,36 +17257,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi tekanan rekan senior agar Anda mengikuti cara kerja lama yang lambat namun dianggap aman. Sikap paling profesional untuk menghargai pengalaman senior sambil menunjukkan bukti efisiensi metode baru yang terukur adalah...",
+    "soal": "Dalam tim proyek, Anda melihat satu anggota baru sering datang terlambat ke rapat pagi tanpa menjelaskan alasan kepada koordinator. Sikap bijak Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Melaporkan keterlambatan rekan tersebut langsung kepada pimpinan agar segera diberikan surat teguran resmi.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "label": "B",
+        "teks": "Mengajaknya bicara pribadi santun menanyakan kendala serta mengingatkan pentingnya disiplin demi kekompakan tim.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Mencatat kehadiran rapat rutin sesuai fakta untuk dibahas objektif bila kebiasaan terus berulang sebulan.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Membiarkan keterlambatan itu berlanjut selama tugas pribadinya tetap selesai tepat sebelum tenggat mingguan.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Menyampaikan kembali kesepakatan jam mulai rapat di forum tim secara umum tanpa menyudutkan nama pribadi dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengajaknya bicara pribadi santun menanyakan kendala serta mengingatkan pentingnya disiplin demi kekompakan tim.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_103",
@@ -17294,36 +17294,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi permintaan informasi mendadak dari auditor saat pejabat penanggung jawab sedang cuti. Sikap paling profesional untuk menyiapkan dokumen pendukung yang sah secara tertib sesuai kewenangan pelaksana adalah...",
+    "soal": "Di meja layanan arsip, dokumen penting lama hampir sobek karena sering dipinjam bolak-balik tanpa pengamanan. Inisiatif profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Menolak seluruh permintaan peminjaman berkas fisik itu sampai pimpinan mengeluarkan aturan perawatan baru.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengusulkan anggaran restorasi serta pengadaan kotak arsip bebas asam kepada penanggung jawab sarana kantor.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Mendigitalisasi dokumen segera sebagai salinan kerja utama serta merawat berkas fisik asli dalam pelindung.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Membuat salinan fotokopi peminjaman sementara agar naskah asli hanya dikeluarkan pada pemeriksaan khusus.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Memasang stiker peringatan agar setiap peminjam lebih berhati-hati saat membuka lembaran dokumen rapuh itu.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mendigitalisasi dokumen segera sebagai salinan kerja utama serta merawat berkas fisik asli dalam pelindung.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_104",
@@ -17368,36 +17368,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa penolakan terhadap layanan vaksinasi atau KTP digital dengan tuduhan agenda penguasaan global. Dalam upaya komunikasi publik yang sabar, transparan, dan mudah dipahami masyarakat, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Saat merancang konten pelatihan wawasan kebangsaan ASN muda, panitia ingin agar materi tidak terkesan menggurui namun kuat menangkal paham ekstrem. Gagasan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Menghadirkan narasumber praktisi lapangan inspiratif yang menceritakan pentingnya merawat kerukunan daerah.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Tetap memakai metode ceramah satu arah standar modul lama supaya jadwal seluruh sesi tidak berubah banyak.",
+        "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Merancang studi kasus dilema nyata, diskusi kelompok terbuka, serta penguatan berpikir kritis moderat pada kesempatan pertama yang tersedia.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
+        "teks": "Menyisipkan kuis interaktif singkat sejarah Pancasila serta UUD 1945 di sela sesi penyampaian materi kelas.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Menambahkan simulasi deteksi hoaks digital dan etika bermedia sosial bagi generasi pegawai muda instansi.",
+        "poin": 3
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Merancang studi kasus dilema nyata, diskusi kelompok terbuka, serta penguatan berpikir kritis moderat pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_106",
@@ -17405,36 +17405,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa usulan pemisahan tempat duduk atau antrean layanan berdasarkan identitas suku atau keyakinan. Dalam upaya penolakan tegas atas segregasi dan penerapan antrean setara bagi semua warga, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang warga meminta izin menyewa gedung serbaguna pemerintah untuk acara tertutup yang ternyata menolak verifikasi identitas penanggung jawab serta agenda. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda sesuai ketentuan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Menunda izin dan menegaskan seluruh pemakai fasilitas negara wajib transparan sesuai aturan keamanan umum.",
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas secara terukur",
+        "label": "B",
+        "teks": "Mengusulkan rapat pimpinan terlebih dulu sebelum menyetujui permohonan penggunaan gedung tertutup tersebut.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik secara profesional",
+        "label": "C",
+        "teks": "Berkoordinasi dengan kesbangpol dan aparat setempat untuk memeriksa keabsahan profil organisasi pengaju sewa.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Tetap menyewakan gedung sesuai tarif resmi agar target pendapatan retribusi fasilitas daerah tetap terpenuhi.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh sesuai ketentuan",
+        "teks": "Meminta pemohon melengkapi susunan acara resmi serta daftar narasumber agar dapat dinilai sesuai ketentuan.",
         "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menunda izin dan menegaskan seluruh pemakai fasilitas negara wajib transparan sesuai aturan keamanan umum.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_107",
@@ -17442,36 +17442,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa upaya oknum mempolitisasi tempat ibadah untuk menyebarkan kebencian terhadap kelompok lain. Dalam upaya sinergi tokoh agama dan pemda menjaga tempat ibadah sebagai ruang damai, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Anda melihat unggahan foto seorang pegawai di grup internal sedang berkumpul membawa spanduk kelompok terlarang di akhir pekan. Tindakan berintegritas Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Berkonsultasi tenang dengan pejabat pengelola kepegawaian mengenai mekanisme klarifikasi sesuai regulasi.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Menyimpan bukti tangkapan layar secara rahasia dan melaporkannya resmi ke inspektorat atau pejabat pembina.",
         "poin": 5
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Memastikan kebenaran keaslian foto terlebih dulu sebelum mengajukan laporan kepada pimpinan agar tidak fitnah.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Membagikan foto tersebut ke banyak grup rekan lain guna menanyakan apakah kegiatan itu benar dilakukan rekan.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara profesional",
-        "poin": 4
+        "teks": "Menjauhkan interaksi dengan rekan tersebut di grup kantor sambil mengamati perkembangan situasinya lebih jauh.",
+        "poin": 2
       }
     ],
     "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "pembahasan": "Poin 5 (B): Menyimpan bukti tangkapan layar secara rahasia dan melaporkannya resmi ke inspektorat atau pejabat pembina.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_108",
@@ -17479,36 +17479,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa siswa atau pemuda binaan menunjukkan ketertarikan pada simbol organisasi terlarang di internet. Dalam upaya pendampingan psikososial, dialog terbuka, dan pelibatan orang tua, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Pada acara buka puasa bersama lintas iman kantor, muncul komentar sinis seorang peserta mengenai kehadiran rekan berbeda keyakinan. Respons penyejuk Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengajak peserta lain berbincang akrab lintas latar belakang agar suasana ruangan tetap sejuk menyenangkan.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh sesuai ketentuan",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Memilih duduk di sudut terpisah bersama rekan dekat saja supaya tidak ikut mendengar komentar bernada sinis.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "label": "C",
+        "teks": "Tidak membesar-besarkan komentar itu di depan umum lalu membicarakannya secara pribadi bersama koordinator acara.",
         "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengingatkan santun rekan tersebut bahwa acara kebersamaan kantor bertujuan mempererat rasa saling menghargai.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menyambut penuh kehangatan seluruh rekan dan menegaskan kegiatan ini simbol persaudaraan tanpa sekat keyakinan.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyambut penuh kehangatan seluruh rekan dan menegaskan kegiatan ini simbol persaudaraan tanpa sekat keyakinan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_109",
@@ -17516,36 +17516,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa intimidasi terhadap warga yang merayakan hari besar keagamaannya di lingkungan permukiman. Dalam upaya jaminan rasa aman bersama aparat dan penguatan solidaritas lintas warga, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Komunitas lokal mengusulkan pembatasan layanan perpustakaan daerah bagi buku-buku sejarah keberagaman karena dianggap memicu perbedaan pendapat. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh pada unit terkait",
+        "teks": "Menjelaskan manfaat wawasan beragam bagi daya kritis pembaca dengan tetap menyaring buku berisi ujaran benci.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "label": "B",
+        "teks": "Menolak pembatasan sempit dan menjaga koleksi edukatif berimbang guna menumbuhkan literasi serta toleransi.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "label": "C",
+        "teks": "Menempatkan buku berdiskusi sensitif di rak rujukan dewasa terbatas sembari menunggu kajian tim ahli daerah.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Mengajak tokoh pendidikan bersama pengelola perpustakaan meninjau objektivitas katalog buku secara terbuka.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Menyetujui penarikan sementara seluruh buku dimaksud agar tidak menimbulkan keluhan lanjutan dari komunitas.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menolak pembatasan sempit dan menjaga koleksi edukatif berimbang guna menumbuhkan literasi serta toleransi.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to3_110",
@@ -17553,36 +17553,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa rekan kerja menilai kritik konstruktif terhadap kebijakan publik sama dengan tindakan makar. Dalam upaya pelurusan perbedaan antara kritik sah demokratis dan gerakan anti-konstitusi, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang teman lama mengajak Anda bergabung dalam grup pengajian rahasia daring yang melarang anggotanya mempercayai media resmi pemerintah. Sikap tegas Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Mengabaikan tautan undangan grup tersebut tanpa memberikan tanggapan agar hubungan pertemanan tetap tenang.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Menanyakan kembali siapa pembina serta tujuan grup itu guna memastikan tidak bertentangan nilai kebangsaan.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Bergabung sebentar sekadar melihat isi diskusinya lalu berencana keluar jika nanti ditemukan pesan ekstrem.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Menyampaikan secara sopan bahwa Anda lebih memilih mengikuti kajian terbuka bersama tokoh agama diakui resmi.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Menolak tegas ajakan tersebut, menjelaskan pentingnya sikap moderat, serta mewaspadai potensi indoktrinasi mengikuti ketentuan instansi yang berlaku.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menolak tegas ajakan tersebut, menjelaskan pentingnya sikap moderat, serta mewaspadai potensi indoktrinasi mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_001",
@@ -20357,36 +20357,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas perikanan, seorang warga datang dengan keluhan bahwa nelayan kecil butuh penerbitan kartu pelaku usaha kelautan segera. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Warga mengeluhkan biaya fotokopi persyaratan di sekitar kantor yang terlalu mahal serta menyulitkan masyarakat berpenghasilan rendah. Gagasan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
+        "teks": "Menyusun laporan aspirasi harga fotokopi kepada pimpinan sebagai bahan pertimbangan fasilitas layanan mengikuti ketentuan instansi yang berlaku.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "teks": "Menyatakan bahwa tarif usaha fotokopi swasta di luar kantor sepenuhnya bukan kewenangan unit layanan bersama tim terkait secara terkoordinasi.",
+        "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Menginformasikan titik fotokopi resmi terdekat yang memasang harga standar agar warga tidak dirugikan pada kesempatan pertama yang tersedia.",
+        "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
-        "poin": 4
+        "teks": "Mengusulkan penerimaan berkas digital pindai ponsel tanpa wajib cetak rangkap serta meminimalkan syarat.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "teks": "Mendorong penataan layanan cetak koperasi dengan tarif transparan wajar di lingkungan gedung pelayanan dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mengusulkan penerimaan berkas digital pindai ponsel tanpa wajib cetak rangkap serta meminimalkan syarat.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_068",
@@ -20394,36 +20394,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor kecamatan, seorang warga datang dengan keluhan bahwa warga kehilangan KTP saat bencana banjir dan butuh dokumen cepat. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Di ruang tunggu, terjadi perselisihan kecil dua pemohon karena salah satu merasa antreannya diserobot. Tindakan tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Mengingatkan seluruh pengunjung lewat pengeras suara agar selalu menaati panggilan nomor antrean elektronik.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "label": "B",
+        "teks": "Menengahi tenang dengan memeriksa catatan nomor antrean resmi lalu memulihkan urutan pelayanan secara adil.",
+        "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara terukur",
+        "label": "C",
+        "teks": "Mengajak kedua pemohon berbicara terpisah sejenak agar tidak mengganggu kenyamanan pengunjung ruang tunggu.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Memanggil petugas keamanan membantu menjaga ketertiban sembari memverifikasi urutan panggilan di layar.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Melanjutkan pemanggilan nomor berikutnya saja tanpa ikut campur pada perdebatan kecil antar pengunjung.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menengahi tenang dengan memeriksa catatan nomor antrean resmi lalu memulihkan urutan pelayanan secara adil.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_069",
@@ -20431,36 +20431,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas koperasi, seorang warga datang dengan keluhan bahwa pengurus koperasi desa kesulitan menyusun laporan RAT sesuai format baru. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang warga meminta informasi syarat pengurusan bantuan usaha, namun ia salah menafsirkan artikel lama di internet yang sudah dicabut. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "teks": "Memberikan regulasi terbaru tercetak maupun tautan resmi serta menjelaskan perubahan pokok secara jelas.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Menjelaskan singkat bahwa syarat internet itu sudah kedaluwarsa dan menyarankan cek kanal resmi dinas.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
+        "teks": "Menunjukkan ringkasan perbedaan aturan lama dan baru agar pemohon tahu dokumen mana yang perlu disiapkan.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Mengarahkan pemohon membaca papan pengumuman resmi lobi yang memuat daftar syarat terkini pemerintah.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Menolak berkas berdasar aturan lama tersebut tanpa perlu menjelaskan riwayat perubahan regulasi terkait.",
         "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Memberikan regulasi terbaru tercetak maupun tautan resmi serta menjelaskan perubahan pokok secara jelas.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_070",
@@ -20468,36 +20468,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas perindustrian, seorang warga datang dengan keluhan bahwa perajin makanan rumahan kebingungan mengurus sertifikat halal dan PIRT. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Cuaca hujan deras menyebabkan atap selasar ruang tunggu bocor tepat di atas barisan kursi pemohon layanan. Tindakan tanggap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas sesuai ketentuan",
+        "teks": "Memindahkan segera kursi pemohon ke area kering aman, memasang rambu licin, dan menghubungi bagian sarana.",
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP",
-        "poin": 4
+        "label": "B",
+        "teks": "Membiarkan pemohon memilih kursi kering sendiri karena perbaikan bangunan adalah ranah tim pemeliharaan.",
+        "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "label": "C",
+        "teks": "Memasang ember penampung sementara dan menutup sebagian jalur antrean agar pengunjung tidak terpeleset.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Membagikan tempat duduk cadangan di koridor dalam sementara petugas kebersihan mengeringkan genangan air bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
+        "teks": "Melaporkan kebocoran atap ke bagian pemeliharaan gedung supaya dijadwalkan perbaikan sesudah hujan reda.",
+        "poin": 2
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Memindahkan segera kursi pemohon ke area kering aman, memasang rambu licin, dan menghubungi bagian sarana.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_071",
@@ -20505,36 +20505,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan badan penanggulangan bencana, seorang warga datang dengan keluhan bahwa warga terdampak longsor menanyakan kepastian jadwal penyaluran logistik. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Layanan pengaduan daring menerima laporan warga yang sebenarnya menjadi kewenangan dinas lain di kabupaten. Tindakan pelayanan terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Mencatat aduan lengkap, meneruskan resmi ke dinas berwenang, serta memberi tahu warga tautan tindak lanjutnya.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan pada unit terkait",
-        "poin": 2
+        "teks": "Menjelaskan ramah dinas tujuan yang tepat lengkap dengan alamat surel dan nomor layanan pengaduan aktifnya.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya secara terukur",
+        "teks": "Menutup tiket pengaduan tersebut tanpa memberikan rujukan instansi tujuan supaya daftar tiket tampak bersih.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti secara profesional",
-        "poin": 3
+        "teks": "Memberikan jawaban tertulis bahwa pengaduan tidak termasuk ruang lingkup tugas teknis unit kerja sekarang.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP",
-        "poin": 4
+        "teks": "Mengarahkan warga mengirim ulang laporan melalui kanal nasional agar otomatis didisposisikan lintas dinas.",
+        "poin": 3
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Mencatat aduan lengkap, meneruskan resmi ke dinas berwenang, serta memberi tahu warga tautan tindak lanjutnya.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_072",
@@ -20542,36 +20542,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas kebudayaan, seorang warga datang dengan keluhan bahwa seniman lokal kesulitan mengakses fasilitas gedung pertunjukan daerah. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Menjelang hari libur panjang, jumlah warga pengambil paspor melonjak tajam dan banyak yang belum sempat mengambil nomor pagi. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Menjaga penutupan loket tetap sesuai jam normal karena lonjakan pemohon tidak terjadwal sebelumnya dengan pencatatan yang rapi dan jelas.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Memasang pengumuman jadwal pengambilan kembali setelah libur supaya pemohon mengatur ulang kedatangannya bersama tim terkait secara terkoordinasi.",
+        "poin": 2
       },
       {
         "label": "C",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Membagikan kuota tambahan terbatas sesuai kapasitas kerja maksimal lalu menjadwalkan sisanya usai libur mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara terukur",
-        "poin": 4
+        "teks": "Mengusulkan perpanjangan jam loket sementara serta mengatur tim piket guna melayani seluruh pemohon hadir.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "teks": "Membuka loket tambahan dari staf back-office terlatih untuk mempercepat verifikasi antrean dokumen keluar pada kesempatan pertama yang tersedia.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mengusulkan perpanjangan jam loket sementara serta mengatur tim piket guna melayani seluruh pemohon hadir.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_073",
@@ -20579,36 +20579,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas kepemudaan, seorang warga datang dengan keluhan bahwa komunitas pemuda menanyakan prosedur pengajuan hibah kegiatan olahraga. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Pemohon mengeluhkan surat keterangan yang diunduh dari portal daerah tidak memiliki penjelasan cara verifikasi tanda tangan QR. Solusi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Mencetak salinan dokumen berstempel basah tambahan guna menghindari keraguan pihak penerima sementara waktu.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "label": "B",
+        "teks": "Mengirimkan pesan panduan singkat cara validasi kode QR melalui kontak resmi layanan pengaduan daring.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyarankan pemohon meminta instansi penerima menghubungi nomor kantor untuk konfirmasi keaslian surat.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menyediakan petunjuk visual pindai QR pada lembar surat serta membantu mengecek keaslian dokumen langsung.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menjelaskan bahwa kode QR tersebut sudah sah secara nasional sehingga warga seharusnya memahaminya sendiri.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyediakan petunjuk visual pindai QR pada lembar surat serta membantu mengecek keaslian dokumen langsung.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_074",
@@ -20653,36 +20653,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim konservasi daerah aliran sungai bersama balai wilayah sungai, pemda hilir-hulu, dan komunitas pecinta alam. Di tengah pelaksanaan, muncul kendala berupa perbedaan kepentingan pemanfaatan sempadan sungai. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Organisasi profesi meminta pendapat teknis unit Anda dalam penyusunan pedoman etika layanan digital daerah. Sikap terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera pada unit terkait",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menyarankan organisasi meminta pandangan dari kementerian pusat saja agar standar aturan bersifat seragam.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "B",
+        "teks": "Menghadiri forum dengar pendapat sebagai pendengar aktif guna membawa hasil rancangan ke pimpinan unit.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menolak undangan diskusi dengan alasan unit kerja Anda bukan lembaga pembuat standar profesi eksternal.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menelaah draf pedoman bersama rekan terkait lalu mengirimkan daftar catatan tertulis sesuai tenggat diskusi.",
         "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Berpartisipasi aktif memberi masukan berbasis pengalaman layanan lapangan demi pedoman yang aplikatif adil.",
+        "poin": 5
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Berpartisipasi aktif memberi masukan berbasis pengalaman layanan lapangan demi pedoman yang aplikatif adil.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_076",
@@ -20690,36 +20690,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pembinaan atlet pelajar daerah bersama dispora, KONI daerah, dan pihak sekolah. Di tengah pelaksanaan, muncul kendala berupa benturan jadwal pemusatan latihan dengan ujian sekolah. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dalam evaluasi proyek irigasi, tim kontraktor dan kelompok tani saling menyalahkan terkait keterlambatan aliran air ke sawah. Peran Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan pada unit terkait",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara terukur",
+        "teks": "Menghentikan sementara pembahasan rapat sampai masing-masing pihak mau menyerahkan bukti tertulis lengkap.",
         "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Mengarahkan kedua belah pihak menyelesaikan perselisihan teknis melalui mediasi resmi kepala desa setempat.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "C",
+        "teks": "Menengahi berdasarkan data debit lapangan untuk memfokuskan kedua pihak pada langkah perbaikan aliran nyata.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengajak perwakilan tani dan kontraktor menelusuri saluran bersama guna menemukan titik hambatan aktual dengan pencatatan yang rapi dan jelas.",
         "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Mencatat seluruh argumen masing-masing pihak secara berimbang dalam berita acara pertemuan evaluasi proyek.",
+        "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menengahi berdasarkan data debit lapangan untuk memfokuskan kedua pihak pada langkah perbaikan aliran nyata.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_077",
@@ -20727,36 +20727,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim peningkatan akses air bersih pedesaan bersama PDAM, dinas PUPR, dan kelompok pengelola air warga. Di tengah pelaksanaan, muncul kendala berupa tunggakan iuran pemeliharaan pipa di tingkat dusun. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dinas pariwisata mengajak instansi Anda ikut mempromosikan kalender festival daerah lewat kanal digital resmi. Tanggapan sinergis Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menyetujui kolaborasi konten sesuai etika instansi dan menugaskan admin menyelaraskan jadwal unggahan dengan pencatatan yang rapi dan jelas.",
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Menyarankan dinas pariwisata menggandeng kreator media sosial lokal saja agar promosi jauh lebih menarik.",
+        "poin": 2
+      },
+      {
         "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Menolak kerja sama publikasi itu karena menilai akun resmi unit hanya boleh memuat berita teknis sendiri.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Menanyakan izin pimpinan sebelum ikut menayangkan materi promosi lintas dinas di akun publik unit Anda.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Membagikan tautan poster resmi kalender festival di grup komunikasi internal agar jangkauan makin luas.",
         "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyetujui kolaborasi konten sesuai etika instansi dan menugaskan admin menyelaraskan jadwal unggahan dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_078",
@@ -20764,36 +20764,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim sinkronisasi program bantuan modal usaha bersama dinas sosial, bank daerah, dan pendamping PKH. Di tengah pelaksanaan, muncul kendala berupa kriteria kelayakan penerima yang dipahami berbeda. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Pada rapat persiapan pameran inovasi, stan instansi lain kekurangan sambungan listrik padahal acara segera dibuka. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Meminjamkan kabel gulung cadangan serta membantu menghubungi teknisi gedung agar pembukaan lancar bersama.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Mengizinkan mereka mengisi daya perangkat penting sementara di meja belakang stan Anda selama tersedia bersama tim terkait secara terkoordinasi.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Menjaga seluruh peralatan cadangan hanya untuk mengantisipasi kebutuhan tak terduga stan instansi Anda pada kesempatan pertama yang tersedia.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Mengarahkan petugas stan itu ke meja informasi panitia supaya mendapat pasokan listrik dari panel terdekat.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menyampaikan simpati atas kendala teknis tersebut sambil tetap fokus merapikan tampilan stan sendiri dengan pencatatan yang rapi dan jelas.",
         "poin": 2
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Meminjamkan kabel gulung cadangan serta membantu menghubungi teknisi gedung agar pembukaan lancar bersama.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_079",
@@ -20801,36 +20801,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim mitigasi kebakaran permukiman padat bersama damkar, PLN setempat, dan relawan kampung. Di tengah pelaksanaan, muncul kendala berupa akses gang sempit yang sulit dilalui mobil pemadam. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Komite sekolah mengundang instansi kesehatan memberi edukasi gizi seimbang, tetapi jadwal berbenturan dengan apel bulanan. Solusi kolaboratif adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Meminta izin tertulis atasan apakah staf boleh dilepas meninggalkan apel bulanan untuk agenda eksternal.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "B",
+        "teks": "Mengirimkan materi cetak serta tautan video gizi resmi sementara waktu sembari menunggu jadwal pengganti.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menawarkan penyesuaian tanggal edukasi ke hari berikutnya tanpa mengurangi komitmen dukungan bagi sekolah bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Membatalkan partisipasi edukasi sekolah tersebut karena apel bulanan wajib diikuti seluruh pegawai unit.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengatur pembagian petugas cadangan atau mengusulkan pergeseran jam mulai agar kedua agenda tetap berjalan.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Mengatur pembagian petugas cadangan atau mengusulkan pergeseran jam mulai agar kedua agenda tetap berjalan.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_080",
@@ -20838,36 +20838,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim peningkatan mutu layanan posyandu remaja bersama dinas kesehatan, BKKBN, dan OSIS sekolah. Di tengah pelaksanaan, muncul kendala berupa rendahnya minat remaja datang ke sesi penyuluhan. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Unit keamanan siber nasional mengirim imbauan cepat pembaruan celah aplikasi yang dipakai bersama lima instansi daerah. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera secara terukur",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "teks": "Membagikan dokumen teknis pembaruan kepada tim pengembang internal untuk ditindaklanjuti sesuai prioritas.",
         "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "B",
+        "teks": "Menunggu laporan gangguan nyata dari pengguna aplikasi dulu sebelum menyebarluaskan imbauan ke mitra lain.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mengonfirmasi penerimaan imbauan tersebut lalu menjadwalkan pemeriksaan cepat perangkat di unit kerja Anda.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Meneruskan peringatan resmi segera ke seluruh admin daerah dan memantau status penambalan sistem bersama.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Menyimpan imbauan tersebut sebagai arsip referensi teknis karena belum berdampak pada layanan publik utama.",
         "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Meneruskan peringatan resmi segera ke seluruh admin daerah dan memantau status penambalan sistem bersama.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_081",
@@ -20875,36 +20875,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penanganan anak putus sekolah bersama dinas pendidikan, dinas sosial, dan pemerintah desa. Di tengah pelaksanaan, muncul kendala berupa kurangnya data akurat penyebab anak berhenti sekolah. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Perwakilan koperasi nelayan kesulitan memahami alur pelaporan pajak elektronik hasil penjualan bersama. Sikap membangun kemitraan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan sesuai ketentuan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Menghubungkan koperasi ke layanan pendampingan pajak resmi dan memfasilitasi sesi latihan pengisian praktis.",
         "poin": 5
       },
       {
+        "label": "B",
+        "teks": "Menyediakan panduan langkah ringkas bergambar guna membantu pengurus memahami kolom laporan paling dasar.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyarankan koperasi menyewa konsultan pajak eksternal supaya laporan keuangan tidak keliru di kemudian hari.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menjelaskan secara umum kewajiban lapor tepat waktu tanpa membahas kesulitan teknis aplikasi elektronik.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan sesuai ketentuan",
+        "teks": "Mengarahkan pengurus menghubungi nomor layanan konsultasi kantor pajak setempat pada jam kerja aktif.",
         "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menghubungkan koperasi ke layanan pendampingan pajak resmi dan memfasilitasi sesi latihan pengisian praktis.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_082",
@@ -20949,36 +20949,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa ketidakharmonisan antara petugas keamanan alih daya dan staf administrasi kantor. Agar dapat mendorong saling menghargai peran setiap pekerja sebagai satu kesatuan tim pelayanan, sikap yang paling tepat adalah...",
+    "soal": "Selama bertugas di wilayah kepulauan, pengiriman bahan logistik kerap tertunda karena cuaca laut sehingga kebiasaan rapat menyesuaikan pasang surut. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Melaporkan setiap kendala cuaca kepada atasan pusat guna meminta kelonggaran batas waktu pelaporan bulanan.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Berkoordinasi rutin bersama syahbandar lokal untuk memperkirakan hari aman perjalanan antar pulau dinas.",
+        "poin": 3
       },
       {
         "label": "C",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Memaklumi perubahan jadwal lapangan dengan tetap menjaga pencatatan target kerja yang realistis dan terukur.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
+        "teks": "Menyelaraskan kalender kerja dengan pola cuaca lokal sembari menyiapkan stok cadangan dan saluran komunikasi.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
+        "teks": "Tetap menetapkan jadwal rapat kaku sesuai kalender kota besar meskipun gelombang laut sedang tidak aman.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyelaraskan kalender kerja dengan pola cuaca lokal sembari menyiapkan stok cadangan dan saluran komunikasi.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_084",
@@ -20986,36 +20986,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rencana pembangunan fasilitas umum desa yang melewati area pemakaman tua yang dihormati warga. Agar dapat mengajak musyawarah tokoh adat dan teknis guna mencari jalur alternatif yang bermartabat, sikap yang paling tepat adalah...",
+    "soal": "Seorang rekan kerja menolak bergabung makan siang bersama setiap Jumat karena alasan jadwal ibadah panjangnya yang berbeda dengan mayoritas. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Menghormati waktu ibadahnya sepenuhnya dan mengajak berkumpul bersama di hari lain yang nyaman bagi semua.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Mengabarkan melalui grup tentang rencana makan siang agar ia bebas menentukan hadir atau tidak sesuai jadwal.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Menyampaikan salam ramah ketika ia kembali bekerja tanpa mempertanyakan ketidakhadirannya saat makan bersama.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
+        "teks": "Menganggap rekan tersebut kurang akrab dan sulit diajak berbaur karena jarang hadir di acara santai ruangan.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Menggeser sedikit jam kumpul makan siang tim supaya rekan tersebut tetap dapat ikut bergabung seusai ibadah.",
         "poin": 4
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Menghormati waktu ibadahnya sepenuhnya dan mengajak berkumpul bersama di hari lain yang nyaman bagi semua.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_085",
@@ -21023,36 +21023,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja menanyakan kebiasaan ibadah Anda dengan nada penasaran yang kurang tepat. Agar dapat menjawab dengan tenang, ramah, dan terbuka untuk membangun saling pengertian, sikap yang paling tepat adalah...",
+    "soal": "Saat merancang papan petunjuk di objek wisata sejarah, komunitas pelestari mengusulkan penggunaan aksara daerah di bawah tulisan Indonesia. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Menolak pencantuman aksara daerah karena wisatawan luar dikhawatirkan hanya membutuhkan teks Indonesia saja.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "label": "B",
+        "teks": "Memasang aksara daerah pada papan pintu utama saja supaya biaya pembuatan rambu taman tetap terkendali.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Mendukung penuh usulan pelestarian aksara lokal selama teks Indonesia baku tetap utama jelas terbaca tamu.",
         "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Memastikan ukuran huruf aksara daerah serasi estetis serta telah diverifikasi keakuratan ejaannya oleh ahli.",
+        "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Meneruskan usulan desain papan dwibahasa tersebut kepada pimpinan proyek guna disesuaikan anggaran cetak.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mendukung penuh usulan pelestarian aksara lokal selama teks Indonesia baku tetap utama jelas terbaca tamu.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_086",
@@ -21060,36 +21060,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa perbedaan cara pandang masyarakat pesisir dan pegunungan dalam forum musrenbang kabupaten. Agar dapat menjembatani dialog kebutuhan kedua wilayah agar alokasi pembangunan berjalan adil, sikap yang paling tepat adalah...",
+    "soal": "Terjadi ketegangan kecil di masyarakat mengenai jadwal penggunaan lapangan desa antara lomba olahraga pemuda dan pengajian akbar warga. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
+        "teks": "Mengajak panitia memeriksa urutan izin tertulis desa sembari menjaga suasana dialog tetap sejuk bersahabat.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar secara profesional",
+        "teks": "Menawarkan pencarian lokasi alternatif dekat lapangan bagi salah satu acara bila durasi kegiatan berbenturan.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial sesuai ketentuan",
+        "label": "C",
+        "teks": "Menengahi musyawarah tokoh kedua kegiatan untuk membagi waktu pagi dan sore secara rukun dan adil.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengusulkan penundaan salah satu kegiatan ke akhir pekan depan agar tidak menimbulkan padat parkir kendaraan.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menyerahkan keputusan izin mutlak kepada aparat desa tanpa mengajak kedua kelompok duduk bersama berdiskusi.",
+        "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menengahi musyawarah tokoh kedua kegiatan untuk membagi waktu pagi dan sore secara rukun dan adil.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_087",
@@ -21097,36 +21097,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa keengganan sebagian pegawai mengikuti pelatihan bahasa isyarat dasar untuk layanan publik. Agar dapat menunjukkan manfaat praktisnya dalam melayani warga tuli secara setara dan bermartabat, sikap yang paling tepat adalah...",
+    "soal": "Rekan kerja baru dari luar daerah sering bingung memahami candaan ringan staf lama yang memakai istilah lokal. Langkah inklusif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Menyapa rekan baru usai diskusi sambil menjelaskan konteks candaan agar ia merasa diterima di keluarga tim.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Tetap memakai candaan lokal penuh seperti biasa karena pegawai pendatang wajib cepat belajar budaya baru.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Menerangkan ramah makna istilah tersebut dan mengajak tim lebih banyak memakai bahasa yang dipahami semua.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan pada unit terkait",
-        "poin": 3
+        "teks": "Membiarkan rekan baru menanyakan sendiri arti kata asing tersebut agar proses adaptasinya berjalan alami.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Menghindari pemakaian istilah lokal saat ada rekan pendatang baru di dalam forum rapat formal kantor Anda.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menerangkan ramah makna istilah tersebut dan mengajak tim lebih banyak memakai bahasa yang dipahami semua.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_088",
@@ -21134,36 +21134,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa konflik jadwal penggunaan aula serbaguna kelurahan antara kelompok seni dan kelompok olahraga. Agar dapat menyusun jadwal pemakaian bergilir yang transparan dan disepakati bersama, sikap yang paling tepat adalah...",
+    "soal": "Seorang warga meminta izin menggunakan bahasa isyarat melalui juru bahasa saat menyampaikan keluhan di forum konsultasi publik kelurahan. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
+        "teks": "Mencatat isi aspirasi warga dengan teliti agar memperoleh tindak lanjut setara seperti masukan peserta lain.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara terukur",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Meminta warga menuliskan saja pokok keluhannya pada formulir agar dapat dibaca ulang oleh panitia rapat.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "label": "C",
+        "teks": "Memberi waktu bicara sepadan kepada warga tersebut sambil menyimak rangkuman terjemahan secara saksama.",
         "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menyarankan warga menyampaikan aduannya secara terpisah seusai forum umum supaya durasi rapat tidak molor.",
+        "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menyambut penuh penghargaan, menyediakan posisi jelas bagi juru bahasa, serta memastikan seluruh warga paham.",
+        "poin": 5
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyambut penuh penghargaan, menyediakan posisi jelas bagi juru bahasa, serta memastikan seluruh warga paham.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_089",
@@ -21171,36 +21171,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa warga kurang mampu merasa sungkan masuk ke kantor layanan karena tampilan gedung baru yang mewah. Agar dapat menciptakan suasana resepsionis yang ramah merakyat agar setiap warga merasa diterima, sikap yang paling tepat adalah...",
+    "soal": "Dalam program bantuan ternak, beberapa kelompok penerima menolak jenis pakan pabrikan baru karena terbiasa memakai hijauan alami lokal. Pendekatan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
+        "teks": "Menunjukkan hasil perbandingan sederhana berat ternak secara visual supaya manfaat pakan mudah dipahami warga dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan secara profesional",
+        "teks": "Meminta penyuluh lapangan mendampingi peternak menyesuaikan pola makan ternak secara bertahap tanpa paksaan pada kesempatan pertama yang tersedia.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Mewajibkan seluruh penerima memakai pakan pabrikan penuh karena sudah tercantum dalam aturan distribusi pusat bersama tim terkait secara terkoordinasi.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menyediakan dua pilihan pakan dalam paket awal agar kelompok penerima bisa mencoba sesuai kenyamanan kerja mengikuti ketentuan instansi yang berlaku.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Berdiskusi menghargai pengalaman peternak lalu merancang uji coba campuran hijauan lokal dan pakan bernutrisi.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Berdiskusi menghargai pengalaman peternak lalu merancang uji coba campuran hijauan lokal dan pakan bernutrisi.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_090",
@@ -21245,36 +21245,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, sistem pembayaran retribusi daerah masih tunai sehingga rawan selisih pencatatan harian. Untuk mewujudkan mendorong adopsi pembayaran non-tunai QRIS terintegrasi pembukuan otomatis secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Ketika hendak mempresentasikan laporan memakai proyektor aula, format file dari laptop Anda berubah berantakan di komputer panitia. Solusi teknis paling sigap adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis sesuai ketentuan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini secara terukur",
-        "poin": 2
-      },
-      {
-        "label": "D",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan secara profesional",
+        "teks": "Menyampaikan paparan tanpa menayangkan slide visual sama sekali karena gangguan format tidak bisa segera diatasi.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "label": "B",
+        "teks": "Merapikan cepat tata letak huruf yang bergeser pada komputer panitia sebelum peserta rapat mulai memasuki ruang.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mengonversi salinan presentasi ke format PDF standar serta selalu membawa font tambahan dan cadangan awan.",
         "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Membagikan tautan berkas presentasi digital ke grup peserta supaya tetap bisa disimak lewat ponsel masing-masing.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menghubungkan langsung laptop pribadi ke proyektor aula menggunakan kabel sambungan cadangan yang disiapkan.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengonversi salinan presentasi ke format PDF standar serta selalu membawa font tambahan dan cadangan awan.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_092",
@@ -21282,36 +21282,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, tim lapangan kesulitan berkoordinasi lokasi titik rawan bencana karena hanya mengandalkan deskripsi teks. Untuk mewujudkan memanfaatkan pemetaan titik koordinat digital bersama secara real-time secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Unit Anda menerima saran agar warga bisa memantau status pengurusan dokumen daring tanpa harus menelepon loket setiap hari. Inisiatif digital Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Menyiapkan balasan pesan WhatsApp otomatis berbasis kata kunci nomor pendaftaran untuk informasi status cepat.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "teks": "Mencatat kebutuhan sistem pelacakan tersebut dalam usulan pengembangan aplikasi tahun anggaran mendatang dinas.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Mengusulkan fitur pelacakan nomor resi daring transparan dengan pembaruan status tiap tahap verifikasi.",
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Menugaskan satu operator memperbarui daftar status harian pada laman pengumuman resmi setiap pukul empat sore.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "teks": "Menyarankan warga menunggu pemberitahuan telepon akhir saja ketika berkas sudah selesai dicetak petugas loket.",
         "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengusulkan fitur pelacakan nomor resi daring transparan dengan pembaruan status tiap tahap verifikasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_093",
@@ -21319,36 +21319,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, notulensi rapat lintas bidang sering terlambat dibagikan dan tidak seragam formatnya. Untuk mewujudkan menggunakan templat dokumen kolaboratif daring yang dapat ditinjau bersama langsung secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Seorang pegawai meminta bantuan memasang aplikasi bajakan pengolah gambar di komputer dinas karena dirasa lebih praktis mengedit poster. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Membantu mengajukan kebutuhan lisensi aplikasi resmi ke tim IT apabila memang dibutuhkan rutin untuk tugas unit.",
         "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "label": "B",
+        "teks": "Menyarankan pegawai memakai komputer pribadi masing-masing jika hanya untuk membuat poster acara santai tim.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "label": "C",
+        "teks": "Menjelaskan bahaya perangkat lunak tidak resmi yang bisa membuka celah kebocoran data pada jaringan kantor.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Tetap membantu memasangkannya sekali waktu asalkan tidak terhubung ke folder server dokumen penting kantor.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Menolak halus risiko malware serta pelanggaran lisensi lalu menawarkan alternatif aplikasi resmi gratis legal.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menolak halus risiko malware serta pelanggaran lisensi lalu menawarkan alternatif aplikasi resmi gratis legal.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_094",
@@ -21356,36 +21356,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, beberapa pegawai membagikan foto kartu identitas pemohon di grup WhatsApp untuk cek data. Untuk mewujudkan menghentikan kebiasaan tersebut dan mengarahkan pengecekan lewat aplikasi internal aman secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Saat mengolah data tabular hasil survei ribuan baris, Anda melihat rekan masih menjumlah kategori satu per satu memakai kalkulator tangan. Sikap konstruktif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "teks": "Membiarkan rekan melanjutkan cara manualnya sendiri supaya tidak merasa digurui di hadapan anggota tim lain.",
         "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "label": "B",
+        "teks": "Menyarankan rekan mengikuti kursus daring pengolah angka dasar guna meningkatkan kecepatan analisis bulan depan.",
+        "poin": 2
+      },
+      {
+        "label": "C",
+        "teks": "Membantu mengolah sebagian tabel memakai rumus lembar kerja agar tenggat penyelesaian laporan cepat tercapai.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Mengirimkan contoh file templat berumus otomatis agar rekan dapat mencobanya langsung pada data berikutnya.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Mengenalkan fitur pivot table atau rumus otomatis secara praktis dan memverifikasi hasil hitungnya bersama bersama tim terkait secara terkoordinasi.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Mengenalkan fitur pivot table atau rumus otomatis secara praktis dan memverifikasi hasil hitungnya bersama bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_095",
@@ -21393,36 +21393,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, portal layanan sering mendapat lalu lintas bot otomatis yang memperlambat akses warga. Untuk mewujudkan berkoordinasi dengan tim TI memasang pembatasan akses dan proteksi portal secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Layanan internet kantor mendadak putus selama satu jam menjelang tenggat pengiriman laporan bulanan ke kementerian. Langkah tanggap terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Mengabarkan atasan serta petugas penerima kementerian soal kendala jaringan sebagai antisipasi keterlambatan mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Menunggu saja sampai koneksi internet kantor kembali normal meskipun melewati jam batas akhir pengiriman laporan.",
+        "poin": 1
+      },
+      {
         "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya pada unit terkait",
-        "poin": 5
+        "teks": "Menghubungi pengelola sistem jaringan guna mengecek titik gangguan sembari menyimpan draf akhir siap kirim pada kesempatan pertama yang tersedia.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Mengalihkan koneksi aman ke tethering resmi terotorisasi, kirim laporan tepat waktu, dan pantau perbaikan ISP.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Membawa berkas di media aman menuju titik jaringan stabil terdekat di gedung instansi induk bila perlu bersama tim terkait secara terkoordinasi.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mengalihkan koneksi aman ke tethering resmi terotorisasi, kirim laporan tepat waktu, dan pantau perbaikan ISP.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_096",
@@ -21430,36 +21430,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, warga di wilayah blank spot kesulitan mengakses pendaftaran daring yang diwajibkan pusat. Untuk mewujudkan menyediakan posko fasilitasi pengisian dibantu petugas serta mode sinkronisasi luring secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Tim publikasi ingin menayangkan video pendek sosialisasi pajak daerah namun musik latar yang dipilih belum jelas status hak ciptanya. Langkah tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Mengusulkan perekaman jingle orisinal sederhana bersama komunitas kreatif lokal sebagai identitas daerah.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini pada unit terkait",
+        "teks": "Menunda penayangan video tersebut sehari sampai bagian humas memberi kepastian izin penggunaan audio latar.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Mengganti musik latar dengan audio bebas royalti resmi berlisensi jelas sebelum video diunggah ke publik.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis secara profesional",
-        "poin": 3
+        "teks": "Memeriksa ulang syarat penggunaan musik pada platform asal agar kanal resmi instansi aman dari klaim pelanggaran.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan sesuai ketentuan",
+        "teks": "Tetap mengunggah video sesuai jadwal tayang awal selama mencantumkan nama pencipta lagu di kolom keterangan.",
         "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengganti musik latar dengan audio bebas royalti resmi berlisensi jelas sebelum video diunggah ke publik.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_097",
@@ -21504,36 +21504,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kondisi kesehatan fisik mulai menurun akibat pola kerja lembur berturut-turut tanpa jeda. Sikap paling profesional untuk mengatur manajemen kerja lebih terencana dan menjaga kebugaran agar kinerja berkelanjutan adalah...",
+    "soal": "Saat memberikan testimoni kepuasan layanan dalam wawancara internal, Anda menyadari masih ada kekurangan pada kecepatan balasan aduan tim sendiri. Sikap jujur Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Menjelaskan bahwa sebagian besar layanan berjalan baik namun durasi respons aduan masih perlu terus ditekan bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "label": "B",
+        "teks": "Menyampaikan kekurangan itu secara singkat sambil menekankan tingginya jumlah pesan masuk tiap pekan kerja.",
         "poin": 2
       },
       {
+        "label": "C",
+        "teks": "Berfokus memaparkan angka capaian rata-rata positif tanpa menyembunyikan catatan keluhan jika ditanya rinci.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Hanya menceritakan sisi keberhasilan unit saja agar hasil penilaian pimpinan terhadap tim terlihat sempurna.",
         "poin": 1
       },
       {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Menyampaikan pencapaian secara objektif sekaligus mengungkapkan ruang perbaikan disertai langkah tindak lanjut.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menyampaikan pencapaian secara objektif sekaligus mengungkapkan ruang perbaikan disertai langkah tindak lanjut.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_099",
@@ -21541,36 +21541,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi tanggung jawab memimpin rapat evaluasi yang diikuti peserta dengan latar pengalaman beragam. Sikap paling profesional untuk memimpin rapat secara objektif berbasis data, memberi ruang pendapat, dan merangkum aksi adalah...",
+    "soal": "Anda menemukan kekeliruan rumus pembagian persentase pada templat anggaran yang selama tiga tahun dipakai seluruh bidang. Langkah profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Mencatat potensi selisih rumus itu sebagai bahan usulan evaluasi penyusunan anggaran tahun berikutnya saja.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "label": "B",
+        "teks": "Meminta rekan perencana mengecek ulang temuan rumus tersebut guna memastikan kesahihan sebelum diumumkan.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menguji pembuktian rumus benar, melaporkan resmi kepada pimpinan, serta menyiapkan pembaruan templat bersama.",
         "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Memperbaiki rumus pada dokumen bidang sendiri terlebih dulu lalu membagikan file koreksi ke grup perencana.",
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Tetap memakai templat lama sebagaimana biasa agar angka perbandingan laporan tahun ini konsisten dengan dulu.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menguji pembuktian rumus benar, melaporkan resmi kepada pimpinan, serta menyiapkan pembaruan templat bersama.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_100",
@@ -21578,36 +21578,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi dilema antara menyelesaikan tugas sendiri secara sempurna atau melatih staf baru yang lambat. Sikap paling profesional untuk meluangkan waktu membimbing staf baru agar kapasitas kolektif unit meningkat jangka panjang adalah...",
+    "soal": "Jadwal kunjungan dinas mendadak dibatalkan oleh pihak tujuan pada pagi hari keberangkatan padahal tiket transportasi sudah terpesan. Tindakan tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
+        "teks": "Tetap berangkat ke kota tujuan sesuai tiket awal demi sekadar bersilaturahmi ringan dengan staf kantor mitra.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif dan terukur",
+        "label": "B",
+        "teks": "Mengurus pembatalan atau penjadwalan ulang tiket resmi sesuai aturan keuangan dan mengabari atasan segera dengan pencatatan yang rapi dan jelas.",
         "poin": 5
+      },
+      {
+        "label": "C",
+        "teks": "Mencoba menghubungi mitra untuk menanyakan kemungkinan kunjungan digeser hanya beberapa jam pada siang hari.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengalihkan waktu hari itu untuk menyelesaikan tugas tertunda di kantor supaya jam kerja tetap produktif.",
+        "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mendokumentasikan surat pembatalan mitra sebagai dasar pertanggungjawaban biaya perubahan jadwal perjalanan.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengurus pembatalan atau penjadwalan ulang tiket resmi sesuai aturan keuangan dan mengabari atasan segera dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_101",
@@ -21615,36 +21615,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi perubahan mendadak format pelaporan dari kementerian dua hari sebelum batas pengumpulan. Sikap paling profesional untuk segera mempelajari pedoman baru, membagi tugas tim, dan menuntaskan tepat waktu adalah...",
+    "soal": "Seorang rekan senior meminta Anda menuliskan nama beliau sebagai penyusun utama pada kajian kebijakan yang sepenuhnya Anda kerjakan sendiri. Sikap profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada sesuai ketentuan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Mengusulkan pencantuman nama bersama sesuai porsi pembimbing substansi dan penyusun utama pada halaman sampul.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut secara terukur",
-        "poin": 1
+        "label": "B",
+        "teks": "Berkonsultasi halus kepada atasan langsung mengenai tata cara atribusi penyusunan dokumen resmi unit kerja bersama tim terkait secara terkoordinasi.",
+        "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "label": "C",
+        "teks": "Berbicara sopan menyampaikan kontribusi nyata masing-masing dan mencantumkan peran tim secara jujur akurat.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "label": "D",
+        "teks": "Menyetujui mencantumkan nama beliau di awal sembari menyimpan draf kerja asli sebagai arsip pembuktian diri.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menuruti permintaan tersebut tanpa bertanya karena menghormati masa kerja senior yang jauh lebih lama darinya.",
+        "poin": 1
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Berbicara sopan menyampaikan kontribusi nyata masing-masing dan mencantumkan peran tim secara jujur akurat.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_102",
@@ -21652,36 +21652,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi temuan duplikasi data penerima bantuan akibat dua staf menginput berkas yang sama. Sikap paling profesional untuk segera membersihkan data ganda, menandai riwayat audit, dan menambah cek nomor induk adalah...",
+    "soal": "Pelaporan bulanan mengharuskan pencantuman capaian kegiatan yang kenyataannya masih 80% selesai akibat kendala teknis pengadaan. Sikap berintegritas Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Mencatat angka 100% di laporan bulan ini karena yakin sisa pekerjaan bakal selesai pekan depan awal nanti.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Menyertakan bukti pekerjaan yang sudah tuntas 80% serta jadwal penyelesaian sisa 20% dalam lampiran resmi.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Menuliskan capaian sementara tanpa angka persentase tegas sambil menyebut proyek sedang tahap penyelesaian.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Melaporkan progres aktual 80% beserta akar kendala teknis dan rencana percepatan realistis bulan depan.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengonfirmasi ke pimpinan tentang penjelasan narasi penyebab keterlambatan sebelum laporan akhir diunggah.",
         "poin": 3
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Melaporkan progres aktual 80% beserta akar kendala teknis dan rencana percepatan realistis bulan depan.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_103",
@@ -21689,36 +21689,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi perbedaan standar penilaian kinerja antar-subbagian yang memicu kecemburuan pegawai. Sikap paling profesional untuk mengusulkan indikator penilaian objektif berbasis capaian terukur dalam rapat evaluasi adalah...",
+    "soal": "Dua kali berturut-turut, Anda memperoleh keluhan soal gaya komunikasi surel yang terkesan terlalu singkat dan dingin bagi mitra baru. Perbaikan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Membiasakan sapaan ramah, struktur jelas, ucapan terima kasih, dan tinjau ulang nada pesan sebelum kirim.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Menambahkan kalimat salam penutup standar di pengaturan tanda tangan otomatis surel kedinasan pribadi Anda.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
+        "teks": "Meminta contoh surel resmi rekan yang dikenal komunikatif sebagai acuan menyusun korespondensi hangat rapi.",
+        "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Menghubungi mitra terkait dengan nada bersahabat bila ada topik sensitif agar tidak memicu salah tangkap pesan.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Tetap menulis pesan singkat padat seperti biasa karena menganggap kejelasan inti lebih penting dari basa-basi.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Membiasakan sapaan ramah, struktur jelas, ucapan terima kasih, dan tinjau ulang nada pesan sebelum kirim.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_104",
@@ -21763,36 +21763,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa sikap apatis rekan kerja terhadap ujaran intoleransi dengan alasan hal tersebut lumrah di internet. Dalam upaya membangun kesadaran bahwa pembiaran ujaran kebencian menggerus persatuan bangsa, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Di papan pengumuman kelurahan, terdapat coretan bernada kebencian terhadap pendatang dari wilayah lain yang mulai meresahkan warga sekitar. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Mengajak perangkat kelurahan bersama tokoh pemuda membuat pengecatan ulang disertai pesan kerukunan warga pada kesempatan pertama yang tersedia.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Segera berkoordinasi membersihkan coretan, menenangkan warga, dan melaporkan guna mencegah provokasi lanjutan.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Membiarkan petugas kebersihan umum membersihkan coretan itu pada jadwal perawatan akhir pekan mendatang.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menyampaikan imbauan di pengeras suara masjid atau balai agar masyarakat tidak mudah terpancing isu luar.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
+        "teks": "Mendokumentasikan foto coretan tersebut sebagai laporan awal kepada aparat keamanan setempat sebelum dihapus.",
+        "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Segera berkoordinasi membersihkan coretan, menenangkan warga, dan melaporkan guna mencegah provokasi lanjutan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_106",
@@ -21800,36 +21800,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa penolakan pemasangan lambang Garuda Pancasila di ruang rapat komunitas mitra binaan dinas. Dalam upaya penjelasan makna simbol negara secara santun sebagai syarat kemitraan resmi, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Ketika terjadi konflik sosial di daerah lain, beredar ajakan unjuk rasa balasan di lingkungan kerja Anda yang belum memiliki dasar resmi. Sikap ASN Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Menghindari diskusi konflik daerah lain selama jam kantor supaya suasana kerja tetap aman dan produktif.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda pada unit terkait",
-        "poin": 1
+        "teks": "Menolak ajakan provokatif, menyebarkan pesan persatuan damai, dan mengingatkan netralitas pegawai negeri pada kesempatan pertama yang tersedia.",
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik secara terukur",
+        "teks": "Mengabarkan atasan mengenai beredarnya ajakan tersebut agar segera dikeluarkan imbauan ketenangan internal.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas secara profesional",
-        "poin": 2
+        "teks": "Mengajak rekan tetap fokus melayani masyarakat dengan baik serta mempercayakan penanganan pada aparat resmi.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
+        "teks": "Mengikuti informasi provokatif tersebut dari grup percakapan untuk sekadar memantau seberapa besar dukungan.",
+        "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menolak ajakan provokatif, menyebarkan pesan persatuan damai, dan mengingatkan netralitas pegawai negeri pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_107",
@@ -21837,36 +21837,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa munculnya situs web kloningan menyebarkan propaganda ekstremis dengan mencatut logo instansi. Dalam upaya pelaporan cepat ke unit siber/Komdigi dan peringatan publik resmi, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Anda menemukan anggota keluarga mulai sering membagikan video ceramah bermuatan intoleransi dan ajakan mengucilkan warga berbeda pandangan. Pendekatan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Mengingatkan keluarga agar selalu memeriksa kebenaran potongan video pendek sebelum meneruskan ke grup lain pada kesempatan pertama yang tersedia.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Menghindari pembahasan topik sensitif tersebut di rumah supaya tidak memicu perselisihan dengan anggota tua mengikuti ketentuan instansi yang berlaku.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Mengajak dialog tenang penuh kasih dengan menyajikan perspektif moderat serta memverifikasi sumber video itu.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Berbagi tautan kajian sejuk dari tokoh bangsa serta lembaga resmi agar pola konsumsi informasinya berimbang dengan pencatatan yang rapi dan jelas.",
+        "poin": 3
+      },
+      {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Menjelaskan dampak buruk konten provokatif bagi kerukunan tetangga dan keutuhan persaudaraan antarwarga bersama tim terkait secara terkoordinasi.",
+        "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Mengajak dialog tenang penuh kasih dengan menyajikan perspektif moderat serta memverifikasi sumber video itu.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_108",
@@ -21874,36 +21874,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa perpecahan tim proyek karena ada anggota yang menilai pandangan politiknya paling benar mutlak. Dalam upaya mengembalikan fokus tim pada profesionalisme pelayanan dan netralitas ASN, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Dalam seleksi penerima beasiswa daerah, seorang pewawancara menanyakan afiliasi organisasi keagamaan peserta untuk menilai loyalitas. Sikap Anda sebagai anggota panel adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Mengingatkan etika seleksi netral agar penilaian murni didasarkan pada prestasi, integritas, dan komitmen NKRI.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara terukur",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Membiarkan pertanyaan pewawancara itu berlangsung karena menghormati kewenangan ketua panel seleksi beasiswa.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Mengarahkan pertanyaan selanjutnya kepada rencana kontribusi peserta bagi pembangunan masyarakat daerah asal dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mencatat pertanyaan kurang relevan tersebut dalam lembar evaluasi panel agar menjadi perbaikan seleksi depan.",
         "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Meminta peserta hanya menjawab kesiapan menaati aturan negara tanpa harus merinci kegiatan ibadah pribadi.",
         "poin": 2
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Mengingatkan etika seleksi netral agar penilaian murni didasarkan pada prestasi, integritas, dan komitmen NKRI.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_109",
@@ -21911,36 +21911,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa hasutan untuk melakukan perusakan fasilitas umum saat unjuk rasa warga berlangsung. Dalam upaya mengimbau penyampaian aspirasi secara damai tanpa anarkisme sesuai hukum, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang pegawai berulang kali menolak bekerja satu tim dengan rekan perempuan berbeda keyakinan tanpa alasan profesional jelas. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara profesional",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
+        "teks": "Melakukan rotasi pasangan tim hanya sebagai solusi darurat sementara sebelum ada pembinaan resmi kepegawaian.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "label": "B",
+        "teks": "Mengajak berdialog memahami keberatannya secara tenang sambil menekankan target pelayanan publik bersama.",
         "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menuruti penolakan tersebut terus-menerus supaya suasana kerja harian ruangan tidak dipenuhi perdebatan baru.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menegaskan aturan kerja inklusif non-diskriminatif dan melaporkan kepada atasan guna pembinaan etika ASN.",
+        "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Mengingatkan rekan bahwa profesionalisme pemerintahan menuntut kolaborasi setara tanpa memandang latar diri.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menegaskan aturan kerja inklusif non-diskriminatif dan melaporkan kepada atasan guna pembinaan etika ASN.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to4_110",
@@ -21948,36 +21948,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa rekaman ceramah provokatif diputar keras di fasilitas umum milik pemda tanpa izin pengelola. Dalam upaya penertiban sesuai aturan pemanfaatan fasilitas publik yang sejuk dan netral, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Sebuah organisasi kemasyarakatan mengajak instansi bekerja sama menggelar seminar nasional, namun salah satu pembicara dikenal kerap menghina simbol negara. Keputusan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Menyarankan panitia mengganti narasumber dengan akademisi moderat yang memiliki reputasi kebangsaan kuat.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
+        "teks": "Mengajukan verifikasi rekam jejak seluruh narasumber kepada pimpinan sebelum menyetujui undangan seminar.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Membatalkan penglibatan pembicara itu atau menolak kerja sama bila panitia tidak menjaga nilai kebangsaan.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Tetap melanjutkan dukungan instansi penuh karena kebebasan berpendapat narasumber dinilai bukan urusan dinas.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Tetap hadir hanya bila surat pernyataan kesediaan menjaga etika dan persatuan ditandatangani semua pihak.",
+        "poin": 2
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Membatalkan penglibatan pembicara itu atau menolak kerja sama bila panitia tidak menjaga nilai kebangsaan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_001",
@@ -24752,36 +24752,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas tata ruang, seorang warga datang dengan keluhan bahwa warga menanyakan kesesuaian zona lahan sebelum membangun rumah tinggal. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seseorang yang mengaku kerabat pejabat meminta pelayanan prioritas tanpa nomor antrean meski tidak membawa surat tugas resmi. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "teks": "Mengonfirmasi aturan tersebut kepada atasan jaga jika pengunjung bersikeras menuntut percepatan loket.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
+        "teks": "Mengarahkan pengunjung mengisi formulir kedatangan tamu resmi di meja keamanan sebelum menemui pejabat.",
+        "poin": 2
       },
       {
         "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara profesional",
+        "teks": "Menjelaskan bahwa jalur prioritas khusus diperuntukkan bagi lansia, disabilitas, ibu hamil, atau darurat.",
         "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Tetap melayani secara sopan sesuai urutan nomor antrean dan aturan layanan tanpa perlakuan istimewa mengikuti ketentuan instansi yang berlaku.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "teks": "Memberikan pengecualian cepat di ruang belakang supaya tidak memicu keributan dengan pengunjung ruang tunggu.",
+        "poin": 1
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Tetap melayani secara sopan sesuai urutan nomor antrean dan aturan layanan tanpa perlakuan istimewa mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_068",
@@ -24789,36 +24789,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas perdagangan, seorang warga datang dengan keluhan bahwa pedagang pasar tradisional mengeluhkan penataan ulang kios yang membingungkan. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Hasil kotak saran menunjukkan banyak warga mengusulkan penyediaan ruang menyusui yang layak di gedung pelayanan terpadu. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Menginformasikan keberadaan fasilitas ruang ibu di gedung pusat sebelah yang jaraknya cukup dekat dari sini mengikuti ketentuan instansi yang berlaku.",
         "poin": 2
       },
       {
-        "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP sesuai ketentuan",
-        "poin": 4
+        "label": "B",
+        "teks": "Menyatakan keterbatasan luas gedung saat ini sehingga penyediaan ruang khusus belum bisa direalisasikan bersama tim terkait secara terkoordinasi.",
+        "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "label": "C",
+        "teks": "Menyusun kajian usulan kebutuhan ruang laktasi ramah ibu ke pimpinan lengkap dengan opsi ruang kosong tersedia.",
         "poin": 5
       },
       {
+        "label": "D",
+        "teks": "Mengalokasikan sementara bilik privat bersih berpendingin udara sebagai fasilitas menyusui darurat nyaman dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Mencatat usulan itu dalam laporan evaluasi indeks kepuasan masyarakat untuk dibahas rapat anggaran berikut pada kesempatan pertama yang tersedia.",
         "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyusun kajian usulan kebutuhan ruang laktasi ramah ibu ke pimpinan lengkap dengan opsi ruang kosong tersedia.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_069",
@@ -24826,36 +24826,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan balai latihan kerja, seorang warga datang dengan keluhan bahwa lulusan SMK menanyakan jadwal pembukaan pelatihan keterampilan bersertifikat. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang warga kurang mampu tampak kesulitan memahami prosedur pembebasan biaya layanan dan ragu mengajukan surat keterangan. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
-        "poin": 5
+        "teks": "Mengarahkan warga menuju loket informasi terpadu yang biasa menangani layanan bagi masyarakat berhak.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
+        "teks": "Memberikan daftar tertulis langkah mengurus keterangan bebas biaya agar dapat dilengkapi tanpa kebingungan.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "teks": "Menjelaskan ramah hak layanan gratisnya, merinci syarat sederhana, serta mendampingi pengisian formulirnya.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "teks": "Menjelaskan singkat adanya program keringanan tarif lalu menyarankan bertanya ke kantor kelurahan domisili.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
+        "teks": "Menunggu warga bertanya lebih lanjut terlebih dahulu sebelum memaparkan skema pembebasan biaya layanan.",
         "poin": 1
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menjelaskan ramah hak layanan gratisnya, merinci syarat sederhana, serta mendampingi pengisian formulirnya.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_070",
@@ -24863,36 +24863,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas pemberdayaan perempuan, seorang warga datang dengan keluhan bahwa korban kekerasan domestik membutuhkan layanan konsultasi rahasia yang aman. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Peralatan pengeras suara pemanggil nomor antrean rusak sehingga beberapa warga di luar ruangan melewatkan gilirannya. Tindakan cepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
-        "poin": 3
+        "teks": "Melanjutkan panggilan biasa di meja loket sambil meminta warga terus menatap layar kecil secara mandiri.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "teks": "Memberikan kesempatan ulang bagi pemohon yang terlewat di sela jeda lima panggilan nomor antrean berikutnya.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
+        "teks": "Menugaskan satu petugas mengabarkan nomor urut berjalan kepada warga yang menunggu di area beranda luar.",
+        "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP",
+        "teks": "Menata antrean duduk merapat ke dekat loket agar panggilan suara petugas tetap terdengar jelas pengunjung.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas secara terukur",
+        "teks": "Menggunakan layar monitor cadangan dan memanggil nomor secara manual bergiliran sambil memperbaiki speaker.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menggunakan layar monitor cadangan dan memanggil nomor secara manual bergiliran sambil memperbaiki speaker.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_071",
@@ -24900,36 +24900,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas perumahan rakyat, seorang warga datang dengan keluhan bahwa penghuni rusunawa menanyakan kejelasan perbaikan saluran air yang bocor. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Seorang pemohon menyarankan agar alur tanda tangan dokumen yang sebelumnya lima meja dipangkas karena terasa lambat. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan sesuai ketentuan",
-        "poin": 2
+        "teks": "Menjelaskan fungsi verifikasi tiap meja secara ramah sambil mencatat waktu tunggu aktual keluhan pemohon.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti pada unit terkait",
+        "teks": "Mengajak pemohon mengisi formulir survei kepuasan daring supaya usulan terdokumentasi resmi bagi pimpinan.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP secara terukur",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya secara profesional",
+        "teks": "Meminta pemohon bersabar menjalani alur berjalan karena semua pengunjung lain mengikuti aturan sama.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "label": "D",
+        "teks": "Menerima masukan konstruktif lalu memetakan titik meja berulang untuk diajukan penyederhanaan SOP layanan.",
         "poin": 5
+      },
+      {
+        "label": "E",
+        "teks": "Menyampaikan bahwa alur lima meja merupakan ketentuan lama yang belum bisa diubah tanpa keputusan kepala.",
+        "poin": 2
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menerima masukan konstruktif lalu memetakan titik meja berulang untuk diajukan penyederhanaan SOP layanan.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_072",
@@ -24937,36 +24937,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan kantor inspektorat, seorang warga datang dengan keluhan bahwa pelapor pengaduan masyarakat menanyakan perkembangan tindak lanjut laporannya. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Ketika jadwal listrik padam bergilir diumumkan esok hari, unit pelayanan tetap wajib melayani ratusan warga pemohon dokumen. Persiapan terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP sesuai ketentuan",
+        "teks": "Membuat daftar layanan offline manual sementara supaya penerimaan berkas tetap buka selama listrik padam.",
         "poin": 4
       },
       {
-        "label": "C",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
-        "poin": 2
+        "label": "B",
+        "teks": "Menutup sementara loket layanan pada jam padam listrik karena komputer pencetakan tidak dapat menyala.",
+        "poin": 1
       },
       {
-        "label": "D",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "label": "C",
+        "teks": "Mengatur jadwal ulang pemohon yang sudah mendaftar daring agar tidak menumpuk saat daya belum stabil.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Melaporkan rencana pemadaman kepada atasan untuk menunggu arahan buka penuh atau setengah hari kerja.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Menyiapkan genset cadangan, pengisian daya perangkat mobile, serta pemberitahuan antisipasi di kanal resmi.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Menyiapkan genset cadangan, pengisian daya perangkat mobile, serta pemberitahuan antisipasi di kanal resmi.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_073",
@@ -24974,36 +24974,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Pelayanan Publik",
     "mode": "baru",
-    "soal": "Saat Anda bertugas di meja layanan dinas komunikasi dan informatika, seorang warga datang dengan keluhan bahwa warga melaporkan adanya tautan penipuan yang mencatut portal layanan daerah. Sikap pelayanan terbaik yang Anda lakukan adalah...",
+    "soal": "Warga datang meminta hasil survei kepuasan masyarakat terbaru untuk keperluan tugas penelitian mahasiswa secara transparan. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat identitas serta inti keluhan warga secara lengkap lalu menjelaskan perkiraan waktu penyelesaian sesuai standar SOP pada unit terkait",
+        "teks": "Mengarahkan mahasiswa mengakses portal data terbuka daerah yang telah memuat rekap survei per triwulan pada kesempatan pertama yang tersedia.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menjelaskan bahwa kendala tersebut terjadi akibat aturan sistem baru sehingga warga diminta menunggu pembaruan berikutnya",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Memberikan lembar panduan prosedur resmi sambil menunjukkan loket atau petugas teknis yang berwenang menindaklanjuti",
+        "teks": "Membantu proses permohonan tertulis ke pejabat pengelola informasi agar data rinci keluar sesuai prosedur mengikuti ketentuan instansi yang berlaku.",
         "poin": 3
       },
       {
-        "label": "D",
-        "teks": "Menenangkan warga dengan sopan dan memintanya mengisi formulir pengaduan tertulis agar masuk antrean evaluasi mingguan",
+        "label": "C",
+        "teks": "Menjelaskan batas waktu layanan permohonan informasi publik sesuai aturan tanpa memberi ringkasan awal bersama tim terkait secara terkoordinasi.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Menolak permintaan mahasiswa itu karena menganggap hasil survei internal hanya untuk kalangan dinas saja dengan pencatatan yang rapi dan jelas.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Mendengarkan keluhan dengan empati, memeriksa duduk perkaranya segera, dan memandu langkah penyelesaian hingga jelas tuntas",
+        "teks": "Memberikan laporan publik ringkas resmi sesuai ketentuan keterbukaan informasi tanpa membuka data pribadi.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Pelayanan Publik — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Pelayanan empatik, informatif, dan berorientasi solusi tuntas.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung menelusuri dan memandu solusi tuntas, bukan sekadar melempar ke formulir pengaduan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Memberikan laporan publik ringkas resmi sesuai ketentuan keterbukaan informasi tanpa membuka data pribadi.\nAlasan:: Aspek Pelayanan Publik terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_074",
@@ -25048,36 +25048,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pemanfaatan balai latihan kerja bersama disnaker, perusahaan lokal, dan komunitas disabilitas. Di tengah pelaksanaan, muncul kendala berupa kurangnya fasilitas aksesibel bagi peserta difabel. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Tiga tim riset kampus mengajukan akses ke data statistik nonrahasia pemerintah daerah dengan topik yang saling beririsan. Langkah koordinatif terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "teks": "Membatasi pemberian data hanya kepada satu kampus mitra lama agar koordinasi riset tidak terlalu banyak.",
         "poin": 1
       },
       {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "label": "B",
+        "teks": "Memproses surat izin data masing-masing tim sesuai urutan masuk agar seluruh peneliti mendapat kepastian mengikuti ketentuan instansi yang berlaku.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera secara profesional",
+        "label": "C",
+        "teks": "Menyediakan akses data terbuka yang setara dan menawarkan forum berbagi temuan bersama demi manfaat kebijakan.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "D",
+        "teks": "Meminta setiap tim menandatangani surat penggunaan data terpisah sebelum berkas statistik resmi dikirimkan.",
         "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menginformasikan keberadaan portal data satu pintu sehingga ketiga tim bisa mengunduh tabel sama secara sah.",
+        "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyediakan akses data terbuka yang setara dan menawarkan forum berbagi temuan bersama demi manfaat kebijakan.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_076",
@@ -25085,36 +25085,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penguatan sistem rujukan gawat darurat bersama RSUD, puskesmas, dan ambulans relawan. Di tengah pelaksanaan, muncul kendala berupa keterlambatan konfirmasi ketersediaan ruang perawatan. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Saat merancang posko mudik terpadu, aparat keamanan dan dinas kesehatan berbeda pendapat mengenai posisi tenda istirahat. Solusi kolaboratif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan sesuai ketentuan",
-        "poin": 3
+        "teks": "Membandingkan usulan lokasi berdasarkan faktor penerangan, akses ambulans, dan keamanan lalu lintas pemudik.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Mencatat pertimbangan masing-masing instansi dalam notula untuk diputuskan langsung oleh koordinator utama.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Mengajak kedua pihak meninjau arus kendaraan bersama lalu menentukan posisi aman yang mudah dijangkau medis.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
+        "teks": "Menyerahkan penentuan titik tenda sepenuhnya kepada aparat keamanan karena mereka paling paham lapangan.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan sesuai ketentuan",
-        "poin": 1
+        "teks": "Mengusulkan pemasangan penunjuk arah jelas apa pun titik lokasi tenda yang disepakati bersama pimpinan.",
+        "poin": 3
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Mengajak kedua pihak meninjau arus kendaraan bersama lalu menentukan posisi aman yang mudah dijangkau medis.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_077",
@@ -25122,36 +25122,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim penyusunan rencana tata ruang wilayah bersama Bappeda, akademisi, dan forum warga kota. Di tengah pelaksanaan, muncul kendala berupa aspirasi warga yang belum terakomodasi dalam peta draf. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Rekan dari subbagian hukum mengajak berdiskusi merapikan kalimat kontrak agar tidak menimbulkan salah tafsir bagi vendor kecil. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
+        "teks": "Menyambut kolaborasi dengan antusias lalu bersama menyederhanakan klausul penting tanpa mengurangi aspek hukum.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
-        "poin": 3
+        "teks": "Menyatakan urusan redaksi kalimat perjanjian sepenuhnya wewenang subbagian hukum tanpa perlu masukan teknis.",
+        "poin": 1
       },
       {
         "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Mengusulkan penggunaan format kontrak standar nasional saja agar penyusunan dokumen cepat tanpa banyak ubahan.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Memberikan contoh poin kontrak yang selama ini sering dipertanyakan rekanan saat proses penandatanganan dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
+      },
+      {
         "label": "E",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
-        "poin": 5
+        "teks": "Menghadiri sesi review kontrak sebagai narasumber kebutuhan lapangan sesuai porsi teknis unit Anda sendiri.",
+        "poin": 3
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyambut kolaborasi dengan antusias lalu bersama menyederhanakan klausul penting tanpa mengurangi aspek hukum.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_078",
@@ -25159,36 +25159,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pengembangan ekonomi kreatif pemuda bersama dinas parekraf, inkubator bisnis, dan perbankan. Di tengah pelaksanaan, muncul kendala berupa kesulitan peserta menyusun rencana bisnis yang layak. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Lembaga swadaya masyarakat lokal mengajukan kritik data kemiskinan daerah dalam forum dengar pendapat publik. Respons kolaboratif terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "C",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Mengapresiasi data pembanding mereka dan mengajak verifikasi lapangan bersama guna memperbaiki akurasi data.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "label": "B",
+        "teks": "Menyampaikan bahwa angka resmi daerah selalu mengacu pada rilis lembaga statistik nasional tanpa revisi.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "label": "C",
+        "teks": "Menjelaskan sumber metodologi survei resmi sembari mencatat wilayah yang diusulkan untuk dicek ulang.",
+        "poin": 4
+      },
+      {
+        "label": "D",
+        "teks": "Menerima dokumen kajian tertulis mereka agar dapat dipelajari lebih saksama oleh tim teknis perencana.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mempertahankan angka lama secara defensif karena menganggap data luar belum teruji standar pemerintahan.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengapresiasi data pembanding mereka dan mengajak verifikasi lapangan bersama guna memperbaiki akurasi data.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_079",
@@ -25196,36 +25196,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim pemantauan kualitas udara perkotaan bersama dinas LH, dinas perhubungan, dan komunitas sepeda. Di tengah pelaksanaan, muncul kendala berupa perbedaan lokasi pemasangan alat sensor udara. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Pengelola terminal bus daerah mengajak puskesmas menyiapkan layanan cek tekanan darah gratis bagi sopir jarak jauh. Tindakan kolaboratif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Mengoordinasikan tenaga medis piket, ruang periksa teduh, serta pencatatan rujukan cepat bila ditemukan risiko.",
         "poin": 5
       },
       {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
+        "label": "B",
+        "teks": "Menyarankan pengelola terminal mengarahkan sopir memeriksakan diri sendiri di klinik dekat rute perjalanan pada kesempatan pertama yang tersedia.",
         "poin": 1
       },
       {
-        "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "label": "C",
+        "teks": "Membantu penyebaran poster jadwal layanan kesehatan sopir di loket tiket dan ruang istirahat awak armada bersama tim terkait secara terkoordinasi.",
         "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menghubungkan usulan tersebut kepada kepala puskesmas terdekat untuk dipertimbangkan jadwal pelaksanaannya dengan pencatatan yang rapi dan jelas.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Mendukung kegiatan di jam padat keberangkatan agar makin banyak pengemudi bus sempat memeriksakan kondisi mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Mengoordinasikan tenaga medis piket, ruang periksa teduh, serta pencatatan rujukan cepat bila ditemukan risiko.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_080",
@@ -25233,36 +25233,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim perlindungan pekerja migran asal daerah bersama BP2MI daerah, disnaker, dan pemerintah desa. Di tengah pelaksanaan, muncul kendala berupa minimnya informasi prosedur aman bagi calon pekerja. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Dalam proyek revitalisasi taman kota, warga sekitar mengusulkan sudut bermain ramah anak dan jalur refleksi lansia. Sikap terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Menyampaikan bahwa usulan baru tersebut bisa dipertimbangkan kembali pada tahap pemeliharaan tahun depan.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera sesuai ketentuan",
+        "teks": "Menampung aspirasi warga lalu berdiskusi dengan arsitek lanskap menyesuaikan desain aman dalam batas pagu.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan",
+        "label": "C",
+        "teks": "Menolak perubahan rancangan karena konsep awal taman kota sudah ditandatangani konsultan perencana resmi.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menyusun rekap usulan fasilitas tambahan sebagai bahan evaluasi bersama pejabat pembuat komitmen proyek.",
         "poin": 3
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak perwakilan komunitas anak dan lansia meninjau gambar rencana awal guna mendapat masukan konkret bersama tim terkait secara terkoordinasi.",
+        "poin": 4
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Menampung aspirasi warga lalu berdiskusi dengan arsitek lanskap menyesuaikan desain aman dalam batas pagu.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_081",
@@ -25270,36 +25270,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Jejaring Kerja",
     "mode": "baru",
-    "soal": "Anda terlibat dalam tim optimalisasi pasar lelang komoditas petani bersama dinas pertanian, koperasi, dan pembeli regional. Di tengah pelaksanaan, muncul kendala berupa ketidakpercayaan petani terhadap sistem timbangan digital. Langkah kolaboratif yang paling tepat adalah...",
+    "soal": "Seorang staf baru lintas bidang tampak ragu mengemukakan idenya dalam rapat evaluasi tim gabungan. Tindakan inklusif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menginisiasi forum koordinasi teknis lintas pihak untuk menyamakan standar kerja dan menyepakati solusi bersama segera",
+        "teks": "Memberi ruang bicara sopan, mendengarkan gagasan dengan positif, dan mengajak tim menimbang manfaatnya.",
         "poin": 5
       },
       {
         "label": "B",
-        "teks": "Menghubungi koordinator masing-masing mitra guna mencari jalan tengah sementara agar kegiatan utama tetap berjalan lancar",
+        "teks": "Menyampaikan apresiasi atas kesediaan staf baru hadir sembari memintanya mengirim masukan tertulis pascarapat.",
         "poin": 4
       },
       {
         "label": "C",
-        "teks": "Menyerahkan penyelesaian kendala teknis tersebut kepada instansi yang paling banyak memiliki kewenangan sesuai aturan secara terukur",
-        "poin": 1
-      },
-      {
-        "label": "D",
-        "teks": "Menyusun catatan perbedaan teknis tersebut lalu mengirimkannya kepada pimpinan lintas instansi untuk diambil keputusan secara profesional",
+        "teks": "Berbincang santai usai rapat guna menanyakan pandangannya tentang topik bahasan agar makin percaya diri.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Membiarkan peserta lain mendominasi diskusi karena staf baru dinilai masih perlu banyak mengamati dulu.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Memfokuskan tim internal Anda menyelesaikan bagian tugas sendiri terlebih dahulu sambil menunggu pihak mitra siap kembali",
+        "teks": "Melanjutkan alur rapat sesuai urutan senioritas peserta agar seluruh agenda inti selesai tepat pada waktunya.",
         "poin": 2
       }
     ],
     "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Jejaring Kerja — identifikasi kebutuhan utama layanan dan pihak terdampak.\nPrinsip Skor Tertinggi:: Sinergi lintas instansi, komunikasi terbuka, dan penyelesaian masalah bersama.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif menyatukan para pihak mencari solusi bersama, bukan melempar tanggung jawab.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "pembahasan": "Poin 5 (A): Memberi ruang bicara sopan, mendengarkan gagasan dengan positif, dan mengajak tim menimbang manfaatnya.\nAlasan:: Aspek Jejaring Kerja terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_082",
@@ -25344,36 +25344,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa perbedaan persepsi mengenai batas waktu pengumpulan tugas antar-anggota tim lintas daerah. Agar dapat menyepakati standar zona waktu dan tenggat jelas sejak awal agar tidak salah paham, sikap yang paling tepat adalah...",
+    "soal": "Anda diminta mengatur susunan tempat duduk pada jamuan adat lintas etnis di mana tiap suku memiliki urutan penghormatan tetua. Langkah bijak Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Mempersilakan tamu memilih tempat duduk masing-masing secara bebas agar suasana acara terasa lebih santai.",
         "poin": 2
       },
       {
+        "label": "B",
+        "teks": "Berkonsultasi dengan tokoh masing-masing etnis agar tata duduk mencerminkan penghormatan setara bagi semua.",
+        "poin": 5
+      },
+      {
         "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
-        "poin": 1
+        "teks": "Menyiapkan papan nama resmi di setiap kursi sesuai daftar protokol yang sudah disepakati bersama panitia.",
+        "poin": 3
       },
       {
         "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
+        "teks": "Menempatkan kursi tamu kehormatan secara melingkar setara guna mengurangi kesan pembedaan urutan status pada kesempatan pertama yang tersedia.",
         "poin": 4
       },
       {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Mengatur tata duduk menurut urutan abjad nama tamu saja supaya panitia tidak repot membahas aturan adat.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Berkonsultasi dengan tokoh masing-masing etnis agar tata duduk mencerminkan penghormatan setara bagi semua.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_084",
@@ -25381,36 +25381,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa penolakan halus warga terhadap program KB karena pemahaman budaya lokal yang keliru. Agar dapat menggandeng tokoh agama dan kader setempat untuk dialog edukatif yang santun, sikap yang paling tepat adalah...",
+    "soal": "Pada acara perpisahan pegawai senior, muncul perbedaan usulan antara doa bersama lintas agama dan hiburan musik santai. Keputusan paling mempersatukan adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Menjalankan usulan kelompok panitia terbanyak saja meskipun beberapa rekan merasa kurang nyaman hadir.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "C",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Memadukan doa bersama khidmat di awal sebagai ungkapan syukur lalu diikuti sesi santai ramah bagi seluruh tim.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Mengadakan pemungutan suara ringan dalam rapat panitia guna memperoleh susunan acara yang paling diminati.",
+        "poin": 3
+      },
+      {
         "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Mengambil format seremonial ringkas berupa sambutan dan penyerahan cinderamata tanpa perlu sesi tambahan.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Menampung pendapat pegawai senior yang dilepas agar rangkaian acara paling bermakna sesuai harapannya.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Memadukan doa bersama khidmat di awal sebagai ungkapan syukur lalu diikuti sesi santai ramah bagi seluruh tim.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_085",
@@ -25418,36 +25418,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja mengalami kendala bahasa saat menulis laporan resmi dalam bahasa Indonesia baku. Agar dapat membantu menyunting naskah bersama dengan sikap suportif tanpa merendahkan, sikap yang paling tepat adalah...",
+    "soal": "Warga desa pesisir menunda jadwal penimbangan balita setiap Jumat siang karena banyak keluarga melaut saat air pasang. Solusi adaptif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
-        "poin": 1
+        "teks": "Membuka layanan timbang tambahan satu hari dalam pekan bagi keluarga nelayan yang belum sempat hadir bersama tim terkait secara terkoordinasi.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Menjelaskan pentingnya menjaga rutinitas penimbangan bulanan sesuai jadwal standar yang sudah ditetapkan.",
         "poin": 2
       },
       {
+        "label": "C",
+        "teks": "Menyesuaikan jadwal posyandu ke sore hari atau pagi awal agar cakupan kehadiran ibu dan balita maksimal.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Tetap membuka layanan posyandu pada jam siang semula karena petugas medis sudah memiliki jadwal baku mengikuti ketentuan instansi yang berlaku.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Menitipkan informasi pengingat jadwal melalui kader dusun setempat agar orang tua bersiap lebih awal dengan pencatatan yang rapi dan jelas.",
+        "poin": 3
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyesuaikan jadwal posyandu ke sore hari atau pagi awal agar cakupan kehadiran ibu dan balita maksimal.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_086",
@@ -25455,36 +25455,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa acara perpisahan pegawai mutasi yang ingin dibuat berkesan bagi semua golongan pegawai. Agar dapat merancang acara sederhana yang inklusif, hangat, dan dapat diikuti seluruh staf, sikap yang paling tepat adalah...",
+    "soal": "Seorang rekan berpenampilan sederhana memakai kain tradisional rapi saat rapat dengan investor swasta yang terbiasa berjas modern. Sikap profesional Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial secara terukur",
+        "teks": "Menyarankan rekan menyiapkan jas cadangan apabila pertemuan selanjutnya diadakan di hotel bertaraf bisnis.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
+        "label": "B",
+        "teks": "Meminta rekan tidak ikut berdiri di depan selama paparan karena khawatir tampilan kurang seragam tamu.",
         "poin": 1
       },
       {
+        "label": "C",
+        "teks": "Memperkenalkan latar belakang serta peran keahlian rekan kepada tamu agar perhatian tertuju pada kompetensi.",
+        "poin": 3
+      },
+      {
+        "label": "D",
+        "teks": "Menghargai identitas budaya rekan dengan bangga sembari fokus mendukung kekuatan substansi presentasi bersama.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar sesuai ketentuan",
+        "teks": "Memastikan rekan tampil rapi sesuai ketentuan pakaian resmi acara tanpa memaksakan gaya busana asing dengan pencatatan yang rapi dan jelas.",
         "poin": 4
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menghargai identitas budaya rekan dengan bangga sembari fokus mendukung kekuatan substansi presentasi bersama.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_087",
@@ -25492,36 +25492,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa ketimpangan perhatian layanan antara warga pusat kota dan warga dusun terpencil. Agar dapat mendorong layanan jemput bola secara berkala agar hak warga dusun terpenuhi setara, sikap yang paling tepat adalah...",
+    "soal": "Komunitas perantau asal daerah lain ingin ikut berpartisipasi menjaga kebersihan sungai desa saat hari bakti bersama. Sikap sosial budaya terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
-      },
-      {
-        "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
-      },
-      {
-        "label": "D",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
+        "teks": "Menyambut hangat keterlibatan mereka sebagai bagian keluarga warga serta membangun kerja sama berkelanjutan.",
         "poin": 5
       },
       {
-        "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja secara profesional",
+        "label": "B",
+        "teks": "Mengucapkan terima kasih atas kepedulian mereka sembari tetap mengatur pembagian alat kebersihan merata.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Mempersilakan mereka bergabung membantu di bagian pinggir desa agar tidak mengganggu kelompok warga inti.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Menjelaskan bahwa kegiatan kebersihan sungai desa ini secara tradisi hanya melibatkan warga ber-KTP lokal.",
         "poin": 1
+      },
+      {
+        "label": "E",
+        "teks": "Mengajak perwakilan komunitas berkoordinasi langsung dengan ketua dusun menentukan titik kerja bakti pada kesempatan pertama yang tersedia.",
+        "poin": 4
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menyambut hangat keterlibatan mereka sebagai bagian keluarga warga serta membangun kerja sama berkelanjutan.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_088",
@@ -25529,36 +25529,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa rekan kerja membawa oleh-oleh khas daerahnya lalu ragu membagikannya karena perbedaan selera. Agar dapat menerima dengan antusias sebagai wujud apresiasi kekayaan kuliner Nusantara, sikap yang paling tepat adalah...",
+    "soal": "Saat kunjungan dinas ke sekolah berasrama, Anda mendapati siswa berasal dari belasan provinsi berbeda dengan tradisi makan bersama teratur. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
-        "poin": 2
+        "teks": "Menjaga sikap sopan selama kunjungan tanpa meminta perlakuan khusus dari pengurus harian sekolah berasrama.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja",
+        "teks": "Meminta jadwal makan tamu dipisahkan di ruang khusus agar tidak menyita waktu persiapan makan para siswa.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Menghormati tata tertib asrama, memuji kerukunan siswa, dan ikut menyesuaikan diri dalam suasana jamuan.",
+        "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan sesuai ketentuan",
-        "poin": 3
+        "teks": "Mengamati tradisi asrama dari jarak sopan sembari mencatat hal positif untuk bahan laporan kunjungan kerja.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Berbincang hangat dengan para siswa menanyakan pengalaman hidup bersama lintas budaya di lingkungan asrama.",
+        "poin": 4
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menghormati tata tertib asrama, memuji kerukunan siswa, dan ikut menyesuaikan diri dalam suasana jamuan.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_089",
@@ -25566,36 +25566,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Sosial Budaya",
     "mode": "baru",
-    "soal": "Anda menghadapi situasi berupa perbedaan pandangan warga mengenai lokasi pembangunan posyandu di antara dua dusun bertetangga. Agar dapat memfasilitasi survei aksesibilitas bersama untuk memilih titik tengah paling adil, sikap yang paling tepat adalah...",
+    "soal": "Dalam grup pesan warga tempat tinggal Anda, mulai bermunculan sindiran halus terkait perbedaan tradisi perayaan tahun baru. Langkah penyejuk Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Membuka komunikasi dialogis yang menghormati nilai lokal dan mencari titik temu solusi yang adil bagi seluruh pihak",
-        "poin": 5
+        "teks": "Menyampaikan imbauan netral kepada pengurus grup supaya mengingatkan etika berkomunikasi santun antarwarga.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengikuti kebiasaan mayoritas yang berlaku di lokasi tersebut terlebih dahulu supaya tidak memicu gesekan sosial",
+        "teks": "Tidak ikut membalas sindiran itu sambil menunggu diskusi mereda dengan sendirinya di dalam grup pesan.",
         "poin": 2
       },
       {
         "label": "C",
-        "teks": "Menjalankan tugas secara sopan sesuai prosedur standar sambil perlahan menyesuaikan diri dengan kondisi lingkungan",
-        "poin": 3
+        "teks": "Keluar sementara dari grup pesan warga agar tidak ikut terseret perdebatan tradisi antarpenghuni kompleks.",
+        "poin": 1
       },
       {
         "label": "D",
-        "teks": "Berkonsultasi dengan tokoh atau rekan yang memahami konteks setempat agar langkah penyesuaian berjalan lancar",
-        "poin": 4
+        "teks": "Mengajak anggota grup saling menghormati keragaman dan mengembalikan percakapan ke agenda kebaikan bersama mengikuti ketentuan instansi yang berlaku.",
+        "poin": 5
       },
       {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam perbedaan sosial tersebut dan fokus menyelesaikan tugas administratif saja pada unit terkait",
-        "poin": 1
+        "teks": "Mengirim ucapan hangat penuh toleransi yang menekankan kerukunan bertetangga sebagai nilai utama kompleks.",
+        "poin": 4
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: Sosial Budaya — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Kepekaan sosial-budaya, komunikasi inklusif, dan keadilan tanpa diskriminasi.\nPembeda Opsi 5 vs 4:: Opsi 5 proaktif membangun dialog setara dan solusi adil, bukan sekadar pasif mengikuti arus.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Mengajak anggota grup saling menghormati keragaman dan mengembalikan percakapan ke agenda kebaikan bersama mengikuti ketentuan instansi yang berlaku.\nAlasan:: Aspek Sosial Budaya terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_090",
@@ -25640,36 +25640,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, publikasi infografis kebijakan sering terlalu padat teks sehingga sulit dipahami warga di medsos. Untuk mewujudkan menyederhanakan visual pesan menjadi poin ringkas yang ramah dibaca di ponsel secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Dalam audit internal teknologi informasi, ditemukan banyak akun staf yang sudah pindah tugas namun masih aktif di aplikasi layanan. Rekomendasi Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan sesuai ketentuan",
+        "teks": "Membiarkan akun lama tetap terdaftar dulu selama belum ditemukan bukti penyalahgunaan akses di catatan log bersama tim terkait secara terkoordinasi.",
         "poin": 1
       },
       {
         "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini pada unit terkait",
-        "poin": 2
+        "teks": "Menonaktifkan segera seluruh akun pegawai nonaktif sesuai daftar kepegawaian terbaru dengan berita acara resmi.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis secara terukur",
+        "teks": "Berkoordinasi dengan bagian SDM supaya setiap pengumuman mutasi selalu ditembuskan ke admin pengelola aplikasi.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Mengirimkan peringatan penggantian kata sandi serentak bagi seluruh akun aktif sebagai pengamanan awal cepat.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Menyusun prosedur pencabutan akses otomatis terintegrasi surat mutasi serta melakukan tinjauan akun berkala.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyusun prosedur pencabutan akses otomatis terintegrasi surat mutasi serta melakukan tinjauan akun berkala.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_092",
@@ -25677,36 +25677,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, proses verifikasi tanda terima bantuan masih rawan ganda karena belum memakai pemindai kode unik. Untuk mewujudkan mengusulkan verifikasi berbasis kode QR untuk mencegah penyaluran ganda secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Anda diminta merancang formulir pengaduan daring baru untuk masyarakat umum, namun khawatir formulir terlalu panjang sehingga warga enggan melapor. Desain terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Tetap memuat seluruh kolom detail sejak awal supaya petugas tidak perlu menghubungi ulang pelapor untuk data.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Menambahkan petunjuk singkat di tiap kolom isian agar masyarakat mudah memahami dokumen apa yang diperlukan.",
         "poin": 3
       },
       {
         "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "teks": "Menyediakan pilihan kanal laporan singkat via nomor pesan resmi bagi warga yang kesulitan mengisi formulir web.",
         "poin": 2
       },
       {
+        "label": "D",
+        "teks": "Menyusun kolom wajib ringkas tepat sasaran, unggah bukti opsional, serta konfirmasi tiket otomatis instan.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Menguji coba alur pengisian bersama lima warga awam terlebih dulu guna memangkas pertanyaan yang membingungkan.",
+        "poin": 4
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Menyusun kolom wajib ringkas tepat sasaran, unggah bukti opsional, serta konfirmasi tiket otomatis instan.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_093",
@@ -25714,36 +25714,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pegawai sering lupa mencabut akun portal kerja saat memakai komputer bersama di ruang layanan. Untuk mewujudkan membiasakan keluar akun otomatis dan mengunci layar setiap meninggalkan meja secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Seorang warga mengunggah tangkapan layar aplikasi layanan daerah yang menampilkan kode kesalahan teknis di kolom komentar publik. Respons digital Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
+        "teks": "Meminta warga mengirim nomor kontak aman lewat pesan pribadi guna membantu pengecekan kendala secara rinci.",
+        "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
+        "teks": "Menghapus komentar warga berisi gambar galat tersebut agar citra aplikasi layanan daerah tetap terlihat baik.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
+        "teks": "Memeriksa langsung menu aplikasi terkait di perangkat sendiri untuk memastikan gangguan terjadi luas atau lokal.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Mengarahkan warga mencoba membersihkan tembolok peramban atau memperbarui versi aplikasi dari toko resmi.",
+        "poin": 2
       },
       {
         "label": "E",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
+        "teks": "Menyampaikan terima kasih sopan, mencatat kode galat ke tim teknis, dan mengabarkan estimasi tindak lanjut.",
+        "poin": 5
       }
     ],
-    "kunci": "A",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah A."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyampaikan terima kasih sopan, mencatat kode galat ke tim teknis, dan mengabarkan estimasi tindak lanjut.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_094",
@@ -25751,36 +25751,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, laporan keuangan unit masih rentan salah rumus karena disalin tempel dari banyak lembar kerja. Untuk mewujudkan mengunci rumus templat serta menerapkan validasi silang otomatis pada lembar rekap secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Ketika bekerja dari rumah saat penugasan khusus, Anda mendapati laptop dinas digunakan anak untuk bermain gim tanpa sengaja. Tindakan pencegahan terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
+        "teks": "Menganggap tidak masalah selama tidak ada aplikasi gim baru yang terlihat terpasang di layar beranda laptop.",
+        "poin": 1
       },
       {
         "label": "B",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
+        "teks": "Memasang sandi layar lebih rumit supaya perangkat tidak mudah terbuka kembali saat ditinggalkan sebentar.",
         "poin": 2
       },
       {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "label": "C",
+        "teks": "Mengecek riwayat folder kerja guna memastikan tidak ada dokumen layanan yang terhapus atau berubah isinya bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Memisahkan akun dan perangkat kerja khusus, mengaktifkan kunci otomatis, serta memindai keamanan berkas dinas.",
+        "poin": 5
+      },
+      {
         "label": "E",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
+        "teks": "Mengingatkan keluarga secara tegas mengenai batas penggunaan perangkat dinas khusus untuk urusan pekerjaan.",
+        "poin": 3
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "D",
+    "pembahasan": "Poin 5 (D): Memisahkan akun dan perangkat kerja khusus, mengaktifkan kunci otomatis, serta memindai keamanan berkas dinas.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_095",
@@ -25788,36 +25788,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, komunikasi informasi darurat cuaca kepada warga masih lambat karena menunggu cetak edaran. Untuk mewujudkan mengoptimalkan kanal siaran resmi digital terverifikasi untuk peringatan dini cepat secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Pimpinan menginginkan rapat evaluasi mingguan beralih ke format tanpa kertas sepenuhnya. Upaya transisi digital paling efektif Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis",
-        "poin": 3
-      },
-      {
-        "label": "D",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
+        "teks": "Membagikan berkas PDF ringan sehari sebelum rapat sehingga peserta sempat membaca di tablet atau ponsel.",
         "poin": 4
       },
       {
-        "label": "E",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya secara profesional",
+        "label": "B",
+        "teks": "Menyediakan kode QR meja rapat bagi peserta yang baru sempat mengunduh bahan diskusi sesaat sebelum mulai.",
+        "poin": 3
+      },
+      {
+        "label": "C",
+        "teks": "Menyiapkan paket materi digital satu tautan terindeks lebih awal dan ruang catatan kolaboratif saat rapat bersama tim terkait secara terkoordinasi.",
         "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mencetak hanya dua salinan ringkasan cadangan bagi pimpinan atau tamu luar yang belum terbiasa layar digital.",
+        "poin": 2
+      },
+      {
+        "label": "E",
+        "teks": "Menolak perubahan penuh karena merasa mencoret catatan di atas kertas masih paling cepat bagi semua peserta.",
+        "poin": 1
       }
     ],
-    "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Menyiapkan paket materi digital satu tautan terindeks lebih awal dan ruang catatan kolaboratif saat rapat bersama tim terkait secara terkoordinasi.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_096",
@@ -25825,36 +25825,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "TIK",
     "mode": "baru",
-    "soal": "Di unit kerja Anda, pelaksanaan ujian internal kompetensi memerlukan sistem pengawasan jujur tanpa mengganggu perangkat. Untuk mewujudkan menyiapkan panduan teknis pra-ujian dan kanal bantuan cepat bagi peserta secara aman dan efektif, langkah terbaik Anda adalah...",
+    "soal": "Di akhir tahun anggaran, Anda melihat arsip surel dinas hampir penuh sehingga berisiko menolak surat penting masuk. Langkah pengelolaan terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Memperbaiki alur kerja Anda sendiri terlebih dahulu memakai alat bantu digital yang sudah dikuasai saat ini sesuai ketentuan",
+        "teks": "Menghapus surat pemberitahuan rutin tahun lalu yang sudah tidak memiliki nilai tindak lanjut administrasi bersama tim terkait secara terkoordinasi.",
         "poin": 2
       },
       {
         "label": "B",
-        "teks": "Melaporkan kendala teknis tersebut kepada tim TI atau atasan disertai usulan perbaikan bertahap yang realistis pada unit terkait",
-        "poin": 3
+        "teks": "Mengunduh seluruh lampiran proyek penting ke folder bersama tim sebelum membersihkan kotak pesan masuk lama pada kesempatan pertama yang tersedia.",
+        "poin": 4
       },
       {
         "label": "C",
-        "teks": "Merancang atau mengusulkan pemanfaatan perangkat digital resmi yang aman, mudah dipakai tim, dan terukur hasilnya",
+        "teks": "Mengarsipkan surel lampau terstruktur ke penyimpanan resmi sesuai retensi lalu menghapus lampiran ganda usang.",
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Menunggu pengadaan sistem teknologi baru dari instansi pusat sebelum mengubah cara kerja manual yang berjalan secara profesional",
-        "poin": 1
+        "teks": "Mengajukan permohonan penambahan kapasitas kotak surel kedinasan kepada pengelola infrastruktur TI pusat mengikuti ketentuan instansi yang berlaku.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mengajak rekan kerja terkait mempelajari solusi aplikasi yang tersedia sambil menyusun panduan penggunaannya bersama",
-        "poin": 4
+        "teks": "Membiarkan kotak surel tetap penuh dulu sambil memakai surel pribadi cadangan bila ada pesan kerja masuk dengan pencatatan yang rapi dan jelas.",
+        "poin": 1
       }
     ],
     "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: TIK — pahami dinamika sosial/teknologi dan risiko terhadap harmoni atau kinerja.\nPrinsip Skor Tertinggi:: Inovasi digital yang aman, kolaboratif, dan berdampak pada efisiensi layanan.\nPembeda Opsi 5 vs 4:: Opsi 5 langsung merancang solusi digital aman yang terukur untuk tim, bukan menunggu pusat.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "pembahasan": "Poin 5 (C): Mengarsipkan surel lampau terstruktur ke penyimpanan resmi sesuai retensi lalu menghapus lampiran ganda usang.\nAlasan:: Aspek TIK terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_097",
@@ -25899,36 +25899,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi tumpukan surat masuk akhir pekan yang membutuhkan tindak lanjut cepat pada Senin pagi. Sikap paling profesional untuk melakukan pemilahan tingkat urgensi sejak awal jam kerja dan mengeksekusi berurutan adalah...",
+    "soal": "Ruang kerja bersama terasa kurang produktif karena meja rapat sering dipenuhi tumpukan berkas tak bertuan usai dipakai berbagai tim. Langkah Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Mengusulkan jadwal pemilahan arsip mingguan bersama tim umum agar ruangan rapat selalu siap menerima tamu.",
+        "poin": 3
       },
       {
         "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Mengajak kesepakatan aturan meja bersih selesai rapat serta menyediakan kotak label berkas sementara di sudut.",
         "poin": 5
       },
       {
-        "label": "D",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "label": "C",
+        "teks": "Merapikan berkas yang jelas milik unit sendiri sekaligus mengingatkan rekan lain usai agenda diskusi berakhir.",
         "poin": 4
       },
       {
+        "label": "D",
+        "teks": "Menempatkan catatan kecil pengingat kerapian ruang di papan tulis sebagai ajakan sopan bagi pemakai ruangan.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
-        "poin": 3
+        "teks": "Menghindari penggunaan ruang rapat tersebut dan memilih rapat di meja kerja masing-masing yang lebih tertata.",
+        "poin": 1
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Mengajak kesepakatan aturan meja bersih selesai rapat serta menyediakan kotak label berkas sementara di sudut.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_099",
@@ -25936,36 +25936,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kesulitan memahami peraturan teknis baru yang bahasanya multi-tafsir saat memproses izin. Sikap paling profesional untuk berkonsultasi resmi ke bagian hukum atau pembina regulasi sebelum mengambil keputusan adalah...",
+    "soal": "Di sebuah forum ilmiah kedinasan, peserta menanyakan detail metode statistik yang ternyata tidak Anda kuasai secara mendalam. Respons terbaik adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "B",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "C",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Menyarankan diskusi teknis lanjutan secara terpisah bersama tim analis data usai rangkaian sesi forum selesai.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Memberikan jawaban perkiraan yakin seadanya supaya wibawa presentasi tetap terjaga baik di hadapan para tamu.",
+        "poin": 1
+      },
+      {
+        "label": "C",
+        "teks": "Menjelaskan prinsip dasar umum yang memang dikuasai lalu membuka ruang bagi rekan statistik di tim menanggapi bersama tim terkait secara terkoordinasi.",
+        "poin": 4
+      },
+      {
         "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Mengakui jujur batasan penguasaan, mencatat pertanyaan, dan berjanji mengirim rujukan ahli terverifikasi resmi.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Menyebutkan buku panduan referensi utama yang digunakan tim tanpa menebak-nebak detail perhitungan statistik.",
+        "poin": 2
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Mengakui jujur batasan penguasaan, mencatat pertanyaan, dan berjanji mengirim rujukan ahli terverifikasi resmi.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_100",
@@ -25973,36 +25973,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi penurunan akurasi kerja tim akibat terlalu banyak rapat tidak terstruktur di tengah hari. Sikap paling profesional untuk mengusulkan penggabungan rapat singkat pagi dan alokasi jam kerja fokus tanpa gangguan adalah...",
+    "soal": "Anda mengetahui anggaran perjalanan dinas menyisakan dana cukup besar di akhir triwulan dan rekan mengusulkan rapat evaluasi dibuat di luar kota mewah. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
-      },
-      {
-        "label": "B",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengingatkan asas efisiensi belanja negara sesuai aturan sebelum keputusan lokasi rapat resmi ditetapkan.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Mengusulkan pemanfaatan anggaran tersebut untuk peningkatan pelatihan kompetensi atau perbaikan sarana layanan.",
+        "poin": 4
+      },
+      {
         "label": "C",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
+        "teks": "Meminta pendapat pimpinan mengenai kepatutan penggunaan sisa anggaran triwulan agar tidak menyalahi aturan.",
+        "poin": 2
       },
       {
         "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif sesuai ketentuan",
-        "poin": 5
+        "teks": "Ikut mendukung usulan rapat luar kota selama seluruh bukti belanja tercatat rapi sesuai standar tarif berlaku.",
+        "poin": 1
       },
       {
         "label": "E",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
+        "teks": "Menyarankan rapat efektif hemat di fasilitas kantor serta mengembalikan sisa pagu anggaran secara transparan.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyarankan rapat efektif hemat di fasilitas kantor serta mengembalikan sisa pagu anggaran secara transparan.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_101",
@@ -26010,36 +26010,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi permintaan klarifikasi tertulis dari Ombudsman terkait dugaan keterlambatan layanan unit Anda. Sikap paling profesional untuk menyiapkan kronologi fakta objektif dan langkah percepatan penyelesaian secara kooperatif adalah...",
+    "soal": "Dalam penugasan verifikasi lapangan, seorang pemilik usaha memuji ketegasan Anda sekaligus mengajak makan siang di restoran mahal setelah survei usai. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada sesuai ketentuan",
+        "teks": "Mengusulkan menyelesaikan diskusi lanjutan di kantor dinas pada jam kerja tanpa pertemuan makan di luar.",
         "poin": 3
       },
       {
         "label": "B",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut pada unit terkait",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
-        "poin": 5
-      },
-      {
-        "label": "D",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
+        "teks": "Membayar sendiri tagihan minuman ringan bila percakapan terpaksa berlanjut singkat untuk melengkapi data.",
         "poin": 2
       },
       {
-        "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "label": "C",
+        "teks": "Menerima ajakan makan siang bersama asalkan hasil laporan verifikasi lapangan tetap ditulis objektif jujur.",
+        "poin": 1
+      },
+      {
+        "label": "D",
+        "teks": "Menjelaskan bahwa ketentuan kode etik pengawas melarang menerima jamuan dari pihak yang sedang diperiksa.",
         "poin": 4
+      },
+      {
+        "label": "E",
+        "teks": "Menolak ajakan makan secara sopan dengan menjaga independensi pemeriksaan serta pamit usai tugas rampung dengan pencatatan yang rapi dan jelas.",
+        "poin": 5
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menolak ajakan makan secara sopan dengan menjaga independensi pemeriksaan serta pamit usai tugas rampung dengan pencatatan yang rapi dan jelas.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_102",
@@ -26047,36 +26047,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi kebutuhan menjaga kerahasiaan hasil evaluasi internal sebelum resmi diumumkan pimpinan. Sikap paling profesional untuk menjaga disiplin kerahasiaan jabatan tanpa membocorkan informasi kepada pihak luar adalah...",
+    "soal": "Sebuah kebijakan baru menuntut pelaporan capaian harian ringkas setiap pukul lima sore melalui aplikasi kinerja instansi. Sikap disiplin Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "teks": "Mengisi laporan secara konsisten meski sesekali merangkum dua hari berurutan saat sedang padat tugas luar bersama tim terkait secara terkoordinasi.",
         "poin": 3
       },
       {
+        "label": "B",
+        "teks": "Mencatat poin hasil kerja utama sejak siang hari sehingga input laporan sore menjadi lebih cepat dan rapi mengikuti ketentuan instansi yang berlaku.",
+        "poin": 4
+      },
+      {
+        "label": "C",
+        "teks": "Menyusun seluruh catatan harian sekaligus pada akhir pekan saja supaya tidak memotong fokus kerja harian pada kesempatan pertama yang tersedia.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Memasang pengingat harian agar catatan progres selalu akurat lengkap tepat waktu sebelum jam pulang kerja.",
         "poin": 5
       },
       {
         "label": "E",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
-        "poin": 4
+        "teks": "Minta dukungan rekan mengingatkan jadwal pengisian harian di grup tim selama masa adaptasi bulan pertama dengan pencatatan yang rapi dan jelas.",
+        "poin": 2
       }
     ],
     "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "pembahasan": "Poin 5 (D): Memasang pengingat harian agar catatan progres selalu akurat lengkap tepat waktu sebelum jam pulang kerja.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_103",
@@ -26084,36 +26084,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Profesionalisme",
     "mode": "baru",
-    "soal": "Dalam menjalankan tugas ASN, Anda menghadapi peluang mengikuti sertifikasi keahlian profesi yang menuntut komitmen belajar mandiri di malam hari. Sikap paling profesional untuk mengatur jadwal harian dengan disiplin agar sertifikasi tuntas tanpa mengganggu tugas kantor adalah...",
+    "soal": "Anda ditugaskan memeriksa ulang proposal penelitian staf muda yang masih memiliki beberapa argumen lemah namun idenya sangat segar bermanfaat. Cara membimbing Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengatur ulang ritme pekerjaan pribadi secara hati-hati supaya risiko kesalahan administratif dapat ditekan seminimal mungkin",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Menunggu arahan khusus lebih lanjut dari pimpinan unit sebelum mengambil langkah penyesuaian atas situasi kerja tersebut",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Berdiskusi dengan atasan atau rekan berkompeten untuk memastikan langkah teknis yang diambil tetap selaras dengan target unit",
+        "teks": "Mengajak diskusi santai menelusuri bagian yang kurang tajam sambil menawarkan contoh referensi bacaan kuat bersama tim terkait secara terkoordinasi.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Mengerjakan bagian tugas yang menjadi tanggung jawab langsung Anda secara teliti sesuai pedoman kerja tertulis yang ada",
+        "label": "B",
+        "teks": "Menandai kalimat perlu perbaikan langsung di draf dokumen agar staf muda mudah meninjau dan merevisi ulang.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Menyarankan staf muda berkonsultasi ke rekan peneliti senior lain untuk mendapatkan sudut pandang pembanding.",
+        "poin": 2
+      },
+      {
+        "label": "D",
+        "teks": "Mengembalikan proposal dengan catatan umum belum layak diterima tanpa menjelaskan bagian mana perlu dibenahi.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Bertindak proaktif dengan perencanaan terukur, menjaga akuntabilitas aturan, dan menuntaskan tanggung jawab secara objektif",
+        "teks": "Memberi apresiasi atas kebaruan ide serta catatan koreksi konkret langkah demi langkah guna memperkuat metode.",
         "poin": 5
       }
     ],
     "kunci": "E",
-    "pembahasan": "Tangkap Situasi:: Profesionalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Akuntabilitas kerja, ketelitian prosedur, dan ketangguhan menyelesaikan tantangan.\nPembeda Opsi 5 vs 4:: Opsi 5 mengambil inisiatif terencana yang akuntabel, bukan pasif menunggu arahan.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah E."
+    "pembahasan": "Poin 5 (E): Memberi apresiasi atas kebaruan ide serta catatan koreksi konkret langkah demi langkah guna memperkuat metode.\nAlasan:: Aspek Profesionalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_104",
@@ -26158,36 +26158,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa penolakan bantuan bencana oleh sekelompok pihak karena disalurkan oleh relawan beda keyakinan. Dalam upaya mengedukasi nilai kemanusiaan universal dan menyalurkan bantuan melalui posko resmi, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Di ruang diskusi publik daerah, muncul komentar warga yang memicu perpecahan antara masyarakat asli dan pendatang terkait kuota kerja. Respons Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Meminta moderator forum mengatur ulang giliran bicara supaya suasana diskusi kembali tenang dan terkendali.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
-        "poin": 4
+        "teks": "Meluruskan dengan data kebijakan terbuka berbasis kompetensi serta menekankan semangat persatuan warga daerah.",
+        "poin": 5
       },
       {
         "label": "C",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Membiarkan perdebatan itu mereda sendiri karena dianggap bagian wajar dari dinamika pertemuan masyarakat.",
         "poin": 1
       },
       {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Mengingatkan seluruh peserta forum agar menyampaikan aspirasi konstruktif tanpa menyinggung asal wilayah dengan pencatatan yang rapi dan jelas.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Membuka ruang penjelasan resmi mekanisme seleksi kerja adil agar tidak berkembang kecurigaan antarwarga.",
+        "poin": 3
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Meluruskan dengan data kebijakan terbuka berbasis kompetensi serta menekankan semangat persatuan warga daerah.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_106",
@@ -26195,36 +26195,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa upaya mengubah naskah sumpah atau ikrar kegiatan kepemudaan untuk menghilangkan unsur NKRI. Dalam upaya menjaga keutuhan naskah ikrar kebangsaan sesuai pedoman resmi kegiatan, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Saat membaca buletin internal instansi, Anda menemukan satu artikel opini memakai istilah merendahkan minoritas secara terselubung. Tindakan Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda sesuai ketentuan",
-        "poin": 1
+        "teks": "Menanyakan langsung kepada penulis maksud pemilihan istilah tersebut untuk memastikan tidak ada salah paham.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara terukur",
+        "teks": "Mengusulkan mekanisme penyuntingan lebih ketat bagi setiap naskah opini sebelum buletin kantor diterbitkan.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik secara profesional",
+        "label": "C",
+        "teks": "Menuliskan tanggapan santun yang mengedepankan semangat persatuan dan penghargaan setara bagi semua pegawai.",
         "poin": 3
       },
       {
+        "label": "D",
+        "teks": "Menganggap artikel tersebut hanya gaya bahasa penulis pribadi sehingga tidak perlu dipermasalahkan terlalu jauh.",
+        "poin": 1
+      },
+      {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas sesuai ketentuan",
-        "poin": 2
+        "teks": "Menyampaikan koreksi objektif kepada redaksi agar kalimat ditarik atau diperbaiki sesuai nilai kebhinekaan.",
+        "poin": 5
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menyampaikan koreksi objektif kepada redaksi agar kalimat ditarik atau diperbaiki sesuai nilai kebhinekaan.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_107",
@@ -26232,36 +26232,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa sikap eksklusif pejabat unit yang hanya mempromosikan pegawai dari kelompok pengajian atau golongannya. Dalam upaya menegakkan sistem merit objektif dan melaporkan praktik diskriminasi ke pengawas, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Anda ditunjuk menjadi mentor orientasi bagi CPNS baru yang mengaku sempat bingung menghadapi banyaknya informasi ekstrem di media sosial. Peran terbaik Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
-      },
-      {
-        "label": "B",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
-      },
-      {
-        "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh secara profesional",
+        "teks": "Menyarankan daftar kanal literasi digital resmi negara dan tokoh moderat sebagai sumber referensi tepercaya.",
         "poin": 4
       },
       {
-        "label": "D",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "label": "B",
+        "teks": "Mengajak peserta aktif berdiskusi membedakan kritik kebijakan yang sehat dari ajakan kebencian pemecah bangsa.",
         "poin": 3
       },
       {
+        "label": "C",
+        "teks": "Membekali cara cek fakta, pemahaman nilai dasar BerAKHLAK, serta konsensus kebangsaan dalam dialog terbuka pada kesempatan pertama yang tersedia.",
+        "poin": 5
+      },
+      {
+        "label": "D",
+        "teks": "Mengingatkan CPNS baru agar berhati-hati membagikan ulang berita sensitif memakai akun identitas kedinasan.",
+        "poin": 2
+      },
+      {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Meminta peserta membatasi penggunaan media sosial pribadi saja selama masa percobaan satu tahun pertama kerja.",
         "poin": 1
       }
     ],
-    "kunci": "B",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah B."
+    "kunci": "C",
+    "pembahasan": "Poin 5 (C): Membekali cara cek fakta, pemahaman nilai dasar BerAKHLAK, serta konsensus kebangsaan dalam dialog terbuka pada kesempatan pertama yang tersedia.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_108",
@@ -26269,36 +26269,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa perundungan digital terhadap pelajar berprestasi dari keluarga minoritas di sekolah negeri. Dalam upaya perlindungan korban, sanksi edukatif pelaku, dan penguatan budaya inklusif sekolah, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Seorang rekan mengusulkan agar penggalangan dana bencana di kantor hanya disalurkan ke wilayah yang memiliki kesamaan kelompok sosial mayoritas. Sikap Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh sesuai ketentuan",
-        "poin": 4
+        "teks": "Meminta pendapat pimpinan kantor sebelum menentukan mekanisme distribusi dana donasi bersama para pegawai pada kesempatan pertama yang tersedia.",
+        "poin": 2
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
+        "teks": "Mengikuti usulan penyaluran rekan tersebut agar proses pengumpulan dana sukarela kantor berjalan lebih cepat mengikuti ketentuan instansi yang berlaku.",
         "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
+        "teks": "Mengajak tim berfokus pada data wilayah terdampak paling parah tanpa membedakan identitas korban bencana dengan pencatatan yang rapi dan jelas.",
         "poin": 3
       },
       {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Mengusulkan penyaluran melalui lembaga resmi terpercaya guna memastikan transparansi serta jangkauan merata bersama tim terkait secara terkoordinasi.",
+        "poin": 4
       },
       {
         "label": "E",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Menolak pembatasan itu dan menegaskan bantuan kemanusiaan wajib disalurkan adil sesuai tingkat kebutuhan korban.",
+        "poin": 5
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "E",
+    "pembahasan": "Poin 5 (E): Menolak pembatasan itu dan menegaskan bantuan kemanusiaan wajib disalurkan adil sesuai tingkat kebutuhan korban.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_109",
@@ -26306,36 +26306,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa ajakan meninggalkan kewarganegaraan atau membakar dokumen identitas negara secara simbolik. Dalam upaya edukasi kesadaran berbangsa dan koordinasi dengan pihak terkait bila mengarah pelanggaran, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Di tengah perayaan hari toleransi internasional, ada pihak yang menyebarkan narasi bahwa menghormati perbedaan melemahkan identitas diri. Pandangan tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Menjelaskan sejuk bahwa menghargai perbedaan justru memperkuat jati diri bangsa yang dewasa dan bersatu.",
+        "poin": 5
       },
       {
         "label": "B",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Menghindari perbincangan konsep toleransi tersebut agar tidak dianggap memihak salah satu sudut pandang saja.",
+        "poin": 1
       },
       {
         "label": "C",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh pada unit terkait",
+        "teks": "Membagikan contoh nyata kerja sama lintas komunitas daerah yang sukses menjaga harmoni tanpa hilang identitas.",
         "poin": 4
       },
       {
         "label": "D",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
-        "poin": 5
+        "teks": "Mengajak rekan melihat nilai Pancasila sebagai payung besar yang melindungi keunikan setiap warga Indonesia.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
+        "teks": "Menghormati perbedaan cara pandang dalam diskusi santai sembari tetap konsisten bersikap inklusif melayani.",
+        "poin": 2
       }
     ],
-    "kunci": "D",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah D."
+    "kunci": "A",
+    "pembahasan": "Poin 5 (A): Menjelaskan sejuk bahwa menghargai perbedaan justru memperkuat jati diri bangsa yang dewasa dan bersatu.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to5_110",
@@ -26343,36 +26343,36 @@ window.DATA_TRYOUT_AKBAR = [
     "kategori": "TKP",
     "subKategori": "Anti Radikalisme",
     "mode": "baru",
-    "soal": "Anda mendapati situasi berupa konflik antar-komunitas akibat hoaks penggusuran tempat ibadah yang sengaja dipelintir. Dalam upaya klarifikasi cepat berbasis bukti tata ruang bersama tokoh lintas agama, sikap yang paling tepat sebagai ASN adalah...",
+    "soal": "Anda menerima laporan bahwa sebuah acara kepemudaan di kelurahan disusupi pamflet ajakan memboikot pemilu nasional. Langkah cepat dan tepat Anda adalah...",
     "opsi": [
       {
         "label": "A",
-        "teks": "Mengajak tokoh masyarakat atau pimpinan terkait menelusuri duduk perkaranya secara objektif sebelum bertindak lebih jauh",
+        "teks": "Mengamankan pamflet temuan sebagai bukti faktual sambil memastikan jalannya acara utama tetap kondusif pada kesempatan pertama yang tersedia.",
         "poin": 4
       },
       {
         "label": "B",
-        "teks": "Menghindari keterlibatan langsung dalam isu sensitif tersebut agar tidak menimbulkan kesalahpahaman terhadap diri Anda",
-        "poin": 1
-      },
-      {
-        "label": "C",
-        "teks": "Mengambil langkah persuasif yang sejuk untuk meluruskan narasi sesuai nilai Pancasila dan berkoordinasi dengan pihak berwenang",
+        "teks": "Berkoordinasi segera dengan penyelenggara, aparat keamanan, dan penyelenggara pemilu guna edukasi netral damai.",
         "poin": 5
       },
       {
+        "label": "C",
+        "teks": "Memilih menunda kehadiran di acara kelurahan tersebut sampai seluruh panitia selesai menertibkan situasi.",
+        "poin": 1
+      },
+      {
         "label": "D",
-        "teks": "Mencatat kejadian tersebut untuk dilaporkan pada rapat evaluasi rutin unit kerja apabila situasinya semakin meluas",
-        "poin": 2
+        "teks": "Mengajak tokoh pemuda setempat memberikan klarifikasi terbuka bahwa acara resmi tidak terkait ajakan boikot.",
+        "poin": 3
       },
       {
         "label": "E",
-        "teks": "Mengingatkan pihak terkait secara sopan mengenai aturan hukum dan etika kebangsaan yang berlaku di ruang publik",
-        "poin": 3
+        "teks": "Menyampaikan informasi hak konstitusional warga negara secara santun agar peserta tidak mudah terprovokasi.",
+        "poin": 2
       }
     ],
-    "kunci": "C",
-    "pembahasan": "Tangkap Situasi:: Anti Radikalisme — ukur komitmen mutu, akuntabilitas, atau ketegasan menjaga keutuhan NKRI.\nPrinsip Skor Tertinggi:: Kewaspadaan dini, moderasi beragama/bernegara, dan sinergi aparat berwenang.\nPembeda Opsi 5 vs 4:: Opsi 5 memadukan pendekatan dialogis sejuk dengan koordinasi resmi yang terukur.\nKesimpulan:: Opsi terbaik bernilai 5 poin adalah C."
+    "kunci": "B",
+    "pembahasan": "Poin 5 (B): Berkoordinasi segera dengan penyelenggara, aparat keamanan, dan penyelenggara pemilu guna edukasi netral damai.\nAlasan:: Aspek Anti Radikalisme terbaik tercermin dari langkah proaktif, berintegritas, adil, dan memberi solusi nyata dibanding opsi yang pasif, defensif, atau menunda penanganan."
   },
   {
     "id": "to6_001",
