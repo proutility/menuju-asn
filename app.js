@@ -1513,7 +1513,7 @@ window.renderTryoutPaketCards = () => {
     const prof = window.currentUserProfile || { tier: 'free', isPaid: false, isAdmin: false };
     const configs = [
         { no: 0, akbarNo: 0, tierAttr: 'free', badgeLeft: 'GRATIS • SEMUA AKUN', badgeRight: 'TRYOUT GRATIS #1', icon: 'fa-laptop-code', iconColor: 'blue', title: 'Tryout Gratis #1 (Simulasi SKD)', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Simulasi Akbar SKD gratis (30 TWK, 35 TIU Penalaran Induktif & Matriks, 45 TKP) dengan evaluasi Passing Grade BKN.', minTierLabel: 'Gratis Semua Akun', buyers: '999+' },
-        { no: 6, akbarNo: 0, isAkbarEvent: true, tierAttr: 'free', badgeLeft: 'EVENT NASIONAL • GRATIS', badgeRight: 'AKBAR NASIONAL #1', icon: 'fa-trophy', iconColor: 'gold', title: 'Tryout Akbar Nasional #1', sub: '110 Soal • 100 Menit • 3 Jan 2027 (19.00–22.00 WIB)', desc: 'Tryout Akbar Nasional #1 gratis hasil kurasi terbaru KepmenPANRB 674/2026 (kuota terbatas 150 pendaftar).', minTierLabel: 'Gratis Semua Akun', buyers: '150 Kursi' },
+        { no: 6, akbarNo: 0, isAkbarEvent: true, tierAttr: 'free', badgeLeft: 'EVENT NASIONAL • GRATIS', badgeRight: 'AKBAR NASIONAL #1', icon: 'fa-trophy', iconColor: 'gold', title: 'Tryout Akbar Nasional #1', sub: '110 Soal • 100 Menit • 3 Jan 2027 (09.00–12.00 WIB)', desc: 'Tryout Akbar Nasional #1 gratis hasil kurasi terbaru KepmenPANRB 674/2026 (kuota terbatas 150 pendaftar).', minTierLabel: 'Gratis Semua Akun', buyers: '150 Kursi' },
         { no: 1, akbarNo: 1, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 1', icon: 'fa-fire', iconColor: 'gold', title: 'TO Akbar #1 — SKD HOTS 2026', sub: '110 Soal • 100 Menit • Standar BKN', desc: 'Tryout Akbar ke-1 dengan kombinasi soal HOTS TWK, TIU Penalaran Induktif & Matriks, dan TKP berbobot 1–5.', minTierLabel: 'Paket Bronze', buyers: '620+' },
         { no: 7, akbarNo: 6, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 6', icon: 'fa-shield-alt', iconColor: 'gold', title: 'TO Akbar #6 — Prediksi Kisi-Kisi 674/2026', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-6 terkurasi khusus untuk menguji Penalaran Induktif, Kecukupan Data, Matriks 9 Kotak, dan TWK HOTS.', minTierLabel: 'Paket Bronze', buyers: '310+' },
         { no: 8, akbarNo: 7, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 7', icon: 'fa-compass', iconColor: 'gold', title: 'TO Akbar #7 — Simulasi Pemantapan SKD', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-7 untuk mengukur konsistensi nilai di atas Passing Grade TWK 65, TIU 80, dan TKP 166.', minTierLabel: 'Paket Bronze', buyers: '285+' },
@@ -11650,7 +11650,7 @@ window._loadScriptOnce = (src) => {
 };
 
 window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
-    const v = '2.9.33';
+    const v = '2.9.34';
     const map = {
         cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
         tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],
@@ -11668,40 +11668,40 @@ window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
 
 // ==========================================================
 // TRYOUT AKBAR NASIONAL #1 (TO GRATIS #2 • KUOTA 150 PESERTA)
-// Jadwal: 3 Januari 2027, 19.00–22.00 WIB (UTC+7)
+// Jadwal: 3 Januari 2027, 09.00–12.00 WIB (UTC+7)
 // Real-time Firestore: cpns_tryout_sessions/simulasi_akbar_to2/registrations/{uid}
 // ==========================================================
 const AKBAR_EVENT_DOC_ID = 'simulasi_akbar_to2';
 const AKBAR_EVENT_TITLE = 'Tryout Akbar Nasional #1';
 const AKBAR_MAX_QUOTA = 150;
-const AKBAR_START_MS = new Date('2027-01-03T19:00:00+07:00').getTime();
-const AKBAR_END_MS = new Date('2027-01-03T22:00:00+07:00').getTime();
+const AKBAR_START_MS = new Date('2027-01-03T09:00:00+07:00').getTime();
+const AKBAR_END_MS = new Date('2027-01-03T12:00:00+07:00').getTime();
 
 const AKBAR_SEED_PARTICIPANTS = [
     { nama: 'Rizky Pratama', instansi: 'Kementerian Keuangan', tier: 'SILVER', t: '2027-01-01T08:12:00+07:00' },
     { nama: 'Nadia Kusuma', instansi: 'Mahkamah Agung RI', tier: 'PLATINUM', t: '2027-01-01T08:25:00+07:00' },
     { nama: 'Dimas Saputra', instansi: 'Kejaksaan Agung RI', tier: 'GOLD', t: '2027-01-01T08:38:00+07:00' },
     { nama: 'Siti Rahmawati', instansi: 'Kementerian Hukum dan HAM', tier: 'BRONZE', t: '2027-01-01T08:47:00+07:00' },
-    { nama: 'Fajar Nugroho', instansi: 'Badan Pemeriksa Keuangan', tier: 'FREE', t: '2027-01-01T09:03:00+07:00' },
+    { nama: 'Fajar Nugroho', instansi: '-', tier: 'FREE', t: '2027-01-01T09:03:00+07:00' },
     { nama: 'Aulia Putri', instansi: 'Kementerian Kesehatan', tier: 'SILVER', t: '2027-01-01T09:16:00+07:00' },
-    { nama: 'Bagas Mahendra', instansi: 'Pemprov DKI Jakarta', tier: 'FREE', t: '2027-01-01T09:28:00+07:00' },
+    { nama: 'Bagas Mahendra', instansi: '-', tier: 'FREE', t: '2027-01-01T09:28:00+07:00' },
     { nama: 'Intan Permata', instansi: 'Kementerian Luar Negeri', tier: 'GOLD', t: '2027-01-01T09:41:00+07:00' },
     { nama: 'Hendra Wijaya', instansi: 'Badan Kepegawaian Negara', tier: 'BRONZE', t: '2027-01-01T09:55:00+07:00' },
-    { nama: 'Dewi Lestari', instansi: 'Kemendikbudristek', tier: 'FREE', t: '2027-01-01T10:08:00+07:00' },
+    { nama: 'Dewi Lestari', instansi: '-', tier: 'FREE', t: '2027-01-01T10:08:00+07:00' },
     { nama: 'Arif Hidayat', instansi: 'Kementerian Perhubungan', tier: 'SILVER', t: '2027-01-01T10:19:00+07:00' },
-    { nama: 'Tiara Sari', instansi: 'Pemprov Jawa Barat', tier: 'FREE', t: '2027-01-01T10:32:00+07:00' },
+    { nama: 'Tiara Sari', instansi: '-', tier: 'FREE', t: '2027-01-01T10:32:00+07:00' },
     { nama: 'Yoga Setiawan', instansi: 'Kementerian PUPR', tier: 'BRONZE', t: '2027-01-01T10:44:00+07:00' },
     { nama: 'Rani Puspita', instansi: 'Kementerian Kominfo', tier: 'PLATINUM', t: '2027-01-01T10:58:00+07:00' },
-    { nama: 'Ilham Maulana', instansi: 'Pemkot Surabaya', tier: 'FREE', t: '2027-01-01T11:11:00+07:00' },
+    { nama: 'Ilham Maulana', instansi: '-', tier: 'FREE', t: '2027-01-01T11:11:00+07:00' },
     { nama: 'Vina Oktaviani', instansi: 'Badan Pusat Statistik', tier: 'SILVER', t: '2027-01-01T11:26:00+07:00' },
-    { nama: 'Rama Kurniawan', instansi: 'Kementerian Pertanian', tier: 'FREE', t: '2027-01-01T11:42:00+07:00' },
+    { nama: 'Rama Kurniawan', instansi: '-', tier: 'FREE', t: '2027-01-01T11:42:00+07:00' },
     { nama: 'Melati Anggraini', instansi: 'BPKP', tier: 'GOLD', t: '2027-01-01T12:05:00+07:00' },
     { nama: 'Teguh Santoso', instansi: 'Pemprov Jawa Tengah', tier: 'BRONZE', t: '2027-01-01T12:18:00+07:00' },
-    { nama: 'Fitri Handayani', instansi: 'Kementerian Sosial', tier: 'FREE', t: '2027-01-01T12:36:00+07:00' },
+    { nama: 'Fitri Handayani', instansi: '-', tier: 'FREE', t: '2027-01-01T12:36:00+07:00' },
     { nama: 'Gilang Ramadhan', instansi: 'Kementerian ESDM', tier: 'SILVER', t: '2027-01-01T12:51:00+07:00' },
-    { nama: 'Citra Maharani', instansi: 'Pemprov Bali', tier: 'FREE', t: '2027-01-01T13:09:00+07:00' },
+    { nama: 'Citra Maharani', instansi: '-', tier: 'FREE', t: '2027-01-01T13:09:00+07:00' },
     { nama: 'Bima Prakoso', instansi: 'Kementerian Dalam Negeri', tier: 'BRONZE', t: '2027-01-01T13:24:00+07:00' },
-    { nama: 'Laras Wibowo', instansi: 'Kementerian Perdagangan', tier: 'FREE', t: '2027-01-01T13:45:00+07:00' },
+    { nama: 'Laras Wibowo', instansi: '-', tier: 'FREE', t: '2027-01-01T13:45:00+07:00' },
     { nama: 'Zaki Firmansyah', instansi: 'Pemkot Bandung', tier: 'SILVER', t: '2027-01-01T14:02:00+07:00' }
 ].map((p, i) => ({
     uid: `seed_akbar_${String(i + 1).padStart(2, '0')}`,
@@ -11784,18 +11784,19 @@ function akbarGetMyRegistration() {
     return { ...list[idx], rankNo: idx + 1 };
 }
 
-function akbarAvatarHtml(r) {
+function akbarAvatarHtml(r, idx = 0) {
+    const colorCls = `c${Math.abs(Number(idx) || 0) % 6}`;
     if (r.photoURL && /^https:\/\//i.test(r.photoURL)) {
-        return `<span class="akbar-avatar"><img src="${akbarEsc(r.photoURL)}" alt="${akbarEsc(r.nama)}" onerror="this.remove();" /></span>`;
+        return `<span class="akbar-avatar ${colorCls}"><img src="${akbarEsc(r.photoURL)}" alt="${akbarEsc(r.nama)}" onerror="this.remove();" /></span>`;
     }
-    return `<span class="akbar-avatar">${akbarEsc(akbarInitial(r.nama))}</span>`;
+    return `<span class="akbar-avatar ${colorCls}">${akbarEsc(akbarInitial(r.nama))}</span>`;
 }
 
 function akbarBuildCountdownHtml() {
     const now = Date.now();
     const phase = akbarGetPhase(now);
     if (phase === 'ended') {
-        return `<div class="akbar-countdown-box akbar-cd-ended-banner"><i class="fas fa-flag-checkered"></i> Event Selesai • 3 Januari 2027 (19.00–22.00 WIB)</div>`;
+        return `<div class="akbar-countdown-box akbar-cd-ended-banner"><i class="fas fa-flag-checkered"></i> Event Selesai • 3 Januari 2027 (09.00–12.00 WIB)</div>`;
     }
     const target = phase === 'upcoming' ? AKBAR_START_MS : AKBAR_END_MS;
     const t = akbarSplitMs(target - now);
@@ -11807,7 +11808,7 @@ function akbarBuildCountdownHtml() {
         <div class="akbar-countdown-box${extraCls}" data-akbar-cd-box="1">
             <div class="akbar-countdown-head">
                 <span>${label}</span>
-                <span><i class="far fa-calendar-alt"></i> 3 Jan 2027 • 19.00–22.00 WIB</span>
+                <span><i class="far fa-calendar-alt"></i> 3 Jan 2027 • 09.00–12.00 WIB</span>
             </div>
             <div class="akbar-cd-grid">
                 <div class="akbar-cd-unit"><span class="akbar-cd-num" data-akbar-cd="d">${t.d}</span><span class="akbar-cd-lbl">Hari</span></div>
@@ -11919,10 +11920,10 @@ window.buildAkbarHeroHtml = () => {
         ? previewItems.map((r, i) => `
             <div class="akbar-reg-mini-item">
                 <span class="akbar-reg-no">#${i + 1}</span>
-                ${akbarAvatarHtml(r)}
+                ${akbarAvatarHtml(r, i)}
                 <div class="akbar-reg-info">
                     <div class="akbar-reg-name">${akbarEsc(r.nama)}${r.uid === window.currentUser?.uid ? ' <span style="color:#4ade80;">(Kamu)</span>' : ''}</div>
-                    <div class="akbar-reg-sub">${akbarEsc(r.instansi)}</div>
+                    <div class="akbar-reg-sub">${akbarEsc(r.instansi || '-')}</div>
                 </div>
             </div>`).join('')
         : `<div class="akbar-empty-preview"><i class="fas fa-trophy" style="color:#fbbf24;font-size:1.15rem;display:block;margin-bottom:6px;"></i>Belum ada pendaftar. Jadilah peserta <strong>#1</strong>!</div>`;
@@ -12060,10 +12061,10 @@ window.renderAkbarModalRosterList = () => {
     box.innerHTML = filtered.map(r => `
         <div class="akbar-roster-card${r.uid === myUid ? ' me' : ''}">
             <span class="akbar-roster-num">#${r.rankNo}</span>
-            ${akbarAvatarHtml(r)}
+            ${akbarAvatarHtml(r, r.rankNo - 1)}
             <div class="akbar-roster-meta">
                 <div class="akbar-roster-name">${akbarEsc(r.nama)}${r.uid === myUid ? ' <span style="color:#15803d;font-size:0.72rem;">(Kamu)</span>' : ''}</div>
-                <div class="akbar-roster-inst"><i class="fas fa-building" style="font-size:0.65rem;opacity:0.7;"></i> ${akbarEsc(r.instansi)}</div>
+                <div class="akbar-roster-inst"><i class="fas fa-building" style="font-size:0.65rem;opacity:0.7;"></i> ${akbarEsc(r.instansi || '-')}</div>
                 <div class="akbar-roster-time"><i class="far fa-clock"></i> ${akbarEsc(akbarFormatTime(r.registeredAt))} • ${akbarEsc(r.tier)}</div>
             </div>
             ${isAdmin && !r.isSeed ? `<button type="button" class="akbar-del-btn" title="Hapus pendaftar (Admin)" onclick="window.hapusPesertaAkbarAdmin('${akbarEsc(r.uid)}', '${akbarEsc(r.nama)}')"><i class="fas fa-trash"></i></button>` : ''}
@@ -12078,7 +12079,7 @@ window.bukaModalPesertaAkbar = () => {
         title: `Peserta ${AKBAR_EVENT_TITLE} (${count}/${AKBAR_MAX_QUOTA})`,
         width: 580,
         html: `
-            <p style="font-size:0.8rem;color:#64748b;margin:0 0 10px;">Jadwal Pelaksanaan: <strong>3 Januari 2027 • 19.00–22.00 WIB</strong></p>
+            <p style="font-size:0.8rem;color:#64748b;margin:0 0 10px;">Jadwal Pelaksanaan: <strong>3 Januari 2027 • 09.00–12.00 WIB</strong></p>
             <input type="text" class="akbar-modal-search" placeholder="Cari nama, instansi target, atau nomor urut..." oninput="window.onAkbarModalSearch(this.value)" />
             <div id="akbarModalRosterList" class="akbar-modal-roster"></div>
         `,
@@ -12100,10 +12101,10 @@ window.renderSimulasiAkbarUI = () => {
     const dedicated = document.getElementById('akbarDedicatedContainer');
     if (dedicated) {
         dedicated.innerHTML = `
-            <div class="view-banner navy" style="margin-bottom:16px;">
+            <div class="view-banner navy akbar-page-banner" style="margin-bottom:16px;">
                 <div>
                     <h2><i class="fas fa-trophy" style="color:#fbbf24;"></i> ${AKBAR_EVENT_TITLE}</h2>
-                    <p>Pelaksanaan: <strong>3 Januari 2027 pukul 19.00–22.00 WIB</strong> • 110 soal SKD KepmenPANRB 674/2026 gratis untuk 150 pendaftar pertama.</p>
+                    <p>Pelaksanaan: <strong>3 Januari 2027 pukul 09.00–12.00 WIB</strong> • 110 soal SKD KepmenPANRB 674/2026 gratis untuk 150 pendaftar pertama.</p>
                 </div>
             </div>
             ${window.buildAkbarHeroHtml()}
@@ -12118,7 +12119,7 @@ window.renderSimulasiAkbarUI = () => {
 
 window.daftarSimulasiAkbar = async () => {
     if (akbarGetPhase() === 'ended') {
-        return Swal.fire('Pendaftaran Ditutup', `${AKBAR_EVENT_TITLE} pada 3 Januari 2027 (19.00–22.00 WIB) telah berakhir.`, 'info');
+        return Swal.fire('Pendaftaran Ditutup', `${AKBAR_EVENT_TITLE} pada 3 Januari 2027 (09.00–12.00 WIB) telah berakhir.`, 'info');
     }
 
     const user = window.currentUser;
@@ -12149,7 +12150,7 @@ window.daftarSimulasiAkbar = async () => {
     const formRes = await Swal.fire({
         title: `Daftar ${AKBAR_EVENT_TITLE}`,
         html: `
-            <p style="font-size:0.84rem;color:#475569;margin-bottom:12px;">Pelaksanaan: <strong>3 Januari 2027 • 19.00–22.00 WIB</strong><br/>Gratis khusus <strong>150 pendaftar pertama</strong> (110 Soal • 100 Menit).</p>
+            <p style="font-size:0.84rem;color:#475569;margin-bottom:12px;">Pelaksanaan: <strong>3 Januari 2027 • 09.00–12.00 WIB</strong><br/>Gratis khusus <strong>150 pendaftar pertama</strong> (110 Soal • 100 Menit).</p>
             <div style="text-align:left;margin-bottom:10px;">
                 <label style="font-size:0.78rem;font-weight:700;color:#0f172a;display:block;margin-bottom:4px;">Nama Lengkap / Panggilan</label>
                 <input id="swalAkbarNama" class="swal2-input" style="margin:0;width:100%;box-sizing:border-box;" value="${akbarEsc(defaultName)}" maxlength="48" placeholder="Contoh: Budi Santoso" />
@@ -12170,7 +12171,7 @@ window.daftarSimulasiAkbar = async () => {
                 Swal.showValidationMessage('Masukkan nama minimal 2 karakter.');
                 return false;
             }
-            return { nama, instansi: instansi || 'Umum / Belum Diisi' };
+            return { nama, instansi: instansi || '-' };
         }
     });
 
@@ -12197,7 +12198,7 @@ window.daftarSimulasiAkbar = async () => {
         const okRes = await Swal.fire({
             icon: 'success',
             title: 'Pendaftaran Berhasil!',
-            html: `Selamat <strong>${akbarEsc(formRes.value.nama)}</strong>, kamu resmi terdaftar sebagai peserta <strong>#${newRank}</strong> dari ${AKBAR_MAX_QUOTA}.<br/><span style="font-size:0.84rem;color:#475569;">Akses ujian dibuka otomatis pada <strong>3 Januari 2027 pukul 19.00–22.00 WIB</strong>.</span>`,
+            html: `Selamat <strong>${akbarEsc(formRes.value.nama)}</strong>, kamu resmi terdaftar sebagai peserta <strong>#${newRank}</strong> dari ${AKBAR_MAX_QUOTA}.<br/><span style="font-size:0.84rem;color:#475569;">Akses ujian dibuka otomatis pada <strong>3 Januari 2027 pukul 09.00–12.00 WIB</strong>.</span>`,
             showCancelButton: true,
             confirmButtonText: 'Lihat Daftar Peserta',
             cancelButtonText: 'Siap!',
@@ -12264,7 +12265,7 @@ window.mulaiSimulasiAkbar = () => {
         return Swal.fire({
             icon: 'info',
             title: myReg ? `Kamu Sudah Terdaftar (#${myReg.rankNo})!` : AKBAR_EVENT_TITLE,
-            html: `${AKBAR_EVENT_TITLE} akan dilaksanakan pada:<br/><strong>3 Januari 2027 • Pukul 19.00–22.00 WIB</strong><br/><span style="font-size:0.86rem;color:#475569;">${akbarShortCountdownText()}</span>`,
+            html: `${AKBAR_EVENT_TITLE} akan dilaksanakan pada:<br/><strong>3 Januari 2027 • Pukul 09.00–12.00 WIB</strong><br/><span style="font-size:0.86rem;color:#475569;">${akbarShortCountdownText()}</span>`,
             showCancelButton: isAdmin,
             confirmButtonText: isAdmin ? 'Uji Coba Sekarang (Admin)' : 'Siap, Mengerti!',
             cancelButtonText: 'Tutup',
@@ -12274,7 +12275,7 @@ window.mulaiSimulasiAkbar = () => {
         });
     }
     if (phase === 'ended' && !isAdmin) {
-        return Swal.fire('Event Selesai', `${AKBAR_EVENT_TITLE} (3 Januari 2027, 19.00–22.00 WIB) telah selesai dilaksanakan.`, 'info');
+        return Swal.fire('Event Selesai', `${AKBAR_EVENT_TITLE} (3 Januari 2027, 09.00–12.00 WIB) telah selesai dilaksanakan.`, 'info');
     }
     window.mulaiSingleplayer('to_gratis', 6);
 };
