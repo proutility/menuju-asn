@@ -22,7 +22,7 @@ function getDb() {
 }
 
 const SUPER_ADMIN_EMAIL = "admin.menujuasn@gmail.com";
-const SUPER_ADMIN_EMAILS = ["admin.menujuasn@gmail.com", "ariaipit17@gmail.com"];
+const SUPER_ADMIN_EMAILS = ["admin.menujuasn@gmail.com"];
 const GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash"];
 let _cachedApiKey = "";
 let _cachedApiKeyAt = 0;
@@ -748,10 +748,7 @@ exports.midtransApi = onRequest(
 
       if (action === "syncDowngradeCakimToFree") {
         const superAdmins = [
-          "ilhamnp22@gmail.com",
-          "inurprtma22@gmail.com",
-          "admin.menujuasn@gmail.com",
-          "ariaipit17@gmail.com"
+          "admin.menujuasn@gmail.com"
         ];
         if (!superAdmins.includes(String(email || "").toLowerCase().trim())) {
           return res.status(403).json({ error: "Akses ditolak: khusus Super Admin." });

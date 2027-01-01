@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.35">
+    <link rel="stylesheet" href="style.css?v=2.9.36">
 </head>
 <body>
 
@@ -576,7 +576,7 @@
                 </button>
             </div>
             <div class="sidebar-exec-footer">
-                <span class="sidebar-ver-pill">v2.9.35</span>
+                <span class="sidebar-ver-pill">v2.9.36</span>
                 <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
                     <i class="fas fa-broom"></i> Bersihkan Cache
                 </button>
@@ -2092,17 +2092,17 @@
     </footer>
 
     <!-- SCRIPTS: Hanya muat paket gratis & core di awal; bank soal besar di-lazy-load on-demand -->
-    <script src="data_twk_gratis.js?v=2.9.35"></script>
-    <script src="data_tiu_gratis.js?v=2.9.35"></script>
-    <script src="data_tkp_gratis.js?v=2.9.35"></script>
-    <script src="studi_visuals.js?v=2.9.35"></script>
-    <script type="module" src="app.js?v=2.9.35"></script>
+    <script src="data_twk_gratis.js?v=2.9.36"></script>
+    <script src="data_tiu_gratis.js?v=2.9.36"></script>
+    <script src="data_tkp_gratis.js?v=2.9.36"></script>
+    <script src="studi_visuals.js?v=2.9.36"></script>
+    <script type="module" src="app.js?v=2.9.36"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.35')
+                navigator.serviceWorker.register('./sw.js?v=2.9.36')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });

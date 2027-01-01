@@ -25,7 +25,7 @@ export const firebaseConfig = {
 
 // 👑 ADMIN & EDITOR RESMI MENUJU ASN
 export const ADMIN_EMAILS = ["admin.menujuasn@gmail.com"]; 
-export const PARTNER_EMAILS = ["ariaipit17@gmail.com"];
+export const PARTNER_EMAILS = [];
 export const EDITOR_EMAILS = [];
 
 // 🔒 PREFIX NAMESPACING FIRESTORE (ANTI-BENTROK DENGAN PRO-TAMA)

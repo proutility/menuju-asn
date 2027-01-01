@@ -8,21 +8,19 @@ service cloud.firestore {
     function isSuperAdmin() {
       return request.auth != null &&
         request.auth.token.email != null &&
-        request.auth.token.email.lower() in ["ilhamnp22@gmail.com", "inurprtma22@gmail.com", "admin.menujuasn@gmail.com", "ariaipit17@gmail.com"];
+        request.auth.token.email.lower() in ["admin.menujuasn@gmail.com"];
     }
 
     // 1B. Cek apakah Super Admin / Co-Admin MENUJU ASN (CPNS 2026)
     function isCpnsSuperAdmin() {
       return request.auth != null &&
         request.auth.token.email != null &&
-        request.auth.token.email.lower() in ["admin.menujuasn@gmail.com", "ariaipit17@gmail.com"];
+        request.auth.token.email.lower() in ["admin.menujuasn@gmail.com"];
     }
 
     // 1C. Cek apakah Partner Operasional, Keuangan, Pengaduan & Promosi MENUJU ASN
     function isCpnsPartner() {
-      return request.auth != null &&
-        request.auth.token.email != null &&
-        request.auth.token.email.lower() in ["ariaipit17@gmail.com"];
+      return false;
     }
 
     // 2. Cek apakah Asisten Admin / Editor (Bisa Kelola Soal & Laporan)

@@ -7,7 +7,7 @@ import {
     signInWithPopup, signOut, onAuthStateChanged,
     collection, addDoc, getDocs, deleteDoc, query, where, limit,
     doc, getDoc, setDoc, updateDoc, onSnapshot, arrayUnion
-} from "./firebase-config.js?v=2.9.26";
+} from "./firebase-config.js?v=2.9.36";
 
 // Global App State
 window.currentUser = null;
@@ -11650,7 +11650,7 @@ window._loadScriptOnce = (src) => {
 };
 
 window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
-    const v = '2.9.34';
+    const v = '2.9.36';
     const map = {
         cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
         tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],
