@@ -103,13 +103,13 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "C",
-        "teks": "Penerapan pelayanan publik berbasis digital berpotensi mendukung memangkas waktu antrean masyarakat secara nyata secara bertahap.",
+        "teks": "Penerapan pelayanan publik berbasis digital berpotensi membantu memangkas waktu antrean masyarakat secara bertahap.",
         "benar": true,
         "poin": 5
       },
       {
         "label": "D",
-        "teks": "Penerapan pelayanan publik berbasis digital berlaku seragam bagi memangkas waktu antrean masyarakat secara nyata di seluruh wilayah.",
+        "teks": "Penerapan pelayanan publik berbasis digital berlaku seragam untuk memangkas waktu antrean masyarakat secara nyata di seluruh wilayah.",
         "benar": false,
         "poin": 0
       },
@@ -156,7 +156,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Penerapan pendampingan terpadu usaha mikro berlaku seragam bagi mendorong kenaikan pendapatan pelaku usaha lokal di seluruh wilayah.",
+        "teks": "Penerapan pendampingan terpadu usaha mikro berlaku seragam untuk mendorong kenaikan pendapatan pelaku usaha lokal di seluruh wilayah.",
         "benar": false,
         "poin": 0
       }
@@ -1396,7 +1396,7 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Penerapan rehabilitasi ekosistem pesisir alami berlaku seragam bagi membantu meredam dampak genangan rob di wilayah pantai di seluruh wilayah.",
+        "teks": "Penerapan rehabilitasi ekosistem pesisir alami berlaku seragam untuk membantu meredam dampak genangan rob di wilayah pantai di seluruh wilayah.",
         "benar": false,
         "poin": 0
       },
@@ -1461,7 +1461,7 @@ window.DATA_TIU_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Penerapan penguatan tata kelola akuntansi koperasi berlaku seragam bagi memperbaiki akuntabilitas pelaporan keuangan desa di seluruh wilayah.",
+        "teks": "Penerapan penguatan tata kelola akuntansi koperasi berlaku seragam untuk memperbaiki akuntabilitas pelaporan keuangan desa di seluruh wilayah.",
         "benar": false,
         "poin": 0
       }
@@ -2742,7 +2742,7 @@ window.DATA_TIU_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Penerapan penguatan disiplin keamanan akses internal berlaku seragam bagi memperkecil risiko peretasan sistem layanan pemerintahan di seluruh wilayah.",
+        "teks": "Penerapan penguatan disiplin keamanan akses internal berlaku seragam untuk memperkecil risiko peretasan sistem layanan pemerintahan di seluruh wilayah.",
         "benar": false,
         "poin": 0
       },
@@ -3879,40 +3879,44 @@ window.DATA_TIU_GRATIS = [
     "mode": "lama"
   },
   {
+    "id": "tiu_gratis_105",
     "kategori": "TIU",
     "subKategori": "Figural - Serial Pola",
-    "soal": "Tentukan gambar kelima yang melanjutkan pola pertambahan elemen berikut:",
-    "gambar": "<div style=\"display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"14\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg><span style=\"font-weight:800;\">→</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"16\" y=\"14\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"25\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg><span style=\"font-weight:800;\">→</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"14\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"25\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"36\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg><span style=\"font-weight:800;\">→</span><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"16\" y=\"14\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"25\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"36\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"47\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg><span style=\"font-weight:800;\">→</span><span style=\"display:inline-flex;width:76px;height:76px;align-items:center;justify-content:center;border:2px dashed #1e3a8a;border-radius:8px;font-weight:800;color:#1e3a8a;\">?</span></div>",
+    "mode": "lama",
+    "soal": "Perhatikan seri gambar berikut secara berurutan, lalu pilih gambar kelima yang paling tepat mengisi kotak (?)!\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 76\" width=\"332\" height=\"76\" style=\"display:block;margin:8px 0;background:#f8fafc;border-radius:8px;\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(6,6)\"><polygon points=\"37.0,13.5 45.6,45.6 13.5,37.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"2.6\" fill=\"#0f172a\"/></g><rect x=\"70\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(70,6)\"><polygon points=\"45.6,18.4 37.0,50.5 13.5,27.0\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"32\" r=\"2.3\" fill=\"#0f172a\"/></g><rect x=\"134\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(134,6)\"><polygon points=\"50.5,27.0 27.0,50.5 18.4,18.4\" fill=\"#1e293b\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"35.5\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"35.5\" r=\"2.2\" fill=\"#ffffff\"/><circle cx=\"32\" cy=\"27\" r=\"2.2\" fill=\"#ffffff\"/></g><rect x=\"198\" y=\"6\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><g transform=\"translate(198,6)\"><polygon points=\"50.5,37.0 18.4,45.6 27.0,13.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></g><rect x=\"262\" y=\"6\" width=\"64\" height=\"64\" fill=\"#dbeafe\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"294\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1d4ed8\">?</text></svg>",
     "opsi": [
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"14\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"25\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"36\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"47\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>",
-        "benar": false,
-        "label": "A"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"16\" y=\"14\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"25\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"36\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"47\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"58\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>",
-        "benar": false,
-        "label": "B"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"14\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"25\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"36\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"47\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"58\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>",
-        "benar": false,
-        "label": "C"
-      },
-      {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"14\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"25\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"36\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"47\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"58\" y=\"16\" width=\"7\" height=\"48\" rx=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>",
+        "label": "A",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"45.6,45.6 13.5,37.0 37.0,13.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/></svg>",
         "benar": true,
-        "label": "D"
+        "poin": 5
       },
       {
-        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" width=\"76\" height=\"76\" style=\"display:inline-block;vertical-align:middle;background:#fff;border:1.5px solid #cbd5e1;border-radius:8px;\"><rect x=\"16\" y=\"14\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"25\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"16\" y=\"36\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>",
+        "label": "B",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><circle cx=\"32\" cy=\"32\" r=\"19.2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/></svg>",
         "benar": false,
-        "label": "E"
+        "poin": 0
+      },
+      {
+        "label": "C",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"45.6,45.6 13.5,37.0 37.0,13.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"27\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"27\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"2\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "D",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><polygon points=\"45.6,45.6 13.5,37.0 37.0,13.5\" fill=\"#1e293b\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"1.9\" fill=\"#ffffff\"/><circle cx=\"26\" cy=\"27\" r=\"1.9\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"27\" r=\"1.9\" fill=\"#ffffff\"/><circle cx=\"26\" cy=\"37\" r=\"1.9\" fill=\"#ffffff\"/><circle cx=\"38\" cy=\"37\" r=\"1.9\" fill=\"#ffffff\"/></svg>",
+        "benar": false,
+        "poin": 0
+      },
+      {
+        "label": "E",
+        "teks": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\"><line x1=\"8\" y1=\"56\" x2=\"56\" y2=\"8\" stroke=\"#64748b\" stroke-width=\"1.5\"/><polygon points=\"32.0,51.2 15.4,22.4 48.6,22.4\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"32\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"27\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"26\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/><circle cx=\"38\" cy=\"37\" r=\"1.9\" fill=\"#0f172a\"/></svg>",
+        "benar": false,
+        "poin": 0
       }
     ],
-    "pembahasan": "Jumlah batang bertambah 1 pada tiap langkah (1, 2, 3, 4, 5), dengan orientasi (vertikal/horizontal) dan warna isian (hitam/putih) yang bergantian setiap langkah.",
-    "id": "tiu_gratis_105",
-    "kunci": "D",
-    "mode": "lama"
+    "kunci": "A",
+    "pembahasan": "Pola Bentuk & Titik:: Bentuk tetap segitiga dengan jumlah titik bertambah 1 tiap langkah (1 → 2 → 3 → 4 → 5).\nPola Arsiran & Rotasi:: Arsiran bergeser +1 tiap langkah hingga menjadi abu-abu, rotasi bertambah +30° per kotak.\nPola Penanda Latar:: Penanda menggunakan pola tanpa garis bantu.\nKesimpulan:: Jawaban tepat adalah opsi A (segitiga, 5 titik, abu-abu)."
   }
 ];

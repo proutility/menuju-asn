@@ -11629,7 +11629,7 @@ window._loadScriptOnce = (src) => {
 };
 
 window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
-    const v = '2.9.23';
+    const v = '2.9.29';
     const map = {
         cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
         tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],

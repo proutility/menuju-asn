@@ -1452,7 +1452,7 @@ window.DATA_TWK_GRATIS = [
     "opsi": [
       {
         "label": "A",
-        "teks": "Sikap profesional dalam memisahkan urusan keluarga dari",
+        "teks": "Sikap profesional dalam memisahkan urusan keluarga dari pekerjaan",
         "benar": false,
         "poin": 0
       },
@@ -1996,7 +1996,7 @@ window.DATA_TWK_GRATIS = [
       },
       {
         "label": "E",
-        "teks": "Setiap warga negara berhak atas kebebasan berserikat dan berkumpul secara damai secara berkelanjutan dalam kerangka aturan",
+        "teks": "Setiap warga negara berhak atas kebebasan berserikat dan berkumpul secara damai dalam kerangka aturan",
         "benar": false,
         "poin": 0
       }
