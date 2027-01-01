@@ -1513,7 +1513,7 @@ window.renderTryoutPaketCards = () => {
     const prof = window.currentUserProfile || { tier: 'free', isPaid: false, isAdmin: false };
     const configs = [
         { no: 0, akbarNo: 0, tierAttr: 'free', badgeLeft: 'GRATIS • SEMUA AKUN', badgeRight: 'TRYOUT GRATIS #1', icon: 'fa-laptop-code', iconColor: 'blue', title: 'Tryout Gratis #1 (Simulasi SKD)', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Simulasi Akbar SKD gratis (30 TWK, 35 TIU Penalaran Induktif & Matriks, 45 TKP) dengan evaluasi Passing Grade BKN.', minTierLabel: 'Gratis Semua Akun', buyers: '999+' },
-        { no: 6, akbarNo: 0, isAkbarEvent: true, tierAttr: 'free', badgeLeft: 'EVENT NASIONAL • GRATIS', badgeRight: 'SIMULASI AKBAR', icon: 'fa-trophy', iconColor: 'gold', title: 'Simulasi Akbar Nasional (TO Gratis #2)', sub: '110 Soal • 100 Menit • Kuota 150 Peserta', desc: 'Simulasi TO Akbar Nasional gratis hasil kurasi terbaru sesuai KepmenPANRB 674/2026 (kuota terbatas 150 pendaftar).', minTierLabel: 'Gratis Semua Akun', buyers: '150 Kursi' },
+        { no: 6, akbarNo: 0, isAkbarEvent: true, tierAttr: 'free', badgeLeft: 'EVENT NASIONAL • GRATIS', badgeRight: 'AKBAR NASIONAL #1', icon: 'fa-trophy', iconColor: 'gold', title: 'Tryout Akbar Nasional #1', sub: '110 Soal • 100 Menit • 3 Jan 2027 (19.00–22.00 WIB)', desc: 'Tryout Akbar Nasional #1 gratis hasil kurasi terbaru KepmenPANRB 674/2026 (kuota terbatas 150 pendaftar).', minTierLabel: 'Gratis Semua Akun', buyers: '150 Kursi' },
         { no: 1, akbarNo: 1, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 1', icon: 'fa-fire', iconColor: 'gold', title: 'TO Akbar #1 — SKD HOTS 2026', sub: '110 Soal • 100 Menit • Standar BKN', desc: 'Tryout Akbar ke-1 dengan kombinasi soal HOTS TWK, TIU Penalaran Induktif & Matriks, dan TKP berbobot 1–5.', minTierLabel: 'Paket Bronze', buyers: '620+' },
         { no: 7, akbarNo: 6, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 6', icon: 'fa-shield-alt', iconColor: 'gold', title: 'TO Akbar #6 — Prediksi Kisi-Kisi 674/2026', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-6 terkurasi khusus untuk menguji Penalaran Induktif, Kecukupan Data, Matriks 9 Kotak, dan TWK HOTS.', minTierLabel: 'Paket Bronze', buyers: '310+' },
         { no: 8, akbarNo: 7, tierAttr: 'paid', badgeLeft: 'BRONZE • SILVER • GOLD', badgeRight: 'TO AKBAR 7', icon: 'fa-compass', iconColor: 'gold', title: 'TO Akbar #7 — Simulasi Pemantapan SKD', sub: '110 Soal • 100 Menit • KepmenPANRB 674/2026', desc: 'Paket tambahan ke-7 untuk mengukur konsistensi nilai di atas Passing Grade TWK 65, TIU 80, dan TKP 166.', minTierLabel: 'Paket Bronze', buyers: '285+' },
@@ -2764,7 +2764,7 @@ window.mulaiSingleplayer = async (tipe, paketNo = null, forceMode = null) => {
         const toPool = window.DATA_TRYOUT_AKBAR || [];
         window.currentQuestions = toPool.filter(q => q.paketTo === toNo);
         window.examTimeRemaining = 100 * 60;
-        title = toNo === 6 ? 'Simulasi Akbar Nasional (TO Gratis #2 — 674/2026)' : 'Tryout Gratis #1 (Simulasi SKD 110 Soal)';
+        title = toNo === 6 ? 'Tryout Akbar Nasional #1 (KepmenPANRB 674/2026)' : 'Tryout Gratis #1 (Simulasi SKD 110 Soal)';
         saveId = `to_gratis_${toNo}`;
     } else if (tipe === 'to_akbar') {
         const no = Math.max(1, Math.min(15, Number(paketNo) || 1));
@@ -11650,7 +11650,7 @@ window._loadScriptOnce = (src) => {
 };
 
 window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
-    const v = '2.9.31';
+    const v = '2.9.32';
     const map = {
         cat: [`data_skd_cpns.js?v=${v}`, `data_twk_batch2.js?v=${v}`, `data_tiu_batch2.js?v=${v}`, `data_tkp_batch2.js?v=${v}`],
         tryout: [`data_skd_cpns.js?v=${v}`, `data_tryout_akbar.js?v=${v}`],
@@ -11667,14 +11667,21 @@ window.ensureDataBundleLoaded = async (bundleKey = 'cat') => {
 };
 
 // ==========================================================
-// SIMULASI AKBAR NASIONAL (TO GRATIS #2 • KUOTA 150 PESERTA)
+// TRYOUT AKBAR NASIONAL #1 (TO GRATIS #2 • KUOTA 150 PESERTA)
+// Jadwal: 3 Januari 2027, 19.00–22.00 WIB (UTC+7)
 // Real-time Firestore: cpns_tryout_sessions/simulasi_akbar_to2/registrations/{uid}
 // ==========================================================
 const AKBAR_EVENT_DOC_ID = 'simulasi_akbar_to2';
+const AKBAR_EVENT_TITLE = 'Tryout Akbar Nasional #1';
 const AKBAR_MAX_QUOTA = 150;
+const AKBAR_START_MS = new Date('2027-01-03T19:00:00+07:00').getTime();
+const AKBAR_END_MS = new Date('2027-01-03T22:00:00+07:00').getTime();
+
 window._akbarRegistrations = window._akbarRegistrations || [];
 window._akbarUnsubscribe = window._akbarUnsubscribe || null;
-window._akbarSearchQuery = window._akbarSearchQuery || '';
+window._akbarModalSearch = window._akbarModalSearch || '';
+window._akbarCountdownTimer = window._akbarCountdownTimer || null;
+window._akbarLastPhase = window._akbarLastPhase || null;
 window._akbarLoadedOnce = false;
 
 function akbarEsc(str) {
@@ -11700,6 +11707,32 @@ function akbarFormatTime(ts) {
     return d.toLocaleString('id-ID', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
 }
 
+function akbarGetPhase(nowMs = Date.now()) {
+    if (nowMs < AKBAR_START_MS) return 'upcoming';
+    if (nowMs <= AKBAR_END_MS) return 'live';
+    return 'ended';
+}
+
+function akbarSplitMs(ms) {
+    const totalSec = Math.max(0, Math.floor(ms / 1000));
+    const d = Math.floor(totalSec / 86400);
+    const h = Math.floor((totalSec % 86400) / 3600);
+    const m = Math.floor((totalSec % 3600) / 60);
+    const s = totalSec % 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    return { d: pad(d), h: pad(h), m: pad(m), s: pad(s), dNum: d };
+}
+
+function akbarShortCountdownText(nowMs = Date.now()) {
+    const phase = akbarGetPhase(nowMs);
+    if (phase === 'ended') return 'Event telah selesai (3 Jan 2027)';
+    const diff = akbarSplitMs((phase === 'upcoming' ? AKBAR_START_MS : AKBAR_END_MS) - nowMs);
+    const prefix = phase === 'upcoming' ? 'Mulai dlm' : 'Berakhir dlm';
+    return diff.dNum > 0
+        ? `${prefix} ${diff.dNum}h ${diff.h}:${diff.m}:${diff.s}`
+        : `${prefix} ${diff.h}:${diff.m}:${diff.s}`;
+}
+
 function akbarGetMyRegistration() {
     const uid = window.currentUser?.uid;
     if (!uid) return null;
@@ -11716,7 +11749,62 @@ function akbarAvatarHtml(r) {
     return `<span class="akbar-avatar">${akbarEsc(akbarInitial(r.nama))}</span>`;
 }
 
+function akbarBuildCountdownHtml() {
+    const now = Date.now();
+    const phase = akbarGetPhase(now);
+    if (phase === 'ended') {
+        return `<div class="akbar-countdown-box akbar-cd-ended-banner"><i class="fas fa-flag-checkered"></i> Event Selesai • 3 Januari 2027 (19.00–22.00 WIB)</div>`;
+    }
+    const target = phase === 'upcoming' ? AKBAR_START_MS : AKBAR_END_MS;
+    const t = akbarSplitMs(target - now);
+    const label = phase === 'upcoming'
+        ? '<i class="fas fa-hourglass-half"></i> Hitung Mundur Pelaksanaan'
+        : '<i class="fas fa-broadcast-tower"></i> Sedang Berlangsung • Sisa Waktu';
+    const extraCls = phase === 'live' ? ' akbar-cd-live-banner' : '';
+    return `
+        <div class="akbar-countdown-box${extraCls}" data-akbar-cd-box="1">
+            <div class="akbar-countdown-head">
+                <span>${label}</span>
+                <span><i class="far fa-calendar-alt"></i> 3 Jan 2027 • 19.00–22.00 WIB</span>
+            </div>
+            <div class="akbar-cd-grid">
+                <div class="akbar-cd-unit"><span class="akbar-cd-num" data-akbar-cd="d">${t.d}</span><span class="akbar-cd-lbl">Hari</span></div>
+                <div class="akbar-cd-unit"><span class="akbar-cd-num" data-akbar-cd="h">${t.h}</span><span class="akbar-cd-lbl">Jam</span></div>
+                <div class="akbar-cd-unit"><span class="akbar-cd-num" data-akbar-cd="m">${t.m}</span><span class="akbar-cd-lbl">Menit</span></div>
+                <div class="akbar-cd-unit"><span class="akbar-cd-num" data-akbar-cd="s">${t.s}</span><span class="akbar-cd-lbl">Detik</span></div>
+            </div>
+        </div>
+    `;
+}
+
+function akbarTickCountdown() {
+    const now = Date.now();
+    const phase = akbarGetPhase(now);
+    if (window._akbarLastPhase && window._akbarLastPhase !== phase) {
+        window._akbarLastPhase = phase;
+        window.renderSimulasiAkbarUI();
+        return;
+    }
+    window._akbarLastPhase = phase;
+
+    if (phase !== 'ended') {
+        const t = akbarSplitMs((phase === 'upcoming' ? AKBAR_START_MS : AKBAR_END_MS) - now);
+        document.querySelectorAll('[data-akbar-cd="d"]').forEach(el => { el.textContent = t.d; });
+        document.querySelectorAll('[data-akbar-cd="h"]').forEach(el => { el.textContent = t.h; });
+        document.querySelectorAll('[data-akbar-cd="m"]').forEach(el => { el.textContent = t.m; });
+        document.querySelectorAll('[data-akbar-cd="s"]').forEach(el => { el.textContent = t.s; });
+    }
+    const shortTxt = akbarShortCountdownText(now);
+    document.querySelectorAll('[data-akbar-cd-short="1"]').forEach(el => {
+        el.innerHTML = `<i class="far fa-clock"></i> ${shortTxt}`;
+    });
+}
+
 window.initSimulasiAkbarListener = () => {
+    if (!window._akbarCountdownTimer) {
+        window._akbarLastPhase = akbarGetPhase();
+        window._akbarCountdownTimer = setInterval(akbarTickCountdown, 1000);
+    }
     if (window._akbarUnsubscribe) return;
     try {
         const regCol = collection(db, COLLECTIONS.SESSIONS, AKBAR_EVENT_DOC_ID, 'registrations');
@@ -11737,39 +11825,53 @@ window.initSimulasiAkbarListener = () => {
             window._akbarRegistrations = rows;
             window._akbarLoadedOnce = true;
             window.renderSimulasiAkbarUI();
+            if (document.getElementById('akbarModalRosterList')) {
+                window.renderAkbarModalRosterList();
+            }
         }, (err) => {
-            console.warn('[Simulasi Akbar] Listener warning:', err);
+            console.warn('[Tryout Akbar #1] Listener warning:', err);
         });
     } catch (e) {
-        console.warn('[Simulasi Akbar] Init gagal:', e);
+        console.warn('[Tryout Akbar #1] Init gagal:', e);
     }
 };
 
-window.buildAkbarHeroHtml = (compact = false) => {
+window.buildAkbarHeroHtml = () => {
     const list = window._akbarRegistrations || [];
     const count = list.length;
     const remain = Math.max(0, AKBAR_MAX_QUOTA - count);
     const pct = Math.min(100, Math.round((count / AKBAR_MAX_QUOTA) * 100));
     const isFull = count >= AKBAR_MAX_QUOTA;
+    const phase = akbarGetPhase();
     const myReg = akbarGetMyRegistration();
+    const isAdmin = Boolean(window.currentUserProfile?.isAdmin || window.currentUserProfile?.isPartner);
 
-    const statusPill = myReg
-        ? `<span class="akbar-pill registered"><i class="fas fa-check-circle"></i> Terdaftar (#${myReg.rankNo})</span>`
-        : (isFull
-            ? `<span class="akbar-pill full"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</span>`
-            : `<span class="akbar-pill live"><span class="akbar-live-dot"></span> Pendaftaran Dibuka • Sisa ${remain} Kursi</span>`);
-
-    const ctaMain = myReg
-        ? `<button type="button" class="akbar-btn-primary start" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-play"></i> Mulai Simulasi TO Akbar</button>`
-        : (isFull
-            ? `<button type="button" class="akbar-btn-primary" disabled><i class="fas fa-lock"></i> Kuota Penuh (150/150)</button>`
-            : `<button type="button" class="akbar-btn-primary" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (Kuota 150)</button>`);
-
-    const ctaSecondary = compact
-        ? `<button type="button" class="akbar-btn-ghost" onclick="window.switchAppView('simulasi-akbar')"><i class="fas fa-users"></i> Lihat Semua Peserta (${count})</button>`
+    const statusPill = phase === 'ended'
+        ? `<span class="akbar-pill full"><i class="fas fa-flag-checkered"></i> Event Selesai</span>`
         : (myReg
-            ? `<button type="button" class="akbar-btn-ghost danger" onclick="window.batalDaftarSimulasiAkbar()"><i class="fas fa-times-circle"></i> Batal Daftar</button>`
-            : `<button type="button" class="akbar-btn-ghost" onclick="document.getElementById('akbarRosterSection')?.scrollIntoView({behavior:'smooth'})"><i class="fas fa-list"></i> Daftar Peserta (${count})</button>`);
+            ? `<span class="akbar-pill registered"><i class="fas fa-check-circle"></i> Terdaftar (#${myReg.rankNo})</span>`
+            : (isFull
+                ? `<span class="akbar-pill full"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</span>`
+                : `<span class="akbar-pill live"><span class="akbar-live-dot"></span> Pendaftaran Dibuka • Sisa ${remain} Kursi</span>`));
+
+    let ctaMain = '';
+    if (phase === 'live' && (myReg || isAdmin)) {
+        ctaMain = `<button type="button" class="akbar-btn-primary start" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-play"></i> Mulai Tryout Akbar Sekarang</button>`;
+    } else if (myReg) {
+        ctaMain = phase === 'upcoming'
+            ? `<button type="button" class="akbar-btn-primary start" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-check-circle"></i> Terdaftar (#${myReg.rankNo}) • Menunggu Jadwal</button>`
+            : `<button type="button" class="akbar-btn-primary" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-flag-checkered"></i> ${isAdmin ? 'Buka Soal (Admin)' : 'Event Selesai'}</button>`;
+    } else if (phase === 'ended') {
+        ctaMain = `<button type="button" class="akbar-btn-primary" disabled><i class="fas fa-flag-checkered"></i> Pendaftaran Ditutup</button>`;
+    } else if (isFull) {
+        ctaMain = `<button type="button" class="akbar-btn-primary" disabled><i class="fas fa-lock"></i> Kuota Penuh (150/150)</button>`;
+    } else {
+        ctaMain = `<button type="button" class="akbar-btn-primary" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (Kuota 150)</button>`;
+    }
+
+    const ctaSecondary = myReg
+        ? `<button type="button" class="akbar-btn-ghost danger" onclick="window.batalDaftarSimulasiAkbar()"><i class="fas fa-times-circle"></i> Batal Daftar</button>`
+        : `<button type="button" class="akbar-btn-ghost" onclick="window.bukaModalPesertaAkbar()"><i class="fas fa-users"></i> Lihat Peserta (${count})</button>`;
 
     const previewItems = list.slice(0, 6);
     const previewHtml = previewItems.length
@@ -11782,17 +11884,18 @@ window.buildAkbarHeroHtml = (compact = false) => {
                     <div class="akbar-reg-sub">${akbarEsc(r.instansi)}</div>
                 </div>
             </div>`).join('')
-        : `<div class="akbar-empty-preview"><i class="fas fa-sparkles" style="color:#fbbf24;font-size:1.1rem;display:block;margin-bottom:6px;"></i>Belum ada pendaftar. Jadilah peserta <strong>#1</strong>!</div>`;
+        : `<div class="akbar-empty-preview"><i class="fas fa-trophy" style="color:#fbbf24;font-size:1.15rem;display:block;margin-bottom:6px;"></i>Belum ada pendaftar. Jadilah peserta <strong>#1</strong>!</div>`;
 
     return `
         <div class="akbar-hero-card">
             <div class="akbar-hero-left" style="position:relative;z-index:1;">
                 <div class="akbar-badges">
-                    <span class="akbar-pill gold"><i class="fas fa-trophy"></i> TO GRATIS #2 • AKBAR NASIONAL</span>
+                    <span class="akbar-pill gold"><i class="fas fa-trophy"></i> EVENT NASIONAL • GRATIS</span>
                     ${statusPill}
                 </div>
-                <h3>Simulasi TO Akbar Nasional SKD 2026</h3>
-                <p>Pindah fokus sekarang! Uji kesiapan menghadapi <strong>110 soal kurasi terbaru KepmenPANRB 674/2026</strong> bersama hingga 150 peserta pendaftar resmi secara gratis.</p>
+                <h3>${AKBAR_EVENT_TITLE}</h3>
+                <p>Uji kesiapan menghadapi <strong>110 soal kurasi terbaru KepmenPANRB 674/2026</strong> bersama hingga 150 peserta pendaftar resmi secara gratis.</p>
+                ${akbarBuildCountdownHtml()}
                 <div class="akbar-meta-row">
                     <span class="akbar-meta-chip"><i class="fas fa-file-alt"></i> 110 Soal (30 TWK • 35 TIU • 45 TKP)</span>
                     <span class="akbar-meta-chip"><i class="fas fa-clock"></i> 100 Menit</span>
@@ -11815,7 +11918,9 @@ window.buildAkbarHeroHtml = (compact = false) => {
             <div class="akbar-hero-right">
                 <div class="akbar-reg-box-head">
                     <span><i class="fas fa-user-check"></i> Peserta Terdaftar (${count}/${AKBAR_MAX_QUOTA})</span>
-                    ${count > 6 ? `<button type="button" onclick="window.switchAppView('simulasi-akbar')" style="background:none;border:none;color:#fbbf24;font-size:0.74rem;font-weight:800;cursor:pointer;text-decoration:underline;">+${count - 6} lainnya</button>` : ''}
+                    <button type="button" onclick="window.bukaModalPesertaAkbar()" style="background:none;border:none;color:#fbbf24;font-size:0.74rem;font-weight:800;cursor:pointer;text-decoration:underline;">
+                        ${count > 6 ? `Selengkapnya (+${count - 6})` : 'Lihat Selengkapnya'}
+                    </button>
                 </div>
                 <div class="akbar-reg-preview-list">
                     ${previewHtml}
@@ -11830,35 +11935,44 @@ window.buildAkbarTryoutCardHtml = (c) => {
     const count = list.length;
     const pct = Math.min(100, Math.round((count / AKBAR_MAX_QUOTA) * 100));
     const isFull = count >= AKBAR_MAX_QUOTA;
+    const phase = akbarGetPhase();
     const myReg = akbarGetMyRegistration();
     const preview = list.slice(0, 4);
     const chipsHtml = preview.length
         ? preview.map((r, i) => `<span class="akbar-name-chip">#${i + 1} ${akbarEsc(r.nama.split(' ')[0])}</span>`).join('')
-            + (count > 4 ? `<button type="button" class="akbar-more-link" onclick="window.switchAppView('simulasi-akbar')">+${count - 4} lainnya</button>` : '')
+            + `<button type="button" class="akbar-more-link" onclick="window.bukaModalPesertaAkbar()">${count > 4 ? `+${count - 4} lainnya` : 'Lihat semua'}</button>`
         : `<span style="font-size:0.7rem;color:#64748b;">Belum ada pendaftar — yuk jadi #1!</span>`;
 
-    const ctaHtml = myReg
-        ? `<button class="btn-card free-cta" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-play"></i> Mulai Simulasi (#${myReg.rankNo})</button>`
-        : (isFull
-            ? `<button class="btn-card" disabled style="background:#cbd5e1;color:#475569;cursor:not-allowed;"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</button>`
-            : `<button class="btn-card" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (${count}/150)</button>`);
+    let ctaHtml = '';
+    if (myReg && phase === 'live') {
+        ctaHtml = `<button class="btn-card free-cta" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-play"></i> Mulai Sekarang (#${myReg.rankNo})</button>`;
+    } else if (myReg) {
+        ctaHtml = `<button class="btn-card free-cta" onclick="window.mulaiSimulasiAkbar()"><i class="fas fa-check-circle"></i> Terdaftar (#${myReg.rankNo})</button>`;
+    } else if (phase === 'ended') {
+        ctaHtml = `<button class="btn-card" disabled style="background:#cbd5e1;color:#475569;cursor:not-allowed;"><i class="fas fa-flag-checkered"></i> Event Selesai</button>`;
+    } else if (isFull) {
+        ctaHtml = `<button class="btn-card" disabled style="background:#cbd5e1;color:#475569;cursor:not-allowed;"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</button>`;
+    } else {
+        ctaHtml = `<button class="btn-card" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (${count}/150)</button>`;
+    }
 
     return `
         <div class="card-mode packet-card free gold-border" data-tier="free" style="border:2px solid #f59e0b;">
             <div>
                 <div class="packet-badges">
                     <span class="badge-access free" style="background:#fef3c7;color:#92400e;border:1px solid #fbbf24;"><i class="fas fa-trophy"></i> EVENT NASIONAL</span>
-                    <span class="badge-cat">TO GRATIS #2</span>
+                    <span class="badge-cat">AKBAR #1</span>
                     <span class="pkg-buyer-pill" style="margin-left:auto;background:#fff7ed;color:#c2410c;"><i class="fas fa-users"></i> ${count}/${AKBAR_MAX_QUOTA}</span>
                 </div>
                 <div class="card-mode-header" style="margin-bottom:4px;">
                     <div class="mode-icon gold"><i class="fas fa-trophy"></i></div>
                     <div>
-                        <h3>Simulasi Akbar Nasional</h3>
-                        <span style="font-size:0.75rem; color:#64748b; font-weight:700;">110 Soal • 100 Menit • Gratis Kuota 150</span>
+                        <h3>${AKBAR_EVENT_TITLE}</h3>
+                        <span style="font-size:0.74rem; color:#64748b; font-weight:700;">110 Soal • 100 Menit • 3 Jan 2027</span>
                     </div>
                 </div>
                 <div class="akbar-card-inline">
+                    <div class="akbar-card-cd-line" data-akbar-cd-short="1"><i class="far fa-clock"></i> ${akbarShortCountdownText()}</div>
                     <div class="akbar-card-quota-row">
                         <span>Pendaftar Terdaftar</span>
                         <span>${count} / ${AKBAR_MAX_QUOTA}</span>
@@ -11869,24 +11983,24 @@ window.buildAkbarTryoutCardHtml = (c) => {
             </div>
             <div style="display:flex;flex-direction:column;gap:6px;">
                 ${ctaHtml}
-                <button type="button" onclick="window.switchAppView('simulasi-akbar')" style="background:none;border:none;color:#1d4ed8;font-size:0.76rem;font-weight:800;cursor:pointer;padding:2px 0;">
-                    <i class="fas fa-list"></i> Lihat Daftar Lengkap Peserta
+                <button type="button" onclick="window.bukaModalPesertaAkbar()" style="background:none;border:none;color:#1d4ed8;font-size:0.76rem;font-weight:800;cursor:pointer;padding:2px 0;">
+                    <i class="fas fa-users"></i> Lihat Selengkapnya Peserta
                 </button>
             </div>
         </div>
     `;
 };
 
-window.onAkbarSearchChange = (val) => {
-    window._akbarSearchQuery = String(val || '');
-    window.renderAkbarRosterOnly();
+window.onAkbarModalSearch = (val) => {
+    window._akbarModalSearch = String(val || '');
+    window.renderAkbarModalRosterList();
 };
 
-window.renderAkbarRosterOnly = () => {
-    const grid = document.getElementById('akbarRosterGrid');
-    if (!grid) return;
+window.renderAkbarModalRosterList = () => {
+    const box = document.getElementById('akbarModalRosterList');
+    if (!box) return;
     const list = window._akbarRegistrations || [];
-    const q = String(window._akbarSearchQuery || '').trim().toLowerCase();
+    const q = String(window._akbarModalSearch || '').trim().toLowerCase();
     const isAdmin = Boolean(window.currentUserProfile?.isAdmin || window.currentUserProfile?.isPartner);
     const myUid = window.currentUser?.uid || '';
 
@@ -11896,13 +12010,13 @@ window.renderAkbarRosterOnly = () => {
         : indexed;
 
     if (!filtered.length) {
-        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:28px 12px;color:#64748b;font-size:0.86rem;">
-            ${list.length ? 'Tidak ada peserta yang cocok dengan pencarian.' : 'Belum ada peserta terdaftar. Klik tombol <strong>Daftar Gratis (Kuota 150)</strong> di atas!'}
+        box.innerHTML = `<div style="text-align:center;padding:24px 10px;color:#64748b;font-size:0.86rem;">
+            ${list.length ? 'Tidak ada peserta yang cocok dengan pencarian.' : 'Belum ada peserta terdaftar. Jadilah peserta <strong>#1</strong>!'}
         </div>`;
         return;
     }
 
-    grid.innerHTML = filtered.map(r => `
+    box.innerHTML = filtered.map(r => `
         <div class="akbar-roster-card${r.uid === myUid ? ' me' : ''}">
             <span class="akbar-roster-num">#${r.rankNo}</span>
             ${akbarAvatarHtml(r)}
@@ -11916,19 +12030,30 @@ window.renderAkbarRosterOnly = () => {
     `).join('');
 };
 
-window.renderSimulasiAkbarUI = () => {
+window.bukaModalPesertaAkbar = () => {
+    window._akbarModalSearch = '';
     const count = (window._akbarRegistrations || []).length;
-    const badge = document.getElementById('sidebarAkbarQuotaBadge');
-    if (badge) {
-        badge.textContent = `${count}/${AKBAR_MAX_QUOTA}`;
-        badge.style.background = count >= AKBAR_MAX_QUOTA
-            ? '#64748b'
-            : 'linear-gradient(135deg,#ef4444,#f97316)';
-    }
+    Swal.fire({
+        title: `Peserta ${AKBAR_EVENT_TITLE} (${count}/${AKBAR_MAX_QUOTA})`,
+        width: 580,
+        html: `
+            <p style="font-size:0.8rem;color:#64748b;margin:0 0 10px;">Jadwal Pelaksanaan: <strong>3 Januari 2027 • 19.00–22.00 WIB</strong></p>
+            <input type="text" class="akbar-modal-search" placeholder="Cari nama, instansi target, atau nomor urut..." oninput="window.onAkbarModalSearch(this.value)" />
+            <div id="akbarModalRosterList" class="akbar-modal-roster"></div>
+        `,
+        showCloseButton: true,
+        confirmButtonText: 'Tutup',
+        confirmButtonColor: '#0f2847',
+        didOpen: () => {
+            window.renderAkbarModalRosterList();
+        }
+    });
+};
 
+window.renderSimulasiAkbarUI = () => {
     const berandaSlot = document.getElementById('akbarSpotlightBeranda');
     if (berandaSlot) {
-        berandaSlot.innerHTML = window.buildAkbarHeroHtml(true);
+        berandaSlot.innerHTML = window.buildAkbarHeroHtml();
     }
 
     const dedicated = document.getElementById('akbarDedicatedContainer');
@@ -11936,20 +12061,12 @@ window.renderSimulasiAkbarUI = () => {
         dedicated.innerHTML = `
             <div class="view-banner navy" style="margin-bottom:16px;">
                 <div>
-                    <h2><i class="fas fa-trophy" style="color:#fbbf24;"></i> Simulasi Akbar Nasional (TO Gratis #2)</h2>
-                    <p>Event simulasi penuh 110 soal SKD standar KepmenPANRB 674/2026 terbuka gratis untuk 150 pendaftar pertama.</p>
+                    <h2><i class="fas fa-trophy" style="color:#fbbf24;"></i> ${AKBAR_EVENT_TITLE}</h2>
+                    <p>Pelaksanaan: <strong>3 Januari 2027 pukul 19.00–22.00 WIB</strong> • 110 soal SKD KepmenPANRB 674/2026 gratis untuk 150 pendaftar pertama.</p>
                 </div>
             </div>
-            ${window.buildAkbarHeroHtml(false)}
-            <div class="akbar-list-panel" id="akbarRosterSection">
-                <div class="akbar-list-toolbar">
-                    <h4><i class="fas fa-users" style="color:#2563eb;"></i> Daftar Peserta Terdaftar (${count} / ${AKBAR_MAX_QUOTA})</h4>
-                    <input type="text" class="akbar-search-input" placeholder="Cari nama atau instansi target..." value="${akbarEsc(window._akbarSearchQuery)}" oninput="window.onAkbarSearchChange(this.value)" />
-                </div>
-                <div class="akbar-roster-grid" id="akbarRosterGrid"></div>
-            </div>
+            ${window.buildAkbarHeroHtml()}
         `;
-        window.renderAkbarRosterOnly();
     }
 
     const tryoutView = document.getElementById('view-tryout');
@@ -11959,12 +12076,16 @@ window.renderSimulasiAkbarUI = () => {
 };
 
 window.daftarSimulasiAkbar = async () => {
+    if (akbarGetPhase() === 'ended') {
+        return Swal.fire('Pendaftaran Ditutup', `${AKBAR_EVENT_TITLE} pada 3 Januari 2027 (19.00–22.00 WIB) telah berakhir.`, 'info');
+    }
+
     const user = window.currentUser;
     if (!user) {
         const res = await Swal.fire({
             icon: 'info',
             title: 'Login Diperlukan',
-            text: 'Silakan masuk menggunakan akun Google terlebih dahulu untuk mengamankan kursi Simulasi Akbar Nasional (Gratis).',
+            text: `Silakan masuk menggunakan akun Google terlebih dahulu untuk mengamankan kursi ${AKBAR_EVENT_TITLE} (Gratis).`,
             showCancelButton: true,
             confirmButtonText: 'Masuk dengan Google',
             cancelButtonText: 'Nanti'
@@ -11977,14 +12098,7 @@ window.daftarSimulasiAkbar = async () => {
 
     const myReg = akbarGetMyRegistration();
     if (myReg) {
-        return Swal.fire({
-            icon: 'success',
-            title: `Sudah Terdaftar (#${myReg.rankNo})`,
-            text: 'Kamu sudah terdaftar pada Simulasi Akbar Nasional. Siap mulai mengerjakan?',
-            showCancelButton: true,
-            confirmButtonText: 'Mulai Simulasi',
-            cancelButtonText: 'Tutup'
-        }).then(r => { if (r.isConfirmed) window.mulaiSimulasiAkbar(); });
+        return window.mulaiSimulasiAkbar();
     }
 
     const prof = window.currentUserProfile || {};
@@ -11992,9 +12106,9 @@ window.daftarSimulasiAkbar = async () => {
     const defaultInst = (prof.tujuanInstansi || '').trim();
 
     const formRes = await Swal.fire({
-        title: 'Daftar Simulasi Akbar Nasional',
+        title: `Daftar ${AKBAR_EVENT_TITLE}`,
         html: `
-            <p style="font-size:0.86rem;color:#475569;margin-bottom:12px;">Gratis khusus <strong>150 pendaftar pertama</strong> (TO Gratis #2 • 110 Soal • 100 Menit). Nama dan instansi target akan tampil di daftar peserta.</p>
+            <p style="font-size:0.84rem;color:#475569;margin-bottom:12px;">Pelaksanaan: <strong>3 Januari 2027 • 19.00–22.00 WIB</strong><br/>Gratis khusus <strong>150 pendaftar pertama</strong> (110 Soal • 100 Menit).</p>
             <div style="text-align:left;margin-bottom:10px;">
                 <label style="font-size:0.78rem;font-weight:700;color:#0f172a;display:block;margin-bottom:4px;">Nama Lengkap / Panggilan</label>
                 <input id="swalAkbarNama" class="swal2-input" style="margin:0;width:100%;box-sizing:border-box;" value="${akbarEsc(defaultName)}" maxlength="48" placeholder="Contoh: Budi Santoso" />
@@ -12027,7 +12141,7 @@ window.daftarSimulasiAkbar = async () => {
         const snap = await getDocs(regCol);
         const already = snap.docs.some(d => d.id === user.uid);
         if (!already && snap.size >= AKBAR_MAX_QUOTA) {
-            return Swal.fire('Kuota Penuh', 'Mohon maaf, kuota 150 peserta Simulasi Akbar Nasional sudah terpenuhi.', 'warning');
+            return Swal.fire('Kuota Penuh', `Mohon maaf, kuota 150 peserta ${AKBAR_EVENT_TITLE} sudah terpenuhi.`, 'warning');
         }
         await setDoc(doc(db, COLLECTIONS.SESSIONS, AKBAR_EVENT_DOC_ID, 'registrations', user.uid), {
             uid: user.uid,
@@ -12041,19 +12155,17 @@ window.daftarSimulasiAkbar = async () => {
         const okRes = await Swal.fire({
             icon: 'success',
             title: 'Pendaftaran Berhasil!',
-            html: `Selamat <strong>${akbarEsc(formRes.value.nama)}</strong>, kamu resmi terdaftar sebagai peserta <strong>#${newRank}</strong> dari ${AKBAR_MAX_QUOTA}!`,
+            html: `Selamat <strong>${akbarEsc(formRes.value.nama)}</strong>, kamu resmi terdaftar sebagai peserta <strong>#${newRank}</strong> dari ${AKBAR_MAX_QUOTA}.<br/><span style="font-size:0.84rem;color:#475569;">Akses ujian dibuka otomatis pada <strong>3 Januari 2027 pukul 19.00–22.00 WIB</strong>.</span>`,
             showCancelButton: true,
-            confirmButtonText: 'Mulai Simulasi Sekarang',
-            cancelButtonText: 'Lihat Daftar Peserta',
-            confirmButtonColor: '#16a34a'
+            confirmButtonText: 'Lihat Daftar Peserta',
+            cancelButtonText: 'Siap!',
+            confirmButtonColor: '#0f2847'
         });
         if (okRes.isConfirmed) {
-            window.mulaiSimulasiAkbar();
-        } else {
-            window.switchAppView('simulasi-akbar');
+            window.bukaModalPesertaAkbar();
         }
     } catch (e) {
-        console.error('[Simulasi Akbar] Gagal daftar:', e);
+        console.error('[Tryout Akbar #1] Gagal daftar:', e);
         Swal.fire('Gagal Mendaftar', 'Terjadi kendala koneksi ke server. Silakan coba beberapa saat lagi.', 'error');
     }
 };
@@ -12064,7 +12176,7 @@ window.batalDaftarSimulasiAkbar = async () => {
     const res = await Swal.fire({
         icon: 'warning',
         title: 'Batalkan Pendaftaran?',
-        text: 'Kursimu di Simulasi Akbar Nasional akan dilepas dan bisa diisi peserta lain.',
+        text: `Kursimu di ${AKBAR_EVENT_TITLE} akan dilepas dan bisa diisi peserta lain.`,
         showCancelButton: true,
         confirmButtonText: 'Ya, Batalkan',
         cancelButtonText: 'Tidak',
@@ -12075,7 +12187,7 @@ window.batalDaftarSimulasiAkbar = async () => {
         await deleteDoc(doc(db, COLLECTIONS.SESSIONS, AKBAR_EVENT_DOC_ID, 'registrations', user.uid));
         Swal.fire('Dibatalkan', 'Pendaftaran kamu telah dibatalkan.', 'success');
     } catch (e) {
-        console.error('[Simulasi Akbar] Gagal batal:', e);
+        console.error('[Tryout Akbar #1] Gagal batal:', e);
         Swal.fire('Gagal', 'Tidak dapat membatalkan saat ini.', 'error');
     }
 };
@@ -12085,7 +12197,7 @@ window.hapusPesertaAkbarAdmin = async (uid, nama) => {
     const res = await Swal.fire({
         icon: 'warning',
         title: 'Hapus Peserta?',
-        text: `Keluarkan ${nama} dari daftar Simulasi Akbar Nasional?`,
+        text: `Keluarkan ${nama} dari daftar ${AKBAR_EVENT_TITLE}?`,
         showCancelButton: true,
         confirmButtonText: 'Hapus',
         confirmButtonColor: '#ef4444'
@@ -12099,9 +12211,28 @@ window.hapusPesertaAkbarAdmin = async (uid, nama) => {
 };
 
 window.mulaiSimulasiAkbar = () => {
+    const isAdmin = Boolean(window.currentUserProfile?.isAdmin || window.currentUserProfile?.isPartner);
+    const phase = akbarGetPhase();
     const myReg = akbarGetMyRegistration();
-    if (!myReg) {
+
+    if (!myReg && !isAdmin) {
         return window.daftarSimulasiAkbar();
+    }
+    if (phase === 'upcoming') {
+        return Swal.fire({
+            icon: 'info',
+            title: myReg ? `Kamu Sudah Terdaftar (#${myReg.rankNo})!` : AKBAR_EVENT_TITLE,
+            html: `${AKBAR_EVENT_TITLE} akan dilaksanakan pada:<br/><strong>3 Januari 2027 • Pukul 19.00–22.00 WIB</strong><br/><span style="font-size:0.86rem;color:#475569;">${akbarShortCountdownText()}</span>`,
+            showCancelButton: isAdmin,
+            confirmButtonText: isAdmin ? 'Uji Coba Sekarang (Admin)' : 'Siap, Mengerti!',
+            cancelButtonText: 'Tutup',
+            confirmButtonColor: isAdmin ? '#16a34a' : '#0f2847'
+        }).then(r => {
+            if (isAdmin && r.isConfirmed) window.mulaiSingleplayer('to_gratis', 6);
+        });
+    }
+    if (phase === 'ended' && !isAdmin) {
+        return Swal.fire('Event Selesai', `${AKBAR_EVENT_TITLE} (3 Januari 2027, 19.00–22.00 WIB) telah selesai dilaksanakan.`, 'info');
     }
     window.mulaiSingleplayer('to_gratis', 6);
 };

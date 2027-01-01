@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.31">
+    <link rel="stylesheet" href="style.css?v=2.9.32">
 </head>
 <body>
 
@@ -516,8 +516,7 @@
                     <span class="sidebar-count-pill">16</span>
                 </button>
                 <button class="sidebar-item sidebar-akbar-item" data-view="simulasi-akbar" onclick="window.switchAppView('simulasi-akbar')">
-                    <i class="fas fa-trophy" style="color:#f59e0b;"></i><span>Simulasi Akbar Nasional</span>
-                    <span class="sidebar-badge" id="sidebarAkbarQuotaBadge" style="background:linear-gradient(135deg,#ef4444,#f97316); color:#fff;">0/150</span>
+                    <i class="fas fa-trophy" style="color:#f59e0b;"></i><span>Tryout Akbar Nasional #1</span>
                 </button>
                 <button class="sidebar-item" data-view="cbt" onclick="window.switchAppView('cbt')">
                     <i class="fas fa-users"></i><span>CBT Arena</span>
@@ -577,7 +576,7 @@
                 </button>
             </div>
             <div class="sidebar-exec-footer">
-                <span class="sidebar-ver-pill">v2.9.31</span>
+                <span class="sidebar-ver-pill">v2.9.32</span>
                 <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
                     <i class="fas fa-broom"></i> Bersihkan Cache
                 </button>
@@ -2093,17 +2092,17 @@
     </footer>
 
     <!-- SCRIPTS: Hanya muat paket gratis & core di awal; bank soal besar di-lazy-load on-demand -->
-    <script src="data_twk_gratis.js?v=2.9.31"></script>
-    <script src="data_tiu_gratis.js?v=2.9.31"></script>
-    <script src="data_tkp_gratis.js?v=2.9.31"></script>
-    <script src="studi_visuals.js?v=2.9.31"></script>
-    <script type="module" src="app.js?v=2.9.31"></script>
+    <script src="data_twk_gratis.js?v=2.9.32"></script>
+    <script src="data_tiu_gratis.js?v=2.9.32"></script>
+    <script src="data_tkp_gratis.js?v=2.9.32"></script>
+    <script src="studi_visuals.js?v=2.9.32"></script>
+    <script type="module" src="app.js?v=2.9.32"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.31')
+                navigator.serviceWorker.register('./sw.js?v=2.9.32')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });
