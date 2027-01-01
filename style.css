@@ -7343,9 +7343,31 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
     color: #0f172a;
 }
 .akbar-pill.live {
-    background: rgba(239, 68, 68, 0.22);
-    color: #fecaca;
-    border: 1px solid rgba(248, 113, 113, 0.55);
+    background: rgba(239, 68, 68, 0.30);
+    color: #fff1f2;
+    border: 1.5px solid rgba(252, 165, 165, 0.85);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.65);
+    animation: akbarLivePillPulse 1.55s ease-in-out infinite;
+}
+.akbar-pill-blink {
+    color: #fde047;
+    animation: akbarTextBlink 1.35s ease-in-out infinite;
+}
+@keyframes akbarLivePillPulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.62), 0 0 10px rgba(239, 68, 68, 0.3);
+        border-color: rgba(252, 165, 165, 0.9);
+    }
+    50% {
+        transform: scale(1.045);
+        box-shadow: 0 0 0 7px rgba(239, 68, 68, 0), 0 0 16px rgba(248, 113, 113, 0.55);
+        border-color: #fde047;
+    }
+}
+@keyframes akbarTextBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
 }
 .akbar-pill.full {
     background: rgba(148, 163, 184, 0.28);
@@ -7358,16 +7380,19 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
     border: 1px solid rgba(74, 222, 128, 0.55);
 }
 .akbar-live-dot {
-    width: 7px;
-    height: 7px;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
-    background: #ef4444;
+    background: #ff4d4f;
     display: inline-block;
-    animation: akbarPulse 1.4s infinite;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0.9);
+    animation: akbarPulse 1.2s ease-in-out infinite;
 }
 @keyframes akbarPulse {
-    0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.35); opacity: 0.55; }
+    0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(255, 77, 79, 0.85); }
+    65% { transform: scale(1.22); opacity: 0.9; box-shadow: 0 0 0 6px rgba(255, 77, 79, 0); }
+    100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(255, 77, 79, 0); }
 }
 .akbar-hero-left h3 {
     margin: 0 0 6px;
@@ -7411,6 +7436,14 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
     margin-bottom: 6px;
     color: #fef3c7;
 }
+.akbar-quota-remain {
+    color: #fde047;
+    animation: akbarRemainPulse 1.4s ease-in-out infinite;
+}
+@keyframes akbarRemainPulse {
+    0%, 100% { opacity: 1; text-shadow: 0 0 8px rgba(253, 224, 71, 0.45); }
+    50% { opacity: 0.62; text-shadow: 0 0 2px rgba(253, 224, 71, 0.15); }
+}
 .akbar-quota-track {
     width: 100%;
     height: 10px;
@@ -7448,6 +7481,51 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
 .akbar-btn-primary:hover:not(:disabled) {
     transform: translateY(-1px);
     box-shadow: 0 8px 20px rgba(245, 158, 11, 0.45);
+}
+.akbar-cta-pulse {
+    position: relative;
+    overflow: hidden;
+    animation: akbarCtaHeartbeat 1.8s ease-in-out infinite;
+}
+.akbar-cta-pulse::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+    transform: skewX(-22deg);
+    animation: akbarCtaSheen 2.8s ease-in-out infinite;
+    pointer-events: none;
+}
+.akbar-cta-pulse:hover:not(:disabled) {
+    animation-play-state: paused;
+    transform: translateY(-2px) scale(1.03);
+}
+@keyframes akbarCtaHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 6px 18px rgba(245, 158, 11, 0.45), 0 0 0 0 rgba(251, 191, 36, 0.65);
+    }
+    50% {
+        transform: scale(1.045);
+        box-shadow: 0 10px 24px rgba(245, 158, 11, 0.65), 0 0 0 9px rgba(251, 191, 36, 0);
+    }
+}
+@keyframes akbarCtaSheen {
+    0% { left: -120%; }
+    45%, 100% { left: 160%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .akbar-pill.live,
+    .akbar-pill-blink,
+    .akbar-live-dot,
+    .akbar-quota-remain,
+    .akbar-cta-pulse,
+    .akbar-cta-pulse::after {
+        animation: none !important;
+    }
 }
 .akbar-btn-primary.start {
     background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);

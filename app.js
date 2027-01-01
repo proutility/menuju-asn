@@ -11894,7 +11894,7 @@ window.buildAkbarHeroHtml = () => {
             ? `<span class="akbar-pill registered"><i class="fas fa-check-circle"></i> Terdaftar (#${myReg.rankNo})</span>`
             : (isFull
                 ? `<span class="akbar-pill full"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</span>`
-                : `<span class="akbar-pill live"><span class="akbar-live-dot"></span> Pendaftaran Dibuka • Sisa ${remain} Kursi</span>`));
+                : `<span class="akbar-pill live"><span class="akbar-live-dot"></span> Pendaftaran Dibuka • <span class="akbar-pill-blink">Sisa ${remain} Kursi</span></span>`));
 
     let ctaMain = '';
     if (phase === 'live' && (myReg || isAdmin)) {
@@ -11908,7 +11908,7 @@ window.buildAkbarHeroHtml = () => {
     } else if (isFull) {
         ctaMain = `<button type="button" class="akbar-btn-primary" disabled><i class="fas fa-lock"></i> Kuota Penuh (150/150)</button>`;
     } else {
-        ctaMain = `<button type="button" class="akbar-btn-primary" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (Kuota 150)</button>`;
+        ctaMain = `<button type="button" class="akbar-btn-primary akbar-cta-pulse" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (Kuota 150)</button>`;
     }
 
     const ctaSecondary = myReg
@@ -11946,7 +11946,7 @@ window.buildAkbarHeroHtml = () => {
                 <div class="akbar-quota-wrap">
                     <div class="akbar-quota-labels">
                         <span><i class="fas fa-users"></i> Kuota Terisi: ${count} / ${AKBAR_MAX_QUOTA} Peserta</span>
-                        <span>${isFull ? 'PENUH' : `Sisa ${remain} Kursi`} (${pct}%)</span>
+                        <span class="${isFull ? '' : 'akbar-quota-remain'}">${isFull ? 'PENUH' : `Sisa ${remain} Kursi`} (${pct}%)</span>
                     </div>
                     <div class="akbar-quota-track">
                         <div class="akbar-quota-fill" style="width:${pct}%"></div>
@@ -11995,7 +11995,7 @@ window.buildAkbarTryoutCardHtml = (c) => {
     } else if (isFull) {
         ctaHtml = `<button class="btn-card" disabled style="background:#cbd5e1;color:#475569;cursor:not-allowed;"><i class="fas fa-ban"></i> Kuota Penuh (150/150)</button>`;
     } else {
-        ctaHtml = `<button class="btn-card" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (${count}/150)</button>`;
+        ctaHtml = `<button class="btn-card akbar-cta-pulse" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;" onclick="window.daftarSimulasiAkbar()"><i class="fas fa-user-plus"></i> Daftar Gratis (${count}/150)</button>`;
     }
 
     return `
