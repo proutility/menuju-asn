@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.9.36">
+    <link rel="stylesheet" href="style.css?v=2.9.37">
 </head>
 <body>
 
@@ -576,7 +576,7 @@
                 </button>
             </div>
             <div class="sidebar-exec-footer">
-                <span class="sidebar-ver-pill">v2.9.36</span>
+                <span class="sidebar-ver-pill">v2.9.37</span>
                 <button type="button" class="sidebar-clearcache-btn" onclick="window.clearAppCacheAndReload()" title="Bersihkan cache aplikasi jika tampilan belum terbaru">
                     <i class="fas fa-broom"></i> Bersihkan Cache
                 </button>
@@ -1967,7 +1967,8 @@
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('beranda'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-home"></i><span>Beranda</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('cat'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-laptop-code"></i><span>Simulasi CAT</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('tryout'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-clipboard-check"></i><span>Tryout SKD</span></button>
-                <button type="button" class="mob-drawer-item" onclick="window.switchAppView('cbt'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-users"></i><span>CBT Arena</span></button>
+                <button type="button" class="mob-drawer-item" onclick="window.switchAppView('simulasi-akbar'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-trophy" style="color:#d97706;"></i><span>Tryout Akbar</span><small style="background:#fef3c7; color:#92400e; border:1px solid #fbbf24;">GRATIS</small></button>
+                <button type="button" class="mob-drawer-item" onclick="window.switchAppView('cbt'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-users"></i><span>CBT Arena</span><small style="background:#fde047; color:#0f172a;">SOON</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('brankas'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-vault"></i><span>Brankas</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('studi'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-graduation-cap"></i><span>Pusat Studi</span><small class="gold">GOLD</small></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('toefl'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-language"></i><span>Latihan TOEFL</span><small class="platinum">PLATINUM</small></button>
@@ -1980,6 +1981,12 @@
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('keranjang'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-shopping-cart"></i><span>Keranjang</span></button>
                 <button type="button" class="mob-drawer-item" onclick="window.switchAppView('upgrade'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-crown"></i><span>Upgrade Paket</span></button>
                 <button type="button" id="mobCommandCenterBtn" class="mob-drawer-item" style="display:none;" onclick="window.switchAppView('command'); window.toggleMobileMenuDrawer(false);"><i class="fas fa-user-shield"></i><span>Command Center</span><span id="mobCmdNotifBadge" class="cc-notif-badge" style="display:none;">0</span><small class="admin">ADMIN</small></button>
+            </div>
+            <div class="mob-drawer-footer">
+                <span class="sidebar-ver-pill">v2.9.37</span>
+                <button type="button" class="sidebar-clearcache-btn" onclick="window.toggleMobileMenuDrawer(false); window.clearAppCacheAndReload();">
+                    <i class="fas fa-broom"></i> Bersihkan Cache
+                </button>
             </div>
         </div>
     </div>
@@ -2092,17 +2099,17 @@
     </footer>
 
     <!-- SCRIPTS: Hanya muat paket gratis & core di awal; bank soal besar di-lazy-load on-demand -->
-    <script src="data_twk_gratis.js?v=2.9.36"></script>
-    <script src="data_tiu_gratis.js?v=2.9.36"></script>
-    <script src="data_tkp_gratis.js?v=2.9.36"></script>
-    <script src="studi_visuals.js?v=2.9.36"></script>
-    <script type="module" src="app.js?v=2.9.36"></script>
+    <script src="data_twk_gratis.js?v=2.9.37"></script>
+    <script src="data_tiu_gratis.js?v=2.9.37"></script>
+    <script src="data_tkp_gratis.js?v=2.9.37"></script>
+    <script src="studi_visuals.js?v=2.9.37"></script>
+    <script type="module" src="app.js?v=2.9.37"></script>
     
     <script>
         // PWA Service Worker Registration (silent background update, no jarring mid-session reload)
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=2.9.36')
+                navigator.serviceWorker.register('./sw.js?v=2.9.37')
                     .then(reg => console.log('MENUJU ASN PWA Registered:', reg.scope))
                     .catch(err => console.warn('PWA registration failed:', err));
             });

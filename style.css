@@ -7917,3 +7917,283 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
         width: 100%;
     }
 }
+
+/* ==========================================================
+   MOBILE POLISH & BUGFIX UNTUK PEMBARUAN TERBARU (v2.9.37)
+   ========================================================== */
+.akbar-hero-left,
+.akbar-hero-right {
+    min-width: 0;
+}
+
+.mob-drawer-footer {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+@media (max-width: 960px) {
+    html,
+    body,
+    .app-shell,
+    .app-main {
+        max-width: 100vw;
+        overflow-x: hidden;
+    }
+    .app-shell {
+        padding: 12px 10px calc(86px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+    .mobile-bottom-nav {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    .mobile-menu-drawer {
+        padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    }
+    .beranda-exec-tabs {
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 4px;
+    }
+    .beranda-exec-tabs::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    /* Toolbar atas Executive Workspace */
+    .exec-top-toolbar {
+        padding: 9px 10px;
+        gap: 8px;
+        border-radius: 12px;
+        margin-bottom: 12px;
+    }
+    .exec-search-wrap {
+        padding: 7px 10px;
+        max-width: 100%;
+        min-width: 0;
+    }
+    .exec-search-wrap input {
+        font-size: 0.82rem;
+    }
+    .exec-toolbar-actions {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+    .exec-pill-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 7px 10px;
+        font-size: 0.72rem;
+        white-space: nowrap;
+    }
+    .beranda-tab-btn {
+        padding: 8px 12px;
+        font-size: 0.79rem;
+    }
+
+    /* Tryout Akbar Nasional #1 */
+    .akbar-hero-card {
+        padding: 15px 13px !important;
+        gap: 14px !important;
+        border-radius: 15px;
+    }
+    .akbar-badges {
+        gap: 6px;
+    }
+    .akbar-pill {
+        font-size: 0.62rem;
+        padding: 4px 8px;
+        line-height: 1.25;
+        max-width: 100%;
+    }
+    .akbar-pill.live {
+        animation-name: akbarLivePillPulseMob;
+    }
+    .akbar-hero-left h3 {
+        font-size: 1.16rem;
+        line-height: 1.25;
+    }
+    .akbar-hero-left p {
+        font-size: 0.8rem;
+        margin-bottom: 11px;
+    }
+    .akbar-countdown-box {
+        padding: 9px 10px;
+        margin-bottom: 11px;
+    }
+    .akbar-countdown-head {
+        font-size: 0.69rem;
+        gap: 4px;
+    }
+    .akbar-cd-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px;
+    }
+    .akbar-cd-unit {
+        padding: 6px 3px;
+        border-radius: 8px;
+    }
+    .akbar-cd-num {
+        font-size: 1.05rem;
+    }
+    .akbar-cd-lbl {
+        font-size: 0.56rem;
+        letter-spacing: 0.2px;
+    }
+    .akbar-meta-row {
+        gap: 6px;
+        margin-bottom: 11px;
+    }
+    .akbar-meta-chip {
+        font-size: 0.7rem;
+        padding: 4px 8px;
+    }
+    .akbar-quota-labels {
+        flex-wrap: wrap;
+        gap: 4px;
+        font-size: 0.74rem;
+    }
+    .akbar-cta-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+    .akbar-btn-primary,
+    .akbar-btn-ghost {
+        width: 100%;
+        justify-content: center;
+        padding: 11px 14px;
+        font-size: 0.84rem;
+        box-sizing: border-box;
+    }
+    .akbar-cta-pulse {
+        animation-name: akbarCtaHeartbeatMob;
+    }
+    .akbar-hero-right {
+        padding: 12px 11px;
+    }
+    .akbar-reg-box-head {
+        flex-wrap: wrap;
+        gap: 4px;
+        font-size: 0.74rem;
+    }
+    .akbar-reg-preview-list {
+        max-height: 200px;
+    }
+    .akbar-list-panel {
+        padding: 14px 12px;
+        border-radius: 14px;
+    }
+    .akbar-search-input {
+        min-width: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+    .akbar-roster-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .akbar-card-inline {
+        padding: 8px;
+    }
+
+    /* Pusat Studi ASN Visuals & Details */
+    .studi-visual-card {
+        padding: 10px;
+        border-radius: 13px;
+        margin: 10px 0 14px;
+    }
+    .studi-visual-head {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .studi-visual-badge {
+        font-size: 0.63rem;
+        padding: 3px 8px;
+        line-height: 1.3;
+    }
+    .studi-visual-caption {
+        font-size: 0.74rem;
+        padding: 7px 10px;
+    }
+    .studi-more-details {
+        padding: 9px 11px;
+    }
+
+    /* Menu Calon Hakim (CHG / CHU / CHT) */
+    .cakim-lock-panel {
+        padding: 28px 14px !important;
+        min-height: 260px !important;
+    }
+    .cakim-lock-panel a,
+    .cakim-lock-panel button {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+    #boxKodeUnikCakimCha,
+    #boxKodeUnikCakimChu,
+    #boxKodeUnikCakimCht {
+        padding: 9px 10px !important;
+        gap: 8px !important;
+    }
+    #kodeUnikCakimChaText,
+    #kodeUnikCakimChuText,
+    #kodeUnikCakimChtText {
+        display: inline-block;
+        margin-left: 0 !important;
+        margin-top: 4px;
+    }
+    .cakim-frame-wrap {
+        border-radius: 14px;
+    }
+
+    /* Mobile Drawer & SweetAlert Safety */
+    .mobile-drawer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+    }
+    .mob-drawer-item {
+        padding: 10px 4px;
+        font-size: 0.68rem;
+        line-height: 1.25;
+        min-height: 70px;
+    }
+    .swal2-popup {
+        max-width: calc(100vw - 20px) !important;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 380px) {
+    .mobile-drawer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@keyframes akbarLivePillPulseMob {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+        border-color: rgba(252, 165, 165, 0.9);
+    }
+    50% {
+        transform: scale(1.018);
+        box-shadow: 0 0 0 5px rgba(239, 68, 68, 0);
+        border-color: #fde047;
+    }
+}
+
+@keyframes akbarCtaHeartbeatMob {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 5px 14px rgba(245, 158, 11, 0.42), 0 0 0 0 rgba(251, 191, 36, 0.55);
+    }
+    50% {
+        transform: scale(1.015);
+        box-shadow: 0 8px 18px rgba(245, 158, 11, 0.58), 0 0 0 6px rgba(251, 191, 36, 0);
+    }
+}
