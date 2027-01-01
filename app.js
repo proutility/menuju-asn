@@ -744,6 +744,9 @@ window.syncDailyCakimCodeUI = () => {
                             <a href="https://menujucalonhakim.web.app?track=${cfg.tr}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:#ffffff; border:1.5px solid #2563eb; color:#1d4ed8; font-weight:700; font-size:0.86rem; text-decoration:none;">
                                 <i class="fas fa-gift"></i> Coba Soal Bonus Gratis <i class="fas fa-external-link-alt" style="font-size:0.72rem;"></i>
                             </a>
+                            <a href="https://t.me/APP_CalonHakim" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:linear-gradient(135deg,#0284c7 0%,#0ea5e9 100%); color:#ffffff; font-weight:700; font-size:0.86rem; text-decoration:none;">
+                                <i class="fab fa-telegram-plane"></i> Grup Telegram Calon Hakim
+                            </a>
                         </div>
                         <div style="font-size:0.76rem; color:#64748b;">Masih ragu? Coba dulu paket soal bonus gratis di <b>menujucalonhakim.web.app</b> sebelum mengunci pilihan jalurmu.</div>
                     `;
@@ -764,6 +767,9 @@ window.syncDailyCakimCodeUI = () => {
                             <button type="button" class="btn-dash-gold" onclick="window.switchAppView('upgrade')"><i class="fas fa-crown"></i> Upgrade ke Platinum</button>
                             <a href="https://menujucalonhakim.web.app?track=${cfg.tr}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:#ffffff; border:1.5px solid #2563eb; color:#1d4ed8; font-weight:700; font-size:0.86rem; text-decoration:none;">
                                 <i class="fas fa-gift"></i> Coba Soal Bonus Gratis <i class="fas fa-external-link-alt" style="font-size:0.72rem;"></i>
+                            </a>
+                            <a href="https://t.me/APP_CalonHakim" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:7px; padding:10px 16px; border-radius:12px; background:linear-gradient(135deg,#0284c7 0%,#0ea5e9 100%); color:#ffffff; font-weight:700; font-size:0.86rem; text-decoration:none;">
+                                <i class="fab fa-telegram-plane"></i> Grup Telegram Calon Hakim
                             </a>
                         </div>
                         <div style="font-size:0.76rem; color:#64748b;">Ingin lihat dulu? Coba soal bonus gratis di <b>menujucalonhakim.web.app</b> sebelum upgrade.</div>
