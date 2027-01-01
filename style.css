@@ -7274,3 +7274,448 @@ body:not(.admin-unlock-copy) [contenteditable="true"] {
     transform: none !important;
     opacity: 0.94;
 }
+
+/* ==========================================================
+   SIMULASI AKBAR NASIONAL (TO GRATIS #2 • KUOTA 150 PESERTA)
+   ========================================================== */
+.akbar-spotlight-slot {
+    margin: 18px 0 20px;
+}
+.akbar-hero-card {
+    background: linear-gradient(135deg, #0b1f3a 0%, #13315c 55%, #1d4ed8 100%);
+    color: #ffffff;
+    border-radius: 18px;
+    padding: 22px 24px;
+    border: 2px solid #f59e0b;
+    box-shadow: 0 14px 32px rgba(11, 31, 58, 0.22);
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 22px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.akbar-hero-card::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(245,158,11,0.22) 0%, rgba(245,158,11,0) 70%);
+    pointer-events: none;
+}
+.akbar-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.akbar-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-transform: uppercase;
+}
+.akbar-pill.gold {
+    background: #fbbf24;
+    color: #0f172a;
+}
+.akbar-pill.live {
+    background: rgba(239, 68, 68, 0.22);
+    color: #fecaca;
+    border: 1px solid rgba(248, 113, 113, 0.55);
+}
+.akbar-pill.full {
+    background: rgba(148, 163, 184, 0.28);
+    color: #e2e8f0;
+    border: 1px solid rgba(203, 213, 225, 0.4);
+}
+.akbar-pill.registered {
+    background: rgba(34, 197, 94, 0.22);
+    color: #bbf7d0;
+    border: 1px solid rgba(74, 222, 128, 0.55);
+}
+.akbar-live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ef4444;
+    display: inline-block;
+    animation: akbarPulse 1.4s infinite;
+}
+@keyframes akbarPulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.35); opacity: 0.55; }
+}
+.akbar-hero-left h3 {
+    margin: 0 0 6px;
+    font-size: 1.38rem;
+    font-weight: 900;
+    letter-spacing: -0.2px;
+    color: #ffffff;
+}
+.akbar-hero-left p {
+    margin: 0 0 14px;
+    font-size: 0.87rem;
+    line-height: 1.5;
+    color: #dbeafe;
+}
+.akbar-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+.akbar-meta-chip {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #f8fafc;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.akbar-quota-wrap {
+    margin-bottom: 16px;
+}
+.akbar-quota-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: #fef3c7;
+}
+.akbar-quota-track {
+    width: 100%;
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    overflow: hidden;
+}
+.akbar-quota-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #fbbf24 0%, #f97316 100%);
+    transition: width 0.35s ease;
+}
+.akbar-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.akbar-btn-primary {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: #0f172a;
+    border: none;
+    border-radius: 12px;
+    padding: 11px 20px;
+    font-size: 0.88rem;
+    font-weight: 900;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 6px 16px rgba(245, 158, 11, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.akbar-btn-primary:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.45);
+}
+.akbar-btn-primary.start {
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(34, 197, 94, 0.35);
+}
+.akbar-btn-primary:disabled {
+    background: #64748b;
+    color: #e2e8f0;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+.akbar-btn-ghost {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+.akbar-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+.akbar-btn-ghost.danger {
+    color: #fecaca;
+    border-color: rgba(248, 113, 113, 0.45);
+}
+.akbar-hero-right {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 14px;
+    padding: 14px 16px;
+    position: relative;
+    z-index: 1;
+}
+.akbar-reg-box-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: #fef3c7;
+    margin-bottom: 10px;
+}
+.akbar-reg-preview-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    max-height: 210px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+.akbar-reg-mini-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: rgba(15, 23, 42, 0.36);
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-size: 0.78rem;
+}
+.akbar-reg-no {
+    min-width: 28px;
+    font-weight: 900;
+    color: #fbbf24;
+    font-size: 0.73rem;
+}
+.akbar-avatar {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.akbar-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.akbar-reg-info {
+    flex: 1;
+    min-width: 0;
+}
+.akbar-reg-name {
+    font-weight: 800;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.akbar-reg-sub {
+    font-size: 0.68rem;
+    color: #cbd5e1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.akbar-empty-preview {
+    text-align: center;
+    padding: 18px 10px;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+}
+
+/* Tryout Card preview strip (paketTo 6) */
+.akbar-card-inline {
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin: 8px 0 10px;
+}
+.akbar-card-quota-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.73rem;
+    font-weight: 800;
+    color: #0f2847;
+    margin-bottom: 5px;
+}
+.akbar-card-bar {
+    height: 7px;
+    border-radius: 999px;
+    background: #e2e8f0;
+    overflow: hidden;
+    margin-bottom: 7px;
+}
+.akbar-card-bar > span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #ea580c);
+    border-radius: 999px;
+}
+.akbar-chip-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+}
+.akbar-name-chip {
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+.akbar-more-link {
+    background: none;
+    border: none;
+    color: #1d4ed8;
+    font-size: 0.7rem;
+    font-weight: 800;
+    cursor: pointer;
+    padding: 2px 4px;
+    text-decoration: underline;
+}
+
+/* Dedicated Simulasi Akbar view list */
+.akbar-list-panel {
+    margin-top: 18px;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+.akbar-list-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.akbar-list-toolbar h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 900;
+    color: #0f2847;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.akbar-search-input {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 0.84rem;
+    min-width: 230px;
+    outline: none;
+}
+.akbar-search-input:focus {
+    border-color: #2563eb;
+}
+.akbar-roster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+}
+.akbar-roster-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+.akbar-roster-card.me {
+    background: #f0fdf4;
+    border-color: #86efac;
+}
+.akbar-roster-num {
+    font-size: 0.78rem;
+    font-weight: 900;
+    color: #0f2847;
+    background: #fde68a;
+    padding: 3px 7px;
+    border-radius: 8px;
+    min-width: 34px;
+    text-align: center;
+}
+.akbar-roster-meta {
+    flex: 1;
+    min-width: 0;
+}
+.akbar-roster-name {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: #0f172a;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.akbar-roster-inst {
+    font-size: 0.72rem;
+    color: #475569;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.akbar-roster-time {
+    font-size: 0.67rem;
+    color: #64748b;
+    margin-top: 2px;
+}
+.akbar-del-btn {
+    border: none;
+    background: #fee2e2;
+    color: #b91c1c;
+    border-radius: 8px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.akbar-del-btn:hover {
+    background: #fecaca;
+}
+@media (max-width: 900px) {
+    .akbar-hero-card {
+        grid-template-columns: 1fr;
+        padding: 18px 16px;
+    }
+    .akbar-search-input {
+        width: 100%;
+    }
+}
